@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-11-28T13:04:05.807680+00:00",
+  "generated_at": "2026-11-28T20:57:47.115043+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
-      "item_count": 106
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
+      "item_count": 107
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
       "item_count": 31
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
       "item_count": 28
     },
     {
@@ -51,8 +51,8 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
-      "item_count": 17
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
+      "item_count": 18
     },
     {
       "id": "lotro",
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
-      "item_count": 46
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
+      "item_count": 47
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
-      "item_count": 40
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
+      "item_count": 41
     },
     {
       "id": "traders-360",
@@ -81,11 +81,47 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-28T13:04:05.807680+00:00",
+      "last_success_at": "2026-11-28T20:57:47.115043+00:00",
       "item_count": 42
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1666772082159183",
+      "title": "Black Friday in the LOTRO Store:",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0kPrv4ptuEFUMSCKHynMdqmxqCDT9tWBUuKVjEBT1DJV9ohqfiYw7GShAVJchreopl",
+      "published_at": "2026-11-28T16:50:20+00:00",
+      "updated_at": "2026-11-28T16:50:20+00:00",
+      "description": "Black Friday in the LOTRO Store:\nSpecial Black Friday Discounts:\n75% off Vault Upgrades\n60% off Stat Tomes & Bundles\n50% off Character Slots, Riding Traits, and Black Steel Key x5\n35% off Homesteading Coins and Profession Unlock\nNow through",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/926874868_1909689766731381_3919841061698353445_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=EYPGLcbkHFoQ7kNvwEIhNS-&_nc_oc=AdqwSSaMmODIdjMxUJUFShmep2tAFNUTIXpVJHbZVpcoXzErE10zl-RwhsWhVIMZwaw&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Hz1U2n5kf_IwCau__qh7MA&_nc_ss=7f389&oh=00_AQXO9JrvzwL9lN3ud-HyDhitmlDh0PVb6bI-F1opFKUqTQ&oe=6B111BBC",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:Ua3wTECDhO8",
+      "title": "L’achat de Cylance par Blackberry en 2019 n’a pas connu un grand succès.",
+      "url": "https://www.youtube.com/watch?v=Ua3wTECDhO8",
+      "published_at": "2026-11-28T16:41:49+00:00",
+      "updated_at": "2026-11-28T17:24:53+00:00",
+      "description": "L’achat de Cylance par Blackberry en 2019 n’a pas connu un grand succès.",
+      "image_url": "https://i2.ytimg.com/vi/Ua3wTECDhO8/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1602079775290529",
+      "title": "𝐔𝐧 𝐛𝐨𝐧 𝐜𝐨𝐮𝐩 𝐝𝐞 𝐜𝐡𝐞𝐳 𝐧𝐨𝐮𝐬 𝐚̀ 𝐜𝐞́𝐥𝐞́𝐛𝐫𝐞𝐫 ✨",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0gaAWyQnQdydVhzAaYP9QNXSoXmNwVkfCGU4YQSXzRsxeeoH23jSXbvnTqbz5WKQNl",
+      "published_at": "2026-11-28T15:00:04+00:00",
+      "updated_at": "2026-11-28T15:00:04+00:00",
+      "description": "𝐔𝐧 𝐛𝐨𝐧 𝐜𝐨𝐮𝐩 𝐝𝐞 𝐜𝐡𝐞𝐳 𝐧𝐨𝐮𝐬 𝐚̀ 𝐜𝐞́𝐥𝐞́𝐛𝐫𝐞𝐫 ✨\n\nLa Ville de Lavaltrie tient à souligner la belle réussite du Sonic Lavaltrie (Groupe Mondor) qui, en collaboration avec l’entreprise O'Sweetz de Lanoraie, a remporté le prix « Commerce de proximité ",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/935788614_1138867952190884_2106757444360625587_n.png?stp=dst-jpg_tt6&cstp=mx940x788&ctp=s600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Bxq7bTueSzUQ7kNvwGUICxj&_nc_oc=Adpfr7B6v5aPjz30mAZS8WeoL9wXTouwakdPxeWuKn8l359PzWiEqWm1svzCkdgOP74&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=66w9UTtTvR-Tc-u1w8652A&_nc_ss=7f389&oh=00_AQXsuaF1VOju5QclG60UuzvolT4iQDvA0cWDXyHCHNHuUg&oe=6B11065D",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:d_5K2OA7eXs",
       "title": "Après une gaffe qui a causé une panne à près de 80% du Fortune 500 en juillet 2024, Crowdstrike a",
@@ -165,7 +201,7 @@
       "published_at": "2026-11-27T18:39:55+00:00",
       "updated_at": "2026-11-27T18:39:55+00:00",
       "description": "Finance 360 est officiellement une marque de commerce enregistrée.\n\nQuand j’ai commencé, je parlais tout seul devant un micro en espérant que quelques personnes allaient trouver ça intéressant.\n\nAujourd’hui, c’est des milliers d’auditeurs e",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/926684631_1133235646231462_8421128921538015282_n.png?stp=dst-jpg_tt6&cstp=mx1088x912&ctp=s600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=P7rvVLsdTWMQ7kNvwE5afeD&_nc_oc=Adpu3QuI3nWvGPigRQjzfYv6U3471zMG2whJ3dXCOX12HxDwaJAivut_-KXguDgAAVQ&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=SOBH5yoGGI8SeHGyMhiM8g&_nc_ss=7f389&oh=00_AQWklOZ05ZSscV8sByefbMxOSzqVuT78IuWjqCgNbh7Hkw&oe=6B10B7CA",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/926684631_1133235646231462_8421128921538015282_n.png?stp=dst-jpg_tt6&cstp=mx1088x912&ctp=s600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1lCic06iWx0Q7kNvwFgOrEt&_nc_oc=Adr5hYFroxoME56mrA-hIBfoeoELcYsOQ4NQCKySVKTYZqZv8-bHeJrk_7zigt6NTJ8&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=ERxss3LZlW0rdZHton6Gcg&_nc_ss=7f389&oh=00_AQVIB0aave5-oWvq0EWiiXqcw2jU7RdbCyVPpCH_lD1_8Q&oe=6B11284A",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -490,6 +526,18 @@
       "updated_at": "2026-11-23T19:00:59+00:00",
       "description": "Not every soul finds its way. Some linger, bound to the moments they couldn't let go.\n\nEnter the final frontier of the lost and longing… Afterlife, January 13.\nPrepurchase today. store.guildwars.com\n\n#GWAfterlife #GuildWars",
       "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/907669303_2395589994530812_1744504935083427667_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=uIgmFPFSB98Q7kNvwGGIbjI&_nc_oc=AdrlWUjRSw0UgvkNcgJOYTcfSjjj37PQ9hTWWehmnrn1ps5s2_QtH9RwDQaGthTMvrA&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=NmMsP8qGDZAf5WH7Mmgm9w&_nc_ss=7f389&oh=00_AQSokK70atYzY3AK9AqRNSjrGD2KlzfqlD7oWWBkL1g3dQ&oe=6B0BE104",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100069958479615:1451677910507478",
+      "title": "Tyria is calling. ⚔️",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid02wsc5cJVxybjRQC2Y4xnxyHdyghXssAyGFu16bJSMb6jv6eWexgHEb4AkBrhKLYKdl",
+      "published_at": "2026-11-23T18:30:50+00:00",
+      "updated_at": "2026-11-23T18:30:50+00:00",
+      "description": "Tyria is calling. ⚔️\n\nGuild Wars Reforged is 50% off for Black Friday. That’s 20 years of adventure at half price, and you’ll be ready for Afterlife on Jan 13.\n\n🛒 https://store.guildwars.com/\nSale ends December 1st\n#GuildWars #GuildWarsRefo",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/926215611_1451677883840814_8851295610497186051_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7VLXd9cDpxIQ7kNvwEsYVRg&_nc_oc=AdoxRLZ0xcKIJX2YkcEd2fsNqk56d8AdTmNSROm6D7Ymnl5U5BilXM7GTYVHumXoNXc&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=kmG21RlvJB1m5avy1s2RMg&_nc_ss=7f389&oh=00_AQWRPvgOz6fZEvf97asOgvNqxmsmRVcA6-XsE9ro2g4W6w&oe=6B112AA0",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
