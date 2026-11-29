@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-11-29T10:29:40.628845+00:00",
+  "generated_at": "2026-11-29T19:17:48.871826+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
-      "item_count": 109
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
+      "item_count": 110
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
       "item_count": 31
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
       "item_count": 28
     },
     {
@@ -49,9 +49,9 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
       "item_count": 18
     },
     {
@@ -59,33 +59,69 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
-      "item_count": 48
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
+      "item_count": 49
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
-      "item_count": 41
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
+      "item_count": 42
     },
     {
       "id": "traders-360",
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-11-29T19:17:48.871826+00:00",
       "item_count": 42
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1668050225364702",
+      "title": "Join us on Monday, November 30th for a brand-new set of Cyber Monday deals! Find the current Black Friday deals on LOTRO",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0LLGQ5QR9Gp3NkrMpyUJNfpLoNxMM4JxJxW784ywehs7eETTHeSgMFt5sA4qF73MCl",
+      "published_at": "2026-11-29T17:30:24+00:00",
+      "updated_at": "2026-11-29T17:30:24+00:00",
+      "description": "Join us on Monday, November 30th for a brand-new set of Cyber Monday deals! Find the current Black Friday deals on LOTRO.com: https://www.lotro.com/news/lotro-black-friday-2026-en #LOTRO",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/925303490_1434400558848428_8874899429660012332_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mVdLeDLYZikQ7kNvwGx_ciN&_nc_oc=AdopXWNIOWuIwMCKnrRDC8bioQlt511CxP0m5ICVD1TAYR5xMOyjdvwxtbdN__NtV6Y&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=vHqcnY5gxy9bE7j-rSQCvw&_nc_ss=7f389&oh=00_AQVTKXspK1qY4VT1rwwsMU45hKTSVdguhrxu4GtMGhI9lA&oe=6B1263F4",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:wesyezQPHCY",
+      "title": "Microsoft est considéré par plusieurs experts comme la plus grande entreprise de cybersécurité au",
+      "url": "https://www.youtube.com/watch?v=wesyezQPHCY",
+      "published_at": "2026-11-29T16:41:39+00:00",
+      "updated_at": "2026-11-29T17:42:48+00:00",
+      "description": "Microsoft est considéré par plusieurs experts comme la plus grande entreprise de cybersécurité au monde. Mais ses produits sont rarement sexy.",
+      "image_url": "https://i4.ytimg.com/vi/wesyezQPHCY/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1604241061741067",
+      "title": "Le Marché de Noël se poursuit jusqu’à 16h ce dimanche.🎄❤️ Ensemble, achetons local pour les Fêtes. 🥰",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02u6C9pm14rFkLqExECEZqLr2Tfq9XqEgwjKGWLCAtHNcb2if1M2XqKPEpwukbQbFbl",
+      "published_at": "2026-11-29T15:33:00+00:00",
+      "updated_at": "2026-11-29T15:33:00+00:00",
+      "description": "Le Marché de Noël se poursuit jusqu’à 16h ce dimanche.🎄❤️ Ensemble, achetons local pour les Fêtes. 🥰",
+      "image_url": null,
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:h1HRe7jN92g",
       "title": "Cyberark a été acquis par Palo Alto Networks (PANW) pour 25 milliards de dollars en février 2026.",
@@ -221,11 +257,11 @@
     {
       "id": "facebook:100069958479615:1455944766747459",
       "title": "Black Friday in Tyria: 50% off Guild Wars Reforged ⚔️",
-      "url": "https://www.facebook.com/GuildWars/posts/pfbid02Pfg8gdseJh9yeHjWJ7E9542qScYo51nePNZEzYW9dyk7gpU812447N3RFHUZCZwul",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid0L82wmUFHTMmhMaNhMbw4JZqq6UJneLcWdGVTfdEA2QM1qoDJPJjPFmzCoLqbwAA9l",
       "published_at": "2026-11-27T19:00:30+00:00",
       "updated_at": "2026-11-27T19:00:30+00:00",
       "description": "Black Friday in Tyria: 50% off Guild Wars Reforged ⚔️\n\nCome back to the game you love, or finally bring your friends along. Get settled in before Afterlife launches January 13.\n\nSale ends December 1st. https://store.guildwars.com/ 🔗\n\n👇 Tag ",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935878824_1455944753414127_7802832608726576995_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=J7TbgwkqSF4Q7kNvwG1J1wS&_nc_oc=Adp1wqunLuEaZ3ez7Y8i0p7Wnk2IpxtS6KzDWp1uawKYuCcbGT0vulPCJGa8p5qRCOI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=NTzaQkR7K0cRmELtTnwj_g&_nc_ss=7f389&oh=00_AQXvmyc-UxPqlwgwQugcpx2OYdcSnMJaWD0A7Akc3WdWbA&oe=6B114378",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935878824_1455944753414127_7802832608726576995_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=J7TbgwkqSF4Q7kNvwGh_Ax-&_nc_oc=AdrfcCDhHKthDYcUhmAvvh0cgafcGq-VjjSjglU2p_Cd8YfDc06GNzx3wxGAqk01aGA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=JaI32tH-Iw4UvBlA1OznsA&_nc_ss=7f389&oh=00_AQW7uuOUTSYU0ewAb-w52cCAubwzmQLoaafXSG9qXuYNTg&oe=6B125CB8",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -237,7 +273,7 @@
       "published_at": "2026-11-27T18:39:55+00:00",
       "updated_at": "2026-11-27T18:39:55+00:00",
       "description": "Finance 360 est officiellement une marque de commerce enregistrée.\n\nQuand j’ai commencé, je parlais tout seul devant un micro en espérant que quelques personnes allaient trouver ça intéressant.\n\nAujourd’hui, c’est des milliers d’auditeurs e",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/926684631_1133235646231462_8421128921538015282_n.png?stp=dst-jpg_tt6&cstp=mx1088x912&ctp=s600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1lCic06iWx0Q7kNvwG4vBbl&_nc_oc=Adq4rrH-f2Fczf69VgVYOkSXDauAJ533bzkGivqkmmxg65dKNI6wb9c30HpmHxFEIsg&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=jhODegSxpDLNIlFC2SsDqg&_nc_ss=7f389&oh=00_AQUI0O_uRCjXrDn_KT9LHLnr2P7zXrbQMlHMB4lGA6q8qQ&oe=6B11608A",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/926684631_1133235646231462_8421128921538015282_n.png?stp=dst-jpg_tt6&cstp=mx1088x912&ctp=s600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1lCic06iWx0Q7kNvwHKF8sx&_nc_oc=AdpkaZcayAfOg8_VtZqdGTdL4ZC7RiCAjwNsX-csUCm5XfU6S69SlPqLqf5DgFinK_g&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=wK3DuYXO1JKhs3dBM8ZeZg&_nc_ss=7f389&oh=00_AQWQeU1P0kBKnw_gHG5HIbw6gZ81epwCQs-N2vkpbwPKCw&oe=6B12418A",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
