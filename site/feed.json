@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-11-29T02:08:10.957535+00:00",
+  "generated_at": "2026-11-29T10:29:40.628845+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
+      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
-      "item_count": 108
+      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
+      "item_count": 109
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
+      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
       "item_count": 31
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-29T02:08:10.957535+00:00",
+      "last_success_at": "2026-11-29T10:29:40.628845+00:00",
       "item_count": 28
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-29T02:08:10.957535+00:00",
       "item_count": 18
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-29T02:08:10.957535+00:00",
       "item_count": 48
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-29T02:08:10.957535+00:00",
       "item_count": 41
     },
@@ -79,13 +79,25 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-29T02:08:10.957535+00:00",
       "item_count": 42
     }
   ],
   "items": [
+    {
+      "id": "youtube:h1HRe7jN92g",
+      "title": "Cyberark a été acquis par Palo Alto Networks (PANW) pour 25 milliards de dollars en février 2026.",
+      "url": "https://www.youtube.com/watch?v=h1HRe7jN92g",
+      "published_at": "2026-11-29T02:38:40+00:00",
+      "updated_at": "2026-11-29T07:53:12+00:00",
+      "description": "Cyberark a été acquis par Palo Alto Networks (PANW) pour 25 milliards de dollars en février 2026.",
+      "image_url": "https://i1.ytimg.com/vi/h1HRe7jN92g/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1667064172129974",
       "title": "Weekly Coupon:",
@@ -103,7 +115,7 @@
       "title": "C’est beaucoup plus compliqué surveiller un agent IA qu’un humain.",
       "url": "https://www.youtube.com/watch?v=7TLGAZ9xBL0",
       "published_at": "2026-11-28T21:39:56+00:00",
-      "updated_at": "2026-11-29T00:35:51+00:00",
+      "updated_at": "2026-11-29T07:50:13+00:00",
       "description": "C’est beaucoup plus compliqué surveiller un agent IA qu’un humain.",
       "image_url": "https://i4.ytimg.com/vi/7TLGAZ9xBL0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -127,7 +139,7 @@
       "title": "L’achat de Cylance par Blackberry en 2019 n’a pas connu un grand succès.",
       "url": "https://www.youtube.com/watch?v=Ua3wTECDhO8",
       "published_at": "2026-11-28T16:41:49+00:00",
-      "updated_at": "2026-11-28T17:24:53+00:00",
+      "updated_at": "2026-11-29T09:23:33+00:00",
       "description": "L’achat de Cylance par Blackberry en 2019 n’a pas connu un grand succès.",
       "image_url": "https://i2.ytimg.com/vi/Ua3wTECDhO8/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -343,7 +355,7 @@
       "title": "Des étoiles disparaissent mystérieusement… et on vient peut-être de comprendre pourquoi !",
       "url": "https://www.youtube.com/watch?v=TjInOrZdLJY",
       "published_at": "2026-11-26T17:00:23+00:00",
-      "updated_at": "2026-11-26T21:49:32+00:00",
+      "updated_at": "2026-11-29T04:14:13+00:00",
       "description": "Sur des photographies du ciel prises dans les années 1950, des points lumineux restent aujourd’hui sans équivalent identifié. Le projet VASCO tente de comprendre ces disparitions. Défauts photographiques, étoiles cachées ou véritables morts silencieuses ? Comment les observations de Hubble et de James-Webb peuvent-elles nous aider à reconnaître la naissance d’un trou noir ?\n\nSources :\nhttps://www.astro.uu.se/~oleg/papers/vasco.pdf\nhttps://doi.org/10.1093/mnras/stac1552\nhttps://arxiv.org/abs/2310.09035\nhttps://doi.org/10.1093/rasti/rzae004\nhttps://doi.org/10.33232/001c.172381\nhttps://arxiv.org/abs/1609.01283\nhttps://arxiv.org/abs/2309.16121\nhttps://arxiv.org/abs/2604.05019\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nImages : [à compléter selon les visuels utilisés]\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i1.ytimg.com/vi/TjInOrZdLJY/hqdefault.jpg",
       "source_id": "hugo-lisoir",
