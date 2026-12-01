@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-11-30T11:41:37.083972+00:00",
+  "generated_at": "2026-12-01T02:16:08.953202+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
+      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
-      "item_count": 112
+      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
+      "item_count": 115
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
+      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
       "item_count": 31
     },
     {
@@ -41,16 +41,16 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
-      "item_count": 29
+      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
+      "item_count": 30
     },
     {
       "id": "guild-wars",
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-30T11:41:37.083972+00:00",
       "item_count": 18
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-30T11:41:37.083972+00:00",
       "item_count": 50
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-30T11:41:37.083972+00:00",
       "item_count": 42
     },
@@ -79,13 +79,61 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-11-30T11:41:37.083972+00:00",
       "item_count": 43
     }
   ],
   "items": [
+    {
+      "id": "youtube:XU-q8YyjAtk",
+      "title": "La business des assurances est lucrative",
+      "url": "https://www.youtube.com/watch?v=XU-q8YyjAtk",
+      "published_at": "2026-12-01T00:43:26+00:00",
+      "updated_at": "2026-12-01T00:57:34+00:00",
+      "description": "La business des assurances est lucrative. Informez-vous avant d’acheter quelque chose de trop beau.",
+      "image_url": "https://i1.ytimg.com/vi/XU-q8YyjAtk/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:oEqCbOv1Er0",
+      "title": "Mes derniers achats pour mon portefeuille suite à la correction du marché #bourse",
+      "url": "https://www.youtube.com/watch?v=oEqCbOv1Er0",
+      "published_at": "2026-11-30T23:04:35+00:00",
+      "updated_at": "2026-11-30T23:07:05+00:00",
+      "description": "Je document mon parcours comme investisseur autonome, je ne suis pas conseiller financier, ni gestionnaire de portefeuille.\n\nCe ne sont pas des recommandations d'achat ni des suggestions d'investissement. Faites vos propres recherches avant d'investir.",
+      "image_url": "https://i4.ytimg.com/vi/oEqCbOv1Er0/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:2un4QnRvzug",
+      "title": "Marc gagnerait toutes les courses à Rapides & Dangeureux",
+      "url": "https://www.youtube.com/watch?v=2un4QnRvzug",
+      "published_at": "2026-11-30T20:39:27+00:00",
+      "updated_at": "2026-11-30T21:29:43+00:00",
+      "description": "Marc gagnerait toutes les courses à Rapides & Dangeureux",
+      "image_url": "https://i3.ytimg.com/vi/2un4QnRvzug/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:Tc2gGWGE7kk",
+      "title": "On joue à Guess le Stock dans le secteur des services financiers 🙈 Épisode 65 de Investi",
+      "url": "https://www.youtube.com/watch?v=Tc2gGWGE7kk",
+      "published_at": "2026-11-30T16:44:17+00:00",
+      "updated_at": "2026-11-30T17:23:35+00:00",
+      "description": "On joue à Guess le Stock dans le secteur des services financiers 🙈 Épisode 65 de Investi",
+      "image_url": "https://i1.ytimg.com/vi/Tc2gGWGE7kk/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:j8fW4cMcrX4",
       "title": "On joue à Guess le Stock dans les secteur du textile 🫣 À l’épisode 65 de Investi",
@@ -415,8 +463,8 @@
       "title": "Les Québécois et l'argent | Investi avec Fabien Major (Ép. 75)",
       "url": "https://www.youtube.com/watch?v=rIbaHrEs8ek",
       "published_at": "2026-11-26T20:00:36+00:00",
-      "updated_at": "2026-11-27T11:55:48+00:00",
-      "description": "Tu paies combien à ton conseiller financier, en dollars? Et qu’est-ce qu’il fait pour toi?\n\nOn reçoit Fabien Major, animateur du balado Le Planif. On décortique un sondage Léger sur les finances des Québécois et on revient sur une question qui a piégé 92 % des répondants. \n\nOn parle de ce qui se passe quand ton portefeuille perd 30 % et que tu hésites entre revoir ton plan et fermer l’app. Fabien nous raconte aussi ce que ChatGPT a raté quand il l’a testé comme conseiller financier, et ce qu’il confierait à Claude dès demain matin.\n\nOn jase de NVIDIA et de ce qui arrive quand une déclaration de Trump fait bouger la Bourse. En rafale, on prend vos questions sur le Bitcoin, les FNB tout-en-un et la retraite à 55 ans. Quand vient le temps de piger dans tes placements, tu commences par le REER, le CELI ou le compte non enregistré?\n\nBanque Nationale Courtage Direct offre l’exécution d’ordres sans conseils. Vous êtes responsables de vos décisions de placement. Promo jusqu'au 28 février 2027 : ton solde non-investi à 3% jusqu’au 28 février : https://www.bnc.ca/particuliers/epargne-placements/investissements/liquidite-bonifiee.html \n\nPas encore de compte sur BNCD? Clique ici : https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nPromo Mastercard World Elite : https://www.bnc.ca/particuliers/cartes-credit-mastercard/world-elite.html \n\nPour contribuer à la campagne de sociofinancement de FDB : https://bristolmedia.ca/pages/levee-de-fonds\n\nCadeaux de Noël : jusqu'à 30% de rabais au www.pochesetfils.com\n\nLes informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES : \n00:00 L’argent, un tabou au Québec?\n01:04 92 % ignorent les frais cachés\n04:07 Frais financiers : l’indifférence des clients\n09:09 L’argent, un tabou québécois\n14:53 Panique boursière : vendre ou tenir?\n20:34 L’IA remplacera-t-elle les conseillers?\n25:59 Confier ses finances à l’IA?\n30:56 IA : cannibalisation financière?\n37:22 Marchés baissiers : durée et impact\n43:13 Nvidia : scandale ou bruit?\n51:40 Épargner à 30 ans : mission possible?\n58:11 Bitcoin : oui ou non?\n1:03:42 Retraite : où piger en premier?\n1:07:02 Erreurs financières courantes\n1:11:25 La phrase piège du banquier",
+      "updated_at": "2026-11-30T14:37:43+00:00",
+      "description": "Tu paies combien à ton conseiller financier, en dollars? Et qu’est-ce qu’il fait pour toi?\n\nOn reçoit Fabien Major, animateur du balado Le Planif. On décortique un sondage Léger sur les finances des Québécois et on revient sur une question qui a piégé 92 % des répondants. \n\nOn parle de ce qui se passe quand ton portefeuille perd 30 % et que tu hésites entre revoir ton plan et fermer l’app. Fabien nous raconte aussi ce que ChatGPT a raté quand il l’a testé comme conseiller financier, et ce qu’il confierait à Claude dès demain matin.\n\nOn jase de NVIDIA et de ce qui arrive quand une déclaration de Trump fait bouger la Bourse. En rafale, on prend vos questions sur le Bitcoin, les FNB tout-en-un et la retraite à 55 ans. Quand vient le temps de piger dans tes placements, tu commences par le REER, le CELI ou le compte non enregistré?\n\nBanque Nationale Courtage Direct offre l’exécution d’ordres sans conseils. Vous êtes responsables de vos décisions de placement. Pas encore de compte sur BNCD? Clique ici : ⁠⁠https://www.nbc.ca/fr/courtage-direct/podcast-investi⁠\n\nProfitez d'un taux de 3 % sur vos nouveaux dépôts jusqu'au 28 février 2027 : https://www.bnc.ca/particuliers/epargne-placements/investissements/liquidite-bonifiee.html. Plus vous déposez, plus le taux augmente, et votre argent reste accessible. Exclusif à la Banque Nationale.\n\nPour contribuer à la campagne de sociofinancement de FDB : https://bristolmedia.ca/pages/levee-de-fonds\n\nCadeaux de Noël : jusqu'à 30% de rabais au www.pochesetfils.com\n\nLes informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES : \n00:00 L’argent, un tabou au Québec?\n01:04 92 % ignorent les frais cachés\n04:07 Frais financiers : l’indifférence des clients\n09:09 L’argent, un tabou québécois\n14:53 Panique boursière : vendre ou tenir?\n20:34 L’IA remplacera-t-elle les conseillers?\n25:59 Confier ses finances à l’IA?\n30:56 IA : cannibalisation financière?\n37:22 Marchés baissiers : durée et impact\n43:13 Nvidia : scandale ou bruit?\n51:40 Épargner à 30 ans : mission possible?\n58:11 Bitcoin : oui ou non?\n1:03:42 Retraite : où piger en premier?\n1:07:02 Erreurs financières courantes\n1:11:25 La phrase piège du banquier",
       "image_url": "https://i3.ytimg.com/vi/rIbaHrEs8ek/hqdefault.jpg",
       "source_id": "investi-qc",
       "source_name": "Investi QC",
@@ -463,7 +511,7 @@
       "title": "Investir dans le quantique : trop spéculatif?",
       "url": "https://www.youtube.com/watch?v=54_AdeFhKrU",
       "published_at": "2026-11-26T16:46:55+00:00",
-      "updated_at": "2026-11-27T09:29:44+00:00",
+      "updated_at": "2026-11-29T21:08:39+00:00",
       "description": "Investir dans le quantique : trop spéculatif?",
       "image_url": "https://i2.ytimg.com/vi/54_AdeFhKrU/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -1891,7 +1939,7 @@
       "title": "La Banque du Canada ne contrôle pas le prix de l’essence à la pompe",
       "url": "https://www.youtube.com/watch?v=KmU783BiZ6g",
       "published_at": "2026-11-09T23:04:44+00:00",
-      "updated_at": "2026-11-12T22:17:32+00:00",
+      "updated_at": "2026-11-30T02:46:04+00:00",
       "description": "Quand la hausse du pétrole est le principal moteur de l'inflation, augmenter les taux d'intérêt risque surtout d'alourdir les paiements des consommateurs et de freiner l'économie.\n\nOn se retrouve avec l'essence et le diesel qui coûtent plus cher, la solution n'est pas d'augmenter les",
       "image_url": "https://i4.ytimg.com/vi/KmU783BiZ6g/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2575,7 +2623,7 @@
       "title": "« En France, on n'a pas de pétrole, mais on a des idées » : chasse au gaspi et heure d'été",
       "url": "https://www.youtube.com/watch?v=5KUPjImkPdk",
       "published_at": "2026-11-04T15:30:08+00:00",
-      "updated_at": "2026-11-20T00:55:31+00:00",
+      "updated_at": "2026-11-29T14:55:44+00:00",
       "description": "Une centrale nucléaire prend des années, donc chaque litre économisé compte tout de suite : l'État crée l'Agence pour les économies d'énergie, celle de la chasse au gaspi. Au milieu des années 1970, une de ses campagnes trouve la formule qui reste : « En France, on n'a pas de pétrole, mais on a des idées ». Une de ces idées touche même votre montre : en 1976, pour économiser l'éclairage du soir, la France applique l'heure d'été. Ce que la France a choisi : rouler moins vite, économiser, et miser sur le nucléaire.\nLes dessins sont des illustrations.\n#Shorts #heuredété #économiesdénergie #chocpétrolier\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i2.ytimg.com/vi/5KUPjImkPdk/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -2743,7 +2791,7 @@
       "title": "Du baril à la baguette : comment le choc pétrolier est entré dans vos prix (+13,7 % en 1974)",
       "url": "https://www.youtube.com/watch?v=R8_GPX7MbOk",
       "published_at": "2026-11-03T18:00:34+00:00",
-      "updated_at": "2026-11-21T02:16:04+00:00",
+      "updated_at": "2026-11-29T17:41:11+00:00",
       "description": "Prenez une baguette : un blé qui pousse avec de l'engrais, une farine qui voyage en camion, un four qui chauffe. À chaque étape, l'énergie plus chère se reporte un peu sur le prix. Un panier qui coûtait 100 francs en 1973, sans compter le plein, en coûte presque 114 en 1974 : les prix montent de 13,7 % sur l'année. Surprise : d'octobre 1973 à octobre 1974, le salaire horaire des ouvriers monte d'environ 20 %, quand les prix montent d'un peu plus de 15 %. Les salaires rattrapent les prix, les entreprises paient plus cher leurs ouvriers, et les prix repartent : c'est ce qui a pu entretenir l'inflation, c'est-à-dire la hausse générale des prix.\nLes dessins sont des illustrations.\nPanneaux d'un magasin néerlandais (12 décembre 1973) : Rob Croes / Anefo (Nationaal Archief) / Wikimedia Commons, CC0.\n#Shorts #inflation #chocpétrolier #économie\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i3.ytimg.com/vi/R8_GPX7MbOk/hqdefault.jpg",
       "source_id": "eco-en-batons",
