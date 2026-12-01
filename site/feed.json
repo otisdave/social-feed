@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-01T02:16:08.953202+00:00",
+  "generated_at": "2026-12-01T19:32:42.031027+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
-      "item_count": 115
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "item_count": 116
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
-      "item_count": 31
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "item_count": 32
     },
     {
       "id": "alex-demers-finance360",
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T02:16:08.953202+00:00",
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
       "item_count": 30
     },
     {
@@ -49,49 +49,97 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
-      "item_count": 18
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "item_count": 19
     },
     {
       "id": "lotro",
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
-      "item_count": 50
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "item_count": 51
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
-      "item_count": 42
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "item_count": 43
     },
     {
       "id": "traders-360",
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-11-30T11:41:37.083972+00:00",
-      "item_count": 43
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "item_count": 44
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064655653099:1606660484832458",
+      "title": "𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗮𝘁𝗶𝗼𝗻 𝗟𝗼𝗶𝘀𝗶𝗿𝘀 & 𝗖𝘂𝗹𝘁𝘂𝗿𝗲 ",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0vJxqf1tVP45AZY51SEAzw4FFEC1eRGGhnUdX6Y2fbbKwxQGSXeVBkxhmNJmp2VXYl",
+      "published_at": "2026-12-01T19:23:16+00:00",
+      "updated_at": "2026-12-01T19:23:16+00:00",
+      "description": "𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗮𝘁𝗶𝗼𝗻 𝗟𝗼𝗶𝘀𝗶𝗿𝘀 & 𝗖𝘂𝗹𝘁𝘂𝗿𝗲 \nL’hiver est à nos portes… et nos activités aussi! ⛄ Découvrez dès maintenant la programmation complète en ligne et préparez-vous à vivre un hiver rempli de plaisir! 🎉❄️\n\n📅 𝗜𝗻𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻 \nDès le mardi 8 décembr",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/932045049_1874936550298306_2723244096946150416_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AWoekJITY9wQ7kNvwFf6EnW&_nc_oc=AdrvFEdJBH_pMwRbd5uYact756Q2ymTLZh2vY4uldPPGXmI_4BBj0WwvNxPIQYrkGq0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=-1tetFkDLblQbchWr1KCWA&_nc_ss=7f389&oh=00_AQU9a0AfCk9wHypn01pnIdGKSqhfM0Ag_c-rdQlKyaruhg&oe=6B14D9F1",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:_78dR5ogfYg",
+      "title": "Quelque chose de massif tord les orbites au-delà de Neptune ! DNDE",
+      "url": "https://www.youtube.com/watch?v=_78dR5ogfYg",
+      "published_at": "2026-12-01T17:00:15+00:00",
+      "updated_at": "2026-12-01T17:00:16+00:00",
+      "description": "Dernières Nouvelles des Étoiles (DNDE) est un format hebdomadaire qui fait le tour de l’actualité spatiale. SpaceX, NASA, ESA, Chine : quels seront les prochains grands défis de l’humanité en matière d’exploration de l’espace ?\nAu programme cette semaine : une nouvelle étude explore l’existence d’une planète cachée au-delà de Neptune, Hera dévoile les conséquences spectaculaires de l’impact de DART sur Dimorphos, ICEYE veut racheter Avio pour réunir satellites et lanceurs, et SpaceX obtient une autorisation conditionnelle pour un million de satellites dédiés au calcul, soulevant de lourdes questions sur l’encombrement et le partage de l’orbite terrestre.\n\nSources :\nPlanet X2 : une planète inconnue aux confins du Système solaire ?\nhttps://academic.oup.com/mnras/article/553/3/stag2033/9003824\nHera : \nhttps://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact%20\nICEYE x Avio\nhttps://www.iceye.com/hubfs/102%20Notice%20%2817.11.2026%29%20%5BENG%5D.pdf\nSpaceX et Starmind\nhttps://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nImages : ESA, NASA/Johns Hopkins APL, SpaceX, ICEYE, Avio, Patryk Sofia Lykawka et collaborateurs\nMoteur 3D : Space Engine Pro",
+      "image_url": "https://i4.ytimg.com/vi/_78dR5ogfYg/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:Nf-KfO_8Hyw",
+      "title": "Devine le stock : tu l’utilise chaque jour.",
+      "url": "https://www.youtube.com/watch?v=Nf-KfO_8Hyw",
+      "published_at": "2026-12-01T16:44:37+00:00",
+      "updated_at": "2026-12-01T17:44:11+00:00",
+      "description": "Devine le stock : tu l’utilise chaque jour.",
+      "image_url": "https://i3.ytimg.com/vi/Nf-KfO_8Hyw/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100063889127390:1700003525472602",
+      "title": "Après Intel, le gouvernement US voudrait maintenant devenir actionnaire de Nvidia.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid024cFbgB1Gi1TWZaxhUV8CxxUUWVMAva1Rhrfw7YBPa11nAn38NwtCerbZimkRhL9Xl",
+      "published_at": "2026-12-01T14:50:57+00:00",
+      "updated_at": "2026-12-01T14:50:57+00:00",
+      "description": "Après Intel, le gouvernement US voudrait maintenant devenir actionnaire de Nvidia.\n\nDonald Trump envisagerait de prendre une participation dans Nvidia, comme il l’a fait avec Intel l’année passée, lorsque Washington a acquis près de 10% de ",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/931798566_2223931388474765_4926276921131396211_n.png?stp=dst-jpg_tt6&cstp=mx1664x944&ctp=p180x540&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Rw0s2E7I9o4Q7kNvwEVgpES&_nc_oc=AdrC85CZ_I_iLUNTLUTi-YgiCjPI9vsfszSiDcV8P12TU5Zx_GYNTlm_tRofCKFYCtA&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=rXOooA64hkabmVIb1RTEoA&_nc_ss=7f389&oh=00_AQVSGRuWBtTbXZc95YUchxH8v7SU3d5sTK3nQ0aaGpD4yA&oe=6B150D0A",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:XU-q8YyjAtk",
       "title": "La business des assurances est lucrative",
       "url": "https://www.youtube.com/watch?v=XU-q8YyjAtk",
       "published_at": "2026-12-01T00:43:26+00:00",
-      "updated_at": "2026-12-01T00:57:34+00:00",
+      "updated_at": "2026-12-01T08:37:03+00:00",
       "description": "La business des assurances est lucrative. Informez-vous avant d’acheter quelque chose de trop beau.",
       "image_url": "https://i1.ytimg.com/vi/XU-q8YyjAtk/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -103,7 +151,7 @@
       "title": "Mes derniers achats pour mon portefeuille suite à la correction du marché #bourse",
       "url": "https://www.youtube.com/watch?v=oEqCbOv1Er0",
       "published_at": "2026-11-30T23:04:35+00:00",
-      "updated_at": "2026-11-30T23:07:05+00:00",
+      "updated_at": "2026-12-01T08:29:28+00:00",
       "description": "Je document mon parcours comme investisseur autonome, je ne suis pas conseiller financier, ni gestionnaire de portefeuille.\n\nCe ne sont pas des recommandations d'achat ni des suggestions d'investissement. Faites vos propres recherches avant d'investir.",
       "image_url": "https://i4.ytimg.com/vi/oEqCbOv1Er0/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -111,11 +159,23 @@
       "platform": "youtube"
     },
     {
+      "id": "facebook:100064792208382:1669436991892692",
+      "title": "Double Bonus Points PLUS ends soon!",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02Awxn9KZLgsiBDEfCZ4USHErm8UzetTG7VtYUtSM62nbatd2v2VvxsqiWGR92tgRql",
+      "published_at": "2026-11-30T22:25:22+00:00",
+      "updated_at": "2026-11-30T22:25:22+00:00",
+      "description": "Double Bonus Points PLUS ends soon!\nGet twice the Bonus Points in the LOTRO Store, PLUS bonus Virtue XP, through Wednesday, December 2nd at 11 AM Eastern! #LOTRO",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/933110293_1474741600653089_4132528862418423110_n.png?stp=dst-jpg_tt6&cstp=mx1428x851&ctp=p843x403&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=I_rO2NcepX4Q7kNvwGeI-Fp&_nc_oc=Ados-niimwAHFQ8Pe-fhv3gMvYY6Wr7r4EMLkx1rJ4ovyFODAU_D7d97Mt6STyeFT9Y&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=g5Lfwtbb1PNvrz_FgA_EHA&_nc_ss=7f389&oh=00_AQUoiFtPA7_DQ7uOHdSCBvjL2VVdXctMAWVzmrLXsa0GLA&oe=6B14D8E4",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
       "id": "youtube:2un4QnRvzug",
       "title": "Marc gagnerait toutes les courses à Rapides & Dangeureux",
       "url": "https://www.youtube.com/watch?v=2un4QnRvzug",
       "published_at": "2026-11-30T20:39:27+00:00",
-      "updated_at": "2026-11-30T21:29:43+00:00",
+      "updated_at": "2026-12-01T08:00:49+00:00",
       "description": "Marc gagnerait toutes les courses à Rapides & Dangeureux",
       "image_url": "https://i3.ytimg.com/vi/2un4QnRvzug/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -123,11 +183,23 @@
       "platform": "youtube"
     },
     {
+      "id": "facebook:100069958479615:1459280786413857",
+      "title": "This week: Afterlife at the PC Gaming Show. 👀",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid022EkqHn9v3pctXQHxi8X16E65u2p17piS1uzMAFQtXU6RBYzWgjq1NdXPbHQEQo7jl",
+      "published_at": "2026-11-30T19:00:13+00:00",
+      "updated_at": "2026-11-30T19:00:13+00:00",
+      "description": "This week: Afterlife at the PC Gaming Show. 👀\n\nTune in Thursday, Dec 3 at 12 PM PT with @pcgamer for a new look at what’s waiting beyond the veil.\n\n#PCGamingShow #GuildWars #GWAfterlife",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935881003_1459280779747191_4277837222951016471_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2gjb3QmaG1MQ7kNvwFnvs5j&_nc_oc=Adqjez2-1z4gAo790yvtpGzAw38UYzUQGDycdMHSA1AGbeawrjQCOv1rls8y7w-7Iw4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=CtwNCA1S261NC7QUgeyc1g&_nc_ss=7f389&oh=00_AQWoORwYleWw3DSI_k2G7QYZWw8_e5hkz_Ml3Y5JLJqgBQ&oe=6B150B14",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
       "id": "youtube:Tc2gGWGE7kk",
       "title": "On joue à Guess le Stock dans le secteur des services financiers 🙈 Épisode 65 de Investi",
       "url": "https://www.youtube.com/watch?v=Tc2gGWGE7kk",
       "published_at": "2026-11-30T16:44:17+00:00",
-      "updated_at": "2026-11-30T17:23:35+00:00",
+      "updated_at": "2026-12-01T07:49:55+00:00",
       "description": "On joue à Guess le Stock dans le secteur des services financiers 🙈 Épisode 65 de Investi",
       "image_url": "https://i1.ytimg.com/vi/Tc2gGWGE7kk/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -427,7 +499,7 @@
       "title": "Rubrik (RBRK) expert dans la sauvegarde de données, a continué de grimper en bourse avec tous les",
       "url": "https://www.youtube.com/watch?v=n1G8KOkxS0M",
       "published_at": "2026-11-27T01:45:03+00:00",
-      "updated_at": "2026-11-27T09:28:04+00:00",
+      "updated_at": "2026-11-29T21:09:22+00:00",
       "description": "Rubrik (RBRK) expert dans la sauvegarde de données, a continué de grimper en bourse avec tous les hacks et les pannes récentes. Ép 64 de Investi enregistré en septembre 2026.",
       "image_url": "https://i3.ytimg.com/vi/n1G8KOkxS0M/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -1807,7 +1879,7 @@
       "title": "Ce rover de la NASA se COUPE EN DEUX ! #espace #science #insolite",
       "url": "https://www.youtube.com/watch?v=SJUAg9yfA-8",
       "published_at": "2026-11-11T09:36:54+00:00",
-      "updated_at": "2026-11-18T11:16:45+00:00",
+      "updated_at": "2026-11-30T02:55:26+00:00",
       "description": "DuAxel est un prototype de rover martien de la NASA (JPL) capable de se séparer en deux. L’arrière s’ancre au sommet d’une pente et l’avant descend en rappel au bout d’un câble, qui lui fournit à la fois l’énergie et la communication. Objectif : atteindre les parois abruptes des cratères martiens, inaccessibles à Curiosity et Perseverance. Sa cible idéale : les mystérieuses traînées sombres de Mars (RSL, Recurring Slope Lineae), soupçonnées depuis 2015 d’être liées à de l’eau liquide… ou simplement à du sable sec.\n\n🎥 Images : NASA/JPL-Caltech (tests dans le désert du Mojave, 2020)\nhttps://www.nasa.gov/centers-and-facilities/jpl/this-transforming-rover-can-explore-the-toughest-terrain\n\n#nasa #mars #rover",
       "image_url": "https://i4.ytimg.com/vi/SJUAg9yfA-8/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -2635,7 +2707,7 @@
       "title": "La stagflation expliquée : du chômage ET de l'inflation après le choc pétrolier (1974-1975)",
       "url": "https://www.youtube.com/watch?v=EA2GBwKm-x8",
       "published_at": "2026-11-04T13:00:13+00:00",
-      "updated_at": "2026-11-19T16:27:54+00:00",
+      "updated_at": "2026-11-29T11:01:55+00:00",
       "description": "Le choc ralentit tout : aux États-Unis, le chômage passe de moins de 5 % en octobre 1973 à 9 % en mai 1975, et c'est la récession la plus grave de l'après-guerre jusque-là. En France, le PIB, tout ce que le pays produit, baisse de 1 % en 1975, et les demandeurs d'emploi passent d'environ 450 000 à l'été 1974 à 800 000 au printemps 1975. On attendait l'inverse : avec plus de chômeurs, les prix auraient dû se calmer. Or ils continuent de grimper en France, +13,7 % en 1974 et encore +11,8 % en 1975. Ce double mal porte un nom : la stagflation, de l'inflation et du chômage en même temps.\nLes dessins sont des illustrations.\n#Shorts #stagflation #chômage #inflation\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i2.ytimg.com/vi/EA2GBwKm-x8/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -2647,7 +2719,7 @@
       "title": "Cette fusée n’était pas censée décoller !  #espace #fusée #accident",
       "url": "https://www.youtube.com/watch?v=gG7Ue2sD8UM",
       "published_at": "2026-11-04T12:59:38+00:00",
-      "updated_at": "2026-11-07T23:35:57+00:00",
+      "updated_at": "2026-11-29T23:00:15+00:00",
       "description": "30 juin 2024, en Chine : lors d’un tir statique, la Tianlong-3 de Space Pioneer arrache ses fixations et s’envoie toute seule, sans pilote ni système de destruction. Le banc d’essai tenait 600 tonnes de poussée, les moteurs en ont développé 820. Retour sur une erreur de marge spectaculaire. 🚀💥 #espace #fusee #spacepioneers #accident #moteur",
       "image_url": "https://i4.ytimg.com/vi/gG7Ue2sD8UM/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -2851,7 +2923,7 @@
       "title": "Plan Messmer (6 mars 1974) : pourquoi la France a misé sur le nucléaire après le choc pétrolier",
       "url": "https://www.youtube.com/watch?v=vLsrNRl5h-Y",
       "published_at": "2026-11-03T10:30:33+00:00",
-      "updated_at": "2026-11-19T16:28:40+00:00",
+      "updated_at": "2026-11-30T03:51:47+00:00",
       "description": "En 1973, la France produit moins du quart de l'énergie qu'elle consomme. Elle réagit d'abord sur la route : en décembre 1973, la vitesse est limitée à 120 km/h sur autoroute et à 90 km/h sur les autres routes. Puis, le 6 mars 1974, à la télévision, le Premier ministre Pierre Messmer annonce : « Nous avons pris la décision de réaliser en 1974 et 1975 le lancement de treize centrales nucléaires. » Treize centrales à lancer en deux ans, puis six à sept réacteurs par an : c'est le plan Messmer, le pari du nucléaire pour moins dépendre du pétrole.\nLes dessins sont des illustrations.\nPhoto de Pierre Messmer (1988) : Roland Godefroy / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://commons.wikimedia.org/wiki/File:Pierre_Messmer01_(cropped_2).JPG\nPhoto d'archive (route en Oregon, novembre 1973) : David Falconer, EPA Documerica / NARA, domaine public.\n#Shorts #nucléaire #planMessmer #chocpétrolier\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i3.ytimg.com/vi/vLsrNRl5h-Y/hqdefault.jpg",
       "source_id": "eco-en-batons",
