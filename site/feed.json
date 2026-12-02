@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-01T19:32:42.031027+00:00",
+  "generated_at": "2026-12-02T16:12:47.312603+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
-      "item_count": 116
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "item_count": 120
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
-      "item_count": 32
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "item_count": 33
     },
     {
       "id": "alex-demers-finance360",
@@ -41,8 +41,8 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
-      "item_count": 30
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "item_count": 31
     },
     {
       "id": "guild-wars",
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
       "item_count": 19
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
-      "item_count": 51
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "item_count": 52
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
-      "item_count": 43
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "item_count": 44
     },
     {
       "id": "traders-360",
@@ -81,11 +81,119 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-01T19:32:42.031027+00:00",
-      "item_count": 44
+      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "item_count": 45
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1671443218358736",
+      "title": "UPDATE: The game worlds have reopened. #LOTRO",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0ipnKyyeNAbEGk8iCV1cExnGeUs9vmAknQ1z29HiUsEN2YhhJqSQVg99WMZwRpkh8l",
+      "published_at": "2026-12-02T15:18:50+00:00",
+      "updated_at": "2026-12-02T15:18:50+00:00",
+      "description": "UPDATE: The game worlds have reopened. #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:8hagIF3UvLE",
+      "title": "Investi LIVE mercredi 3 juin 13h",
+      "url": "https://www.youtube.com/watch?v=8hagIF3UvLE",
+      "published_at": "2026-12-02T15:06:50+00:00",
+      "updated_at": "2026-12-02T15:06:52+00:00",
+      "description": "Made with Restream. Livestream on 30+ platforms at once via https://restream.io\n\nRestream helps you multistream & reach your audience, wherever they are.",
+      "image_url": "https://i1.ytimg.com/vi/8hagIF3UvLE/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100063889127390:1701173175355637",
+      "title": "Je suis actionnaire de BMO depuis 2020 avec un prix d’achat moyen de 103,18$. Aujourd’hui, cette position représente env",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0t2iAWpYWxzUQv55T6fC7H7Q3dCruNihfRU5Z7B3KvHGtAjCxJCXJhQwQERkcaEqkl",
+      "published_at": "2026-12-02T14:54:51+00:00",
+      "updated_at": "2026-12-02T14:54:51+00:00",
+      "description": "Je suis actionnaire de BMO depuis 2020 avec un prix d’achat moyen de 103,18$. Aujourd’hui, cette position représente environ 4% de mon portefeuille.\n\nCe matin, BMO et Banque Scotia ouvrent le bal des résultats financiers des 6 grandes banqu",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/931335346_1809614033579962_2039658835174914275_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LxpB-PwPSh8Q7kNvwH4FTzJ&_nc_oc=AdqvkOYttKn1wL_F1SFsExxtoenM0l0wI0FM2K3VqYJmXMrcXx3zAs_Pg9-334dsrPo&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=okhsIsnA-4dfdAI3Im7ZdA&_nc_ss=7f389&oh=00_AQWe9TfRENkKFlhZVSFzWPC3qnNaBBsOttjPQ88tOzTmnA&oe=6B162C31",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:8J1yaOHAvwM",
+      "title": "Notre podcast c’est lui dans le fond : son analyse fondamental et son humour ❤️",
+      "url": "https://www.youtube.com/watch?v=8J1yaOHAvwM",
+      "published_at": "2026-12-02T13:39:11+00:00",
+      "updated_at": "2026-12-02T14:01:46+00:00",
+      "description": "Notre podcast c’est lui dans le fond : son analyse fondamental et son humour ❤️",
+      "image_url": "https://i1.ytimg.com/vi/8J1yaOHAvwM/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:LCO8WS1OGRI",
+      "title": "Pourquoi la Chine lance-t-elle une fusée de 400 tonnes depuis un bateau ? 🚀",
+      "url": "https://www.youtube.com/watch?v=LCO8WS1OGRI",
+      "published_at": "2026-12-02T09:31:09+00:00",
+      "updated_at": "2026-12-02T10:22:37+00:00",
+      "description": "Une boule de feu recouvre le pont, puis Gravity-1 surgit du nuage. Cette fusée chinoise de 30 mètres décolle en pleine mer. L’intérêt d’un pas de tir flottant ? Le navire peut changer de position selon l’orbite visée et placer les zones de retombée des étages en plein océan, loin des villages.\n\n#Gravity1 #LancementSpatial #Shorts",
+      "image_url": "https://i1.ytimg.com/vi/LCO8WS1OGRI/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1606831324815374",
+      "title": "📚 𝗗𝗲𝘂𝘅 𝗿𝗲𝗻𝗰𝗼𝗻𝘁𝗿𝗲𝘀 𝗱’𝗮𝘂𝘁𝗿𝗶𝗰𝗲𝘀 𝗮̀ 𝗹𝗮 𝗕𝗶𝗯𝗹𝗶𝗼𝘁𝗵𝗲̀𝗾𝘂𝗲 𝗦𝘆𝗹𝘃𝗶𝗲-𝗧𝗵𝗼𝘂𝗶𝗻!",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid024mkhR3JmK7fuEpMfcrcAQi36JLnZSzVR38Wtx4xxsCMbgDAtcogg7Ct4vmRVrYGjl",
+      "published_at": "2026-12-02T00:00:04+00:00",
+      "updated_at": "2026-12-02T00:00:04+00:00",
+      "description": "📚 𝗗𝗲𝘂𝘅 𝗿𝗲𝗻𝗰𝗼𝗻𝘁𝗿𝗲𝘀 𝗱’𝗮𝘂𝘁𝗿𝗶𝗰𝗲𝘀 𝗮̀ 𝗹𝗮 𝗕𝗶𝗯𝗹𝗶𝗼𝘁𝗵𝗲̀𝗾𝘂𝗲 𝗦𝘆𝗹𝘃𝗶𝗲-𝗧𝗵𝗼𝘂𝗶𝗻!\n\nUne romance de Noël ou une jasette sur les coulisses de l’écriture? En décembre, on vous propose les deux!\n\n🎄 💬 𝗝𝗲𝘂𝗱𝗶 𝟯 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲 𝗮̀ 𝟭𝟴 𝗵 | 𝗖𝗵𝗮𝗻𝘁𝗮𝗹 𝗕𝗿𝗼𝗱𝗲𝘂𝗿\nPlongez dans l’ambi",
+      "image_url": null,
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:jIG7BJzXkL8",
+      "title": "Marc s’appelait jadis Mark",
+      "url": "https://www.youtube.com/watch?v=jIG7BJzXkL8",
+      "published_at": "2026-12-01T23:39:14+00:00",
+      "updated_at": "2026-12-02T08:02:22+00:00",
+      "description": "Marc s’appelait jadis Mark. On parle de REIT dans un excellent franglais.",
+      "image_url": "https://i3.ytimg.com/vi/jIG7BJzXkL8/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:so0WHYkzuq0",
+      "title": "RIP Warren 🐐",
+      "url": "https://www.youtube.com/watch?v=so0WHYkzuq0",
+      "published_at": "2026-12-01T23:38:37+00:00",
+      "updated_at": "2026-12-02T07:09:29+00:00",
+      "description": "RIP Warren 🐐",
+      "image_url": "https://i4.ytimg.com/vi/so0WHYkzuq0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:7RybC4PuOnU",
+      "title": "13 ans de Leçons Financières en 15 min | Investisseur Québécois",
+      "url": "https://www.youtube.com/watch?v=7RybC4PuOnU",
+      "published_at": "2026-12-01T23:00:23+00:00",
+      "updated_at": "2026-12-02T00:22:01+00:00",
+      "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes + un abonnement gratuit à mon infolettre. Inscrivez-vous ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 359\nVous pourriez vous retrouver à 55-60 ans et être encore dépendant de votre prochaine paie. Après 13 ans d'investissement en bourse, je vous partage quelques leçons sur l'argent qui risquent de remettre en question votre définition de la réussite financière. Un épisode à écouter avant de prendre votre prochaine grosse décision financière.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n\n00:00 Intro\n00:22 L'inflation du train de vie\n03:46 Devenir propriétaire?\n07:32 Rendement à tout prix\n10:34 Rabais de 50%\n10:53 Votre patrimoine en 2040\n13:56 Conclusion",
+      "image_url": "https://i4.ytimg.com/vi/7RybC4PuOnU/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064655653099:1606660484832458",
       "title": "𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗮𝘁𝗶𝗼𝗻 𝗟𝗼𝗶𝘀𝗶𝗿𝘀 & 𝗖𝘂𝗹𝘁𝘂𝗿𝗲 ",
@@ -115,7 +223,7 @@
       "title": "Devine le stock : tu l’utilise chaque jour.",
       "url": "https://www.youtube.com/watch?v=Nf-KfO_8Hyw",
       "published_at": "2026-12-01T16:44:37+00:00",
-      "updated_at": "2026-12-01T17:44:11+00:00",
+      "updated_at": "2026-12-02T07:18:26+00:00",
       "description": "Devine le stock : tu l’utilise chaque jour.",
       "image_url": "https://i3.ytimg.com/vi/Nf-KfO_8Hyw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -185,11 +293,11 @@
     {
       "id": "facebook:100069958479615:1459280786413857",
       "title": "This week: Afterlife at the PC Gaming Show. 👀",
-      "url": "https://www.facebook.com/GuildWars/posts/pfbid022EkqHn9v3pctXQHxi8X16E65u2p17piS1uzMAFQtXU6RBYzWgjq1NdXPbHQEQo7jl",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid035cF1uoWY5SvRUPcR9tGPP8f21pxVRX5zzDD7sNm6AUGtmddowZLUAB8QJMx9keKvl",
       "published_at": "2026-11-30T19:00:13+00:00",
       "updated_at": "2026-11-30T19:00:13+00:00",
       "description": "This week: Afterlife at the PC Gaming Show. 👀\n\nTune in Thursday, Dec 3 at 12 PM PT with @pcgamer for a new look at what’s waiting beyond the veil.\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935881003_1459280779747191_4277837222951016471_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2gjb3QmaG1MQ7kNvwFnvs5j&_nc_oc=Adqjez2-1z4gAo790yvtpGzAw38UYzUQGDycdMHSA1AGbeawrjQCOv1rls8y7w-7Iw4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=CtwNCA1S261NC7QUgeyc1g&_nc_ss=7f389&oh=00_AQWoORwYleWw3DSI_k2G7QYZWw8_e5hkz_Ml3Y5JLJqgBQ&oe=6B150B14",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935881003_1459280779747191_4277837222951016471_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2gjb3QmaG1MQ7kNvwHGEfXs&_nc_oc=AdrjWDuWPdh_M_2SyxyaoN-vGnHVceUHfrYkmLPlQhx6srdCptD4y79l9BwoTnceBWQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=kK_i3VmPPg9Hpno-eVS2ZA&_nc_ss=7f389&oh=00_AQWv34Lmrnm3OB3z5IOFAyYYdmfIYne6zQclaGa4ojWdUg&oe=6B162454",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -223,7 +331,7 @@
       "title": "Quand le pessimisme s'empare du marché, les aubaines se multiplient en bourse #investissement",
       "url": "https://www.youtube.com/watch?v=h5axT4G9K1Q",
       "published_at": "2026-11-29T23:08:34+00:00",
-      "updated_at": "2026-11-30T07:47:24+00:00",
+      "updated_at": "2026-12-02T00:25:31+00:00",
       "description": "Les baisses généralisées sont souvent les meilleurs moments pour dénicher d'excellentes entreprises à rabais.\n\nLa peur des autres investisseurs peut devenir votre opportunité d'investissement à long terme.",
       "image_url": "https://i1.ytimg.com/vi/h5axT4G9K1Q/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -283,7 +391,7 @@
       "title": "Microsoft est considéré par plusieurs experts comme la plus grande entreprise de cybersécurité au",
       "url": "https://www.youtube.com/watch?v=wesyezQPHCY",
       "published_at": "2026-11-29T16:41:39+00:00",
-      "updated_at": "2026-11-30T07:17:29+00:00",
+      "updated_at": "2026-12-02T10:03:41+00:00",
       "description": "Microsoft est considéré par plusieurs experts comme la plus grande entreprise de cybersécurité au monde. Mais ses produits sont rarement sexy.",
       "image_url": "https://i4.ytimg.com/vi/wesyezQPHCY/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -379,7 +487,7 @@
       "title": "Après une gaffe qui a causé une panne à près de 80% du Fortune 500 en juillet 2024, Crowdstrike a",
       "url": "https://www.youtube.com/watch?v=d_5K2OA7eXs",
       "published_at": "2026-11-28T00:43:09+00:00",
-      "updated_at": "2026-11-28T07:57:00+00:00",
+      "updated_at": "2026-11-30T23:25:46+00:00",
       "description": "Après une gaffe qui a causé une panne à près de 80% du Fortune 500 en juillet 2024, Crowdstrike a bondi de 300% depuis.",
       "image_url": "https://i1.ytimg.com/vi/d_5K2OA7eXs/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -1411,7 +1519,7 @@
       "title": "J’ai plus du 1/3 de mon portefeuille qui est déjà exposé au trade sur l'IA",
       "url": "https://www.youtube.com/watch?v=r6yExJZbMUU",
       "published_at": "2026-11-15T22:27:54+00:00",
-      "updated_at": "2026-11-18T23:43:13+00:00",
+      "updated_at": "2026-11-30T15:28:30+00:00",
       "description": "Avec plus du tiers de mon portefeuille qui est déjà exposé au trade sur l'IA, je ne compte pas grossir davantage mon exposition.\n\nMême après la récente chute du Nasdaq, je ne vois pas d'entreprises sous-évaluées par le marché dans le secteur de la tech.",
       "image_url": "https://i3.ytimg.com/vi/r6yExJZbMUU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2899,7 +3007,7 @@
       "title": "1981 : un crédit immobilier à 18,6 % aux États-Unis, ce que l'argent cher a coûté aux familles",
       "url": "https://www.youtube.com/watch?v=PXJGviVtFkQ",
       "published_at": "2026-11-03T15:30:17+00:00",
-      "updated_at": "2026-11-20T13:57:45+00:00",
+      "updated_at": "2026-11-30T19:41:36+00:00",
       "description": "En octobre 1981, aux États-Unis, un crédit immobilier à 30 ans coûte en moyenne 18,6 % par an. Sur 100 000 dollars empruntés à ce taux, on paie environ 18 600 dollars d'intérêts la première année, et presque rien du prêt lui-même. L'emploi paie aussi : fin 1982, le chômage américain atteint 10,8 %, le plus haut de l'après-guerre. Et pourtant, en 1981, le baril vaut encore plus de 35 dollars, alors que l'inflation américaine tombe de près de 15 % à moins de 4 % : ce n'est donc pas le pétrole qui a cédé, c'est l'argent cher qui a cassé les prix.\nLes dessins sont des illustrations.\nMontants datés, en dollars de l'époque.\nExplication générale, pas un conseil en investissement.\n#Shorts #crédit #inflation #économie\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i1.ytimg.com/vi/PXJGviVtFkQ/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -2911,7 +3019,7 @@
       "title": "Paul Volcker : comment des taux à près de 20 % ont cassé l'inflation américaine (1979-1981)",
       "url": "https://www.youtube.com/watch?v=MjHAp8Kh2ag",
       "published_at": "2026-11-03T13:00:18+00:00",
-      "updated_at": "2026-11-19T16:30:15+00:00",
+      "updated_at": "2026-11-30T13:49:12+00:00",
       "description": "En août 1979, Paul Volcker prend la tête de la banque centrale américaine, alors que l'inflation dépasse 11 % sur un an. Son arme : le taux d'intérêt, c'est-à-dire le prix auquel on emprunte. Plus il est haut, plus emprunter coûte cher, donc moins on dépense, et moins les vendeurs peuvent monter leurs prix. Volcker serre : le taux de la banque centrale monte jusqu'à près de 20 % en 1981. Comment on casse une inflation : en rendant l'argent si cher qu'on dépense moins.\nLes dessins sont des illustrations.\nExplication générale, pas un conseil en investissement.\nPhoto de Paul Volcker (1989) : Universitätsarchiv St.Gallen (HSG) / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), https://commons.wikimedia.org/wiki/File:Paul_A._Volcker_(James_D._Wolfensohn)_am_19._Symposium_1989-HSGH_022-000765_(cropped)_(2).jpg\n#Shorts #inflation #tauxdintérêt #économie\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i2.ytimg.com/vi/MjHAp8Kh2ag/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -3067,7 +3175,7 @@
       "title": "Derrière le boom de l'IA, beaucoup de fournisseurs comptent sur les dépenses des hyperscalers #capex",
       "url": "https://www.youtube.com/watch?v=GCAxkoGrGLQ",
       "published_at": "2026-11-02T00:00:47+00:00",
-      "updated_at": "2026-11-05T04:10:52+00:00",
+      "updated_at": "2026-11-30T17:22:36+00:00",
       "description": "Derrière le boom de l'IA, beaucoup d'entreprises comptent sur les dépenses des 4 mêmes clients.\nSelon moi, le plus gros risque du trade sur l'IA, c'est que la croissance anticipée des différents fournisseurs dépend essentiellement des investissements de Meta, Google, Microsoft et Amazon dans leurs infrastructures.",
       "image_url": "https://i4.ytimg.com/vi/GCAxkoGrGLQ/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
