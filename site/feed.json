@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-02T16:12:47.312603+00:00",
+  "generated_at": "2026-12-03T18:15:06.005218+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
-      "item_count": 120
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "item_count": 124
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
-      "item_count": 33
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "item_count": 34
     },
     {
       "id": "alex-demers-finance360",
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
       "item_count": 31
     },
     {
@@ -51,8 +51,8 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
-      "item_count": 19
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "item_count": 20
     },
     {
       "id": "lotro",
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
-      "item_count": 52
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "item_count": 53
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
-      "item_count": 44
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "item_count": 45
     },
     {
       "id": "traders-360",
@@ -81,11 +81,119 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-02T16:12:47.312603+00:00",
-      "item_count": 45
+      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "item_count": 46
     }
   ],
   "items": [
+    {
+      "id": "facebook:100069958479615:1462323216109614",
+      "title": "A few hours to go, Tyrians. 🕯️",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid02it4LsJfeGPskx3QzAb8rAzzDNJsDDJ6XmVQdyF7RWSKTgsKk85Vzd8nMUGsZm4w1l",
+      "published_at": "2026-12-03T18:00:57+00:00",
+      "updated_at": "2026-12-03T18:00:57+00:00",
+      "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZF8s44yqergQ7kNvwFuqLMF&_nc_oc=Adp0-VQOocJx8dEIYQ6RqvbkuDfpLmq_hfqtX0mq9qeMGom7mrG9820w9Ox325u0jVo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=YB1-DVC2tt1SS4evS1FQfg&_nc_ss=7f389&oh=00_AQXjckERzzOBxQFQpAyddIX4F1azrIoMZafL4znJkVfkQg&oe=6B1774A5",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100064792208382:1672756191560772",
+      "title": "Yuletide Savings is back! Get special deals each week in December!",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0ns9YMNav8MFuU9ZEqD4hRdUEDeKWn3qM9Gg8T1CdiTQMsMEwWuB7XZRW3pTArbQql",
+      "published_at": "2026-12-03T17:26:56+00:00",
+      "updated_at": "2026-12-03T17:26:56+00:00",
+      "description": "Yuletide Savings is back! Get special deals each week in December!\nNow through December 10th, get:\n35% off Inventory Slots\n40% off Sorceress Quick Start Bundles\n75% off Warsteed Upgrades and Cosmetics\nNow through December 10th! #LOTRO",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936231399_1905404883779629_1454310050622245909_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a85KAcbbAokQ7kNvwE6rypH&_nc_oc=Ado1yljxBMF34ZvOoqpcSLonrRgsPhbgxpYkLlBoFfiCY6hWVS4AK-TnrNnhXlBH1sw&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=VLk3KlxyLNbfmK7UecuIHg&_nc_ss=7f389&oh=00_AQUhYxzWEJzaFW2setkpC71KOHOtSCK1kfoIDeT_v78jSQ&oe=6B178CFE",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100063889127390:1702477465225208",
+      "title": "Je suis actionnaire de BRP depuis la 1ère annonce de tarifs douaniers en avril 2025, avec un prix d’achat moyen de 57$.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid027f4ijzqhFhy9NAshVBHRvSLPcVEYYmC1eTfEMDeJYazk1wFR1XS97W2S4itiW9TZl",
+      "published_at": "2026-12-03T17:01:11+00:00",
+      "updated_at": "2026-12-03T17:01:11+00:00",
+      "description": "Je suis actionnaire de BRP depuis la 1ère annonce de tarifs douaniers en avril 2025, avec un prix d’achat moyen de 57$.\n\nEn un an, les revenus ont augmenté de 10% mais les tarifs américains continuent de gruger les marges et les profits de ",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936321090_1132744262979421_6352299145832192361_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JszWLlXWmdcQ7kNvwERhXnz&_nc_oc=Adpjcbc1GeVuGCCUBsFwiBDwVoyh_sr8nqpYoMg5V-6_ErNn98GTpVqJEyRIDyPQnJ0&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=jMivovDx33RH_TtZ-1TAVQ&_nc_ss=7f389&oh=00_AQX_335c2TQ-ktzwwdxoUWrU4119Cj9bCgRH1loB655qnQ&oe=6B179E15",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:PeDUTPWoaXY",
+      "title": "Un quart de degré qui pourrait bouleverser la physique !",
+      "url": "https://www.youtube.com/watch?v=PeDUTPWoaXY",
+      "published_at": "2026-12-03T17:00:15+00:00",
+      "updated_at": "2026-12-03T17:00:16+00:00",
+      "description": "La plus vieille lumière observable de l’Univers aurait-elle changé d’orientation pendant son voyage ? Des analyses du fond diffus cosmologique suggèrent une légère rotation de sa polarisation : à peine un quart de degré. Derrière ce décalage pourrait se cacher une interaction encore inconnue. \n\nSources :\nhttps://arxiv.org/abs/2202.13919\nhttps://arxiv.org/abs/2205.13962\nhttps://arxiv.org/abs/2509.13654\nhttps://journals.aps.org/prd/abstract/10.1103/hcsm-39qw\nhttps://arxiv.org/abs/2203.08560\nhttps://www.mpa-garching.mpg.de/1137699/hl202602\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nMoteur 3D : Space Engine Pro",
+      "image_url": "https://i1.ytimg.com/vi/PeDUTPWoaXY/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1608784561286717",
+      "title": "Les Chevaliers De Colomb Conseil 8632 Lavaltrie vous invitent à leur incontournable 𝗱𝗲́𝗷𝗲𝘂𝗻𝗲𝗿 𝗰𝗼𝗹𝗼𝗺𝗯𝗶𝗲𝗻! Venez savourer ",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02spb2zLWUKo19hr3XpMJuxEhD6rqKQKT66dj1mUmCeUT1RmxK7ULqa8KwBwqYgPvhl",
+      "published_at": "2026-12-03T16:53:06+00:00",
+      "updated_at": "2026-12-03T16:53:06+00:00",
+      "description": "Les Chevaliers De Colomb Conseil 8632 Lavaltrie vous invitent à leur incontournable 𝗱𝗲́𝗷𝗲𝘂𝗻𝗲𝗿 𝗰𝗼𝗹𝗼𝗺𝗯𝗶𝗲𝗻! Venez savourer un délicieux repas du dimanche en famille ou entre amis. 😋\n\n👉 𝗣𝗿𝗶𝘅 𝗱'𝗲𝗻𝘁𝗿𝗲́𝗲 :\nAdulte : 12,50 $ | 6 à 12 ans : 9 $ | 5 a",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/932346787_1186469070584929_2706363148849292824_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kwP8KWbjsNIQ7kNvwHa5MZQ&_nc_oc=AdqoakXVk76AVfQcm9JEG8MMkmCqHGNA6u48Jw3TXeodEm_6hOvvyvYCBUUveASmACI&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=o2BB5VwmDf8xjGPrv4ax1Q&_nc_ss=7f389&oh=00_AQULDrQBmQqE2VOUvek6UPlUTGbkZjiP184A8qYSodTdew&oe=6B17958C",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:tPxG1t5D1PM",
+      "title": "Comment évaluer un conseiller financier et faire le bon choix?",
+      "url": "https://www.youtube.com/watch?v=tPxG1t5D1PM",
+      "published_at": "2026-12-03T16:42:04+00:00",
+      "updated_at": "2026-12-03T17:07:31+00:00",
+      "description": "Comment évaluer un conseiller financier et faire le bon choix?",
+      "image_url": "https://i1.ytimg.com/vi/tPxG1t5D1PM/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:fTM2sdIj2Ro",
+      "title": "Salesforce ($CRM) chute de plus de 10 % après la fermeture des marchés, malgré des résultats",
+      "url": "https://www.youtube.com/watch?v=fTM2sdIj2Ro",
+      "published_at": "2026-12-03T00:44:58+00:00",
+      "updated_at": "2026-12-03T08:19:22+00:00",
+      "description": "Salesforce ($CRM) chute de plus de 10 % après la fermeture des marchés, malgré des résultats trimestriels supérieurs aux attentes. * Revenus : 11,63 G$ (+13 %) * Bénéfice ajusté par action : 4,14 $, supérieur aux attentes * Carnet de commandes à court terme : 33,6 G$ (+14 %) * Prévisions annuelles revues à la hausse Le problème? Les prévisions du prochain trimestre sont inférieures aux attentes des analystes. Le titre a déjà perdu près de 27 % depuis le début de l’année, avant même cette chute.",
+      "image_url": "https://i3.ytimg.com/vi/fTM2sdIj2Ro/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:MepzKySMBZ0",
+      "title": "Amazon vient de faire trois annonces majeures lors de sa conférence AWS re:Invent, les 1er et 2",
+      "url": "https://www.youtube.com/watch?v=MepzKySMBZ0",
+      "published_at": "2026-12-02T21:40:05+00:00",
+      "updated_at": "2026-12-03T08:17:13+00:00",
+      "description": "Amazon vient de faire trois annonces majeures lors de sa conférence AWS re:Invent, les 1er et 2 décembre 2026. L'entreprise attaque simultanément le marché des LLM et celui des puces de Nvidia 🔥",
+      "image_url": "https://i2.ytimg.com/vi/MepzKySMBZ0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:4eFaBllF9JQ",
+      "title": "7 émotions pour Warren",
+      "url": "https://www.youtube.com/watch?v=4eFaBllF9JQ",
+      "published_at": "2026-12-02T17:40:10+00:00",
+      "updated_at": "2026-12-03T07:37:20+00:00",
+      "description": "7 émotions pour Warren",
+      "image_url": "https://i1.ytimg.com/vi/4eFaBllF9JQ/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1671443218358736",
       "title": "UPDATE: The game worlds have reopened. #LOTRO",
@@ -103,7 +211,7 @@
       "title": "Investi LIVE mercredi 3 juin 13h",
       "url": "https://www.youtube.com/watch?v=8hagIF3UvLE",
       "published_at": "2026-12-02T15:06:50+00:00",
-      "updated_at": "2026-12-02T15:06:52+00:00",
+      "updated_at": "2026-12-03T08:27:23+00:00",
       "description": "Made with Restream. Livestream on 30+ platforms at once via https://restream.io\n\nRestream helps you multistream & reach your audience, wherever they are.",
       "image_url": "https://i1.ytimg.com/vi/8hagIF3UvLE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -127,7 +235,7 @@
       "title": "Notre podcast c’est lui dans le fond : son analyse fondamental et son humour ❤️",
       "url": "https://www.youtube.com/watch?v=8J1yaOHAvwM",
       "published_at": "2026-12-02T13:39:11+00:00",
-      "updated_at": "2026-12-02T14:01:46+00:00",
+      "updated_at": "2026-12-03T07:25:43+00:00",
       "description": "Notre podcast c’est lui dans le fond : son analyse fondamental et son humour ❤️",
       "image_url": "https://i1.ytimg.com/vi/8J1yaOHAvwM/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -139,7 +247,7 @@
       "title": "Pourquoi la Chine lance-t-elle une fusée de 400 tonnes depuis un bateau ? 🚀",
       "url": "https://www.youtube.com/watch?v=LCO8WS1OGRI",
       "published_at": "2026-12-02T09:31:09+00:00",
-      "updated_at": "2026-12-02T10:22:37+00:00",
+      "updated_at": "2026-12-03T07:02:52+00:00",
       "description": "Une boule de feu recouvre le pont, puis Gravity-1 surgit du nuage. Cette fusée chinoise de 30 mètres décolle en pleine mer. L’intérêt d’un pas de tir flottant ? Le navire peut changer de position selon l’orbite visée et placer les zones de retombée des étages en plein océan, loin des villages.\n\n#Gravity1 #LancementSpatial #Shorts",
       "image_url": "https://i1.ytimg.com/vi/LCO8WS1OGRI/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -247,7 +355,7 @@
       "title": "La business des assurances est lucrative",
       "url": "https://www.youtube.com/watch?v=XU-q8YyjAtk",
       "published_at": "2026-12-01T00:43:26+00:00",
-      "updated_at": "2026-12-01T08:37:03+00:00",
+      "updated_at": "2026-12-03T07:21:50+00:00",
       "description": "La business des assurances est lucrative. Informez-vous avant d’acheter quelque chose de trop beau.",
       "image_url": "https://i1.ytimg.com/vi/XU-q8YyjAtk/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -307,7 +415,7 @@
       "title": "On joue à Guess le Stock dans le secteur des services financiers 🙈 Épisode 65 de Investi",
       "url": "https://www.youtube.com/watch?v=Tc2gGWGE7kk",
       "published_at": "2026-11-30T16:44:17+00:00",
-      "updated_at": "2026-12-01T07:49:55+00:00",
+      "updated_at": "2026-12-03T08:07:48+00:00",
       "description": "On joue à Guess le Stock dans le secteur des services financiers 🙈 Épisode 65 de Investi",
       "image_url": "https://i1.ytimg.com/vi/Tc2gGWGE7kk/hqdefault.jpg",
       "source_id": "investi-qc",
