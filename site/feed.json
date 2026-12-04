@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-04T09:44:39.533240+00:00",
+  "generated_at": "2026-12-04T19:09:18.677989+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
-      "item_count": 126
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "item_count": 127
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
       "item_count": 31
     },
     {
@@ -49,9 +49,9 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
       "item_count": 20
     },
     {
@@ -59,33 +59,81 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
-      "item_count": 53
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "item_count": 54
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
-      "item_count": 45
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "item_count": 46
     },
     {
       "id": "traders-360",
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
-      "item_count": 46
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "item_count": 47
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1674222244747500",
+      "title": "The latest Casual Stroll looks at the cartography of Draugardh! Now available on our YouTube channel: https://youtu.be/_",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid029dByD2BHF2eKFDb35RZH9LP6TR2fUDeuD2NvFYYvgsxmpbCkgV1ytKjR1DSfAJ2xl",
+      "published_at": "2026-12-04T18:13:22+00:00",
+      "updated_at": "2026-12-04T18:13:22+00:00",
+      "description": "The latest Casual Stroll looks at the cartography of Draugardh! Now available on our YouTube channel: https://youtu.be/_v7yK7egsYk #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:lr4LSp77u1k",
+      "title": "Qui ici s’y connait en rendement de taux obligataire?",
+      "url": "https://www.youtube.com/watch?v=lr4LSp77u1k",
+      "published_at": "2026-12-04T16:44:26+00:00",
+      "updated_at": "2026-12-04T17:18:58+00:00",
+      "description": "Qui ici s’y connait en rendement de taux obligataire?",
+      "image_url": "https://i1.ytimg.com/vi/lr4LSp77u1k/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1609851781179995",
+      "title": "Il semblerait que le père Noël ait fait quelques heureux lors de son passage à Lavaltrie le 28 novembre dernier! 🎅🎁🎄",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02rAhfks8YtzBiPXvPT4rfWeqrTsqVYKap8x9w83ieAj52rHeWhrBZGj1TD6guvHXal",
+      "published_at": "2026-12-04T15:51:52+00:00",
+      "updated_at": "2026-12-04T15:51:52+00:00",
+      "description": "Il semblerait que le père Noël ait fait quelques heureux lors de son passage à Lavaltrie le 28 novembre dernier! 🎅🎁🎄\n\nOn espère que vos enfants garderont d’aussi beaux souvenirs de cette journée que nous avons eu de plaisir à l’organiser.\n\n",
+      "image_url": null,
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100063889127390:1703625541777067",
+      "title": "50 milliards de revenus, ce n’est plus assez pour impressionner les investisseurs.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid026S5XMVuHf1DrSKLrR1kVJjZksU727j7J62fsrVi1pLJDBDwTcz2djjJXmZwk1Vpcl",
+      "published_at": "2026-12-04T15:32:03+00:00",
+      "updated_at": "2026-12-04T15:32:03+00:00",
+      "description": "50 milliards de revenus, ce n’est plus assez pour impressionner les investisseurs.\n\nLe Nasdaq tombe dans le rouge après des informations selon lesquelles le rythme de revenus annualisé d’OpenAI stagne autour de 50 milliards depuis deux mois",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/936121832_1198559422698530_8171019482181948781_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KGWurLGyn00Q7kNvwFoyE8W&_nc_oc=AdpFTz_X95NIyuAY8_0W407_G_L35892DXXnbHLk_YW6LTRCwRq2deRf6CdSSIhdoOQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=hEax2bLi-dG-p_RagsnICA&_nc_ss=7f389&oh=00_AQU5klWvKTILnw_MJYbTxQIhtSsL77Oxst6LzTx21nHrsQ&oe=6B18CF42",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:QWQWrmftdpU",
       "title": "Merci à tous d’être embarqué dans le bateau Investi",
@@ -113,11 +161,11 @@
     {
       "id": "facebook:100069958479615:1462323216109614",
       "title": "A few hours to go, Tyrians. 🕯️",
-      "url": "https://www.facebook.com/GuildWars/posts/pfbid02it4LsJfeGPskx3QzAb8rAzzDNJsDDJ6XmVQdyF7RWSKTgsKk85Vzd8nMUGsZm4w1l",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid0fLR9x93HR9VH7EKNRFwHZzqXWEErQ56GCaf7E76Xw3PsGYaKzWwPhSQ84qWtEN7nl",
       "published_at": "2026-12-03T18:00:57+00:00",
       "updated_at": "2026-12-03T18:00:57+00:00",
       "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZF8s44yqergQ7kNvwFuqLMF&_nc_oc=Adp0-VQOocJx8dEIYQ6RqvbkuDfpLmq_hfqtX0mq9qeMGom7mrG9820w9Ox325u0jVo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=YB1-DVC2tt1SS4evS1FQfg&_nc_ss=7f389&oh=00_AQXjckERzzOBxQFQpAyddIX4F1azrIoMZafL4znJkVfkQg&oe=6B1774A5",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwEPYm4P&_nc_oc=AdqIcxh5-nZbnW82j0dWjr7RDn6nimCt50r2sCuDGUayzzesHynQ8AmDbO1LQdr6964&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Ysy-cbGgPFEY0osulp-sWg&_nc_ss=7f389&oh=00_AQWknmqKUwu1G5x9GkdFe9EnmirW9h8AVUiB1oU4lIwsNQ&oe=6B18FE65",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -391,7 +439,7 @@
       "title": "Mes derniers achats pour mon portefeuille suite à la correction du marché #bourse",
       "url": "https://www.youtube.com/watch?v=oEqCbOv1Er0",
       "published_at": "2026-11-30T23:04:35+00:00",
-      "updated_at": "2026-12-01T08:29:28+00:00",
+      "updated_at": "2026-12-03T22:46:48+00:00",
       "description": "Je document mon parcours comme investisseur autonome, je ne suis pas conseiller financier, ni gestionnaire de portefeuille.\n\nCe ne sont pas des recommandations d'achat ni des suggestions d'investissement. Faites vos propres recherches avant d'investir.",
       "image_url": "https://i4.ytimg.com/vi/oEqCbOv1Er0/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2983,7 +3031,7 @@
       "title": "Octobre 1973 : la guerre, l'embargo arabe, et un baril près de quatre fois plus cher",
       "url": "https://www.youtube.com/watch?v=-8nVSKfsv50",
       "published_at": "2026-11-04T08:00:31+00:00",
-      "updated_at": "2026-11-28T20:06:20+00:00",
+      "updated_at": "2026-12-03T17:21:18+00:00",
       "description": "Le 6 octobre 1973, l'Égypte et la Syrie attaquent Israël. Dix jours plus tard, six pays du Golfe relèvent seuls de 70 % le prix de référence du baril, à plus de 5 dollars. Le lendemain, les pays arabes annoncent une baisse de leur production de 5 % par mois. Le 19 octobre, le président américain Richard Nixon demande 2,2 milliards de dollars d'aide pour Israël ; le roi Fayçal annonce alors l'embargo total, c'est-à-dire l'interdiction de vendre du pétrole aux États-Unis, une mesure qui vise aussi les Pays-Bas. Pourtant, le pétrole ne disparaît pas : dans le monde, plus de neuf barils sur dix continuent d'arriver, mais de plus en plus cher. Au 1er janvier 1974, le baril est affiché à 11,65 dollars, près de quatre fois son prix d'avant.\nFaits rapportés et datés, sans prendre parti. Les dessins sont des illustrations.\nMontants datés, en dollars de l'époque.\nMinistres du pétrole : Central Intelligence Agency / Wikimedia Commons, domaine public.\nRichard Nixon, Golda Meir et Henry Kissinger (novembre 1973) : White House Photo Office (Nixon Library), domaine public.\nDimanche sans voiture aux Pays-Bas (4 novembre 1973) : Rob Mieremet / Anefo (Nationaal Archief), CC0 ; cuves du port d'Amsterdam (2 novembre 1973) : Anefo (Nationaal Archief), CC0.\n#Shorts #chocpétrolier #OPEP #histoire\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i2.ytimg.com/vi/-8nVSKfsv50/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -3103,7 +3151,7 @@
       "title": "Du baril à la baguette : comment le choc pétrolier est entré dans vos prix (+13,7 % en 1974)",
       "url": "https://www.youtube.com/watch?v=R8_GPX7MbOk",
       "published_at": "2026-11-03T18:00:34+00:00",
-      "updated_at": "2026-11-29T17:41:11+00:00",
+      "updated_at": "2026-12-03T18:33:17+00:00",
       "description": "Prenez une baguette : un blé qui pousse avec de l'engrais, une farine qui voyage en camion, un four qui chauffe. À chaque étape, l'énergie plus chère se reporte un peu sur le prix. Un panier qui coûtait 100 francs en 1973, sans compter le plein, en coûte presque 114 en 1974 : les prix montent de 13,7 % sur l'année. Surprise : d'octobre 1973 à octobre 1974, le salaire horaire des ouvriers monte d'environ 20 %, quand les prix montent d'un peu plus de 15 %. Les salaires rattrapent les prix, les entreprises paient plus cher leurs ouvriers, et les prix repartent : c'est ce qui a pu entretenir l'inflation, c'est-à-dire la hausse générale des prix.\nLes dessins sont des illustrations.\nPanneaux d'un magasin néerlandais (12 décembre 1973) : Rob Croes / Anefo (Nationaal Archief) / Wikimedia Commons, CC0.\n#Shorts #inflation #chocpétrolier #économie\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i3.ytimg.com/vi/R8_GPX7MbOk/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -3139,7 +3187,7 @@
       "title": "1981 : un crédit immobilier à 18,6 % aux États-Unis, ce que l'argent cher a coûté aux familles",
       "url": "https://www.youtube.com/watch?v=PXJGviVtFkQ",
       "published_at": "2026-11-03T15:30:17+00:00",
-      "updated_at": "2026-11-30T19:41:36+00:00",
+      "updated_at": "2026-12-03T18:59:39+00:00",
       "description": "En octobre 1981, aux États-Unis, un crédit immobilier à 30 ans coûte en moyenne 18,6 % par an. Sur 100 000 dollars empruntés à ce taux, on paie environ 18 600 dollars d'intérêts la première année, et presque rien du prêt lui-même. L'emploi paie aussi : fin 1982, le chômage américain atteint 10,8 %, le plus haut de l'après-guerre. Et pourtant, en 1981, le baril vaut encore plus de 35 dollars, alors que l'inflation américaine tombe de près de 15 % à moins de 4 % : ce n'est donc pas le pétrole qui a cédé, c'est l'argent cher qui a cassé les prix.\nLes dessins sont des illustrations.\nMontants datés, en dollars de l'époque.\nExplication générale, pas un conseil en investissement.\n#Shorts #crédit #inflation #économie\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i1.ytimg.com/vi/PXJGviVtFkQ/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -3151,7 +3199,7 @@
       "title": "Paul Volcker : comment des taux à près de 20 % ont cassé l'inflation américaine (1979-1981)",
       "url": "https://www.youtube.com/watch?v=MjHAp8Kh2ag",
       "published_at": "2026-11-03T13:00:18+00:00",
-      "updated_at": "2026-11-30T13:49:12+00:00",
+      "updated_at": "2026-12-03T18:05:51+00:00",
       "description": "En août 1979, Paul Volcker prend la tête de la banque centrale américaine, alors que l'inflation dépasse 11 % sur un an. Son arme : le taux d'intérêt, c'est-à-dire le prix auquel on emprunte. Plus il est haut, plus emprunter coûte cher, donc moins on dépense, et moins les vendeurs peuvent monter leurs prix. Volcker serre : le taux de la banque centrale monte jusqu'à près de 20 % en 1981. Comment on casse une inflation : en rendant l'argent si cher qu'on dépense moins.\nLes dessins sont des illustrations.\nExplication générale, pas un conseil en investissement.\nPhoto de Paul Volcker (1989) : Universitätsarchiv St.Gallen (HSG) / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), https://commons.wikimedia.org/wiki/File:Paul_A._Volcker_(James_D._Wolfensohn)_am_19._Symposium_1989-HSGH_022-000765_(cropped)_(2).jpg\n#Shorts #inflation #tauxdintérêt #économie\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i2.ytimg.com/vi/MjHAp8Kh2ag/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -3163,7 +3211,7 @@
       "title": "Plan Messmer (6 mars 1974) : pourquoi la France a misé sur le nucléaire après le choc pétrolier",
       "url": "https://www.youtube.com/watch?v=vLsrNRl5h-Y",
       "published_at": "2026-11-03T10:30:33+00:00",
-      "updated_at": "2026-11-30T03:51:47+00:00",
+      "updated_at": "2026-12-03T18:59:14+00:00",
       "description": "En 1973, la France produit moins du quart de l'énergie qu'elle consomme. Elle réagit d'abord sur la route : en décembre 1973, la vitesse est limitée à 120 km/h sur autoroute et à 90 km/h sur les autres routes. Puis, le 6 mars 1974, à la télévision, le Premier ministre Pierre Messmer annonce : « Nous avons pris la décision de réaliser en 1974 et 1975 le lancement de treize centrales nucléaires. » Treize centrales à lancer en deux ans, puis six à sept réacteurs par an : c'est le plan Messmer, le pari du nucléaire pour moins dépendre du pétrole.\nLes dessins sont des illustrations.\nPhoto de Pierre Messmer (1988) : Roland Godefroy / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://commons.wikimedia.org/wiki/File:Pierre_Messmer01_(cropped_2).JPG\nPhoto d'archive (route en Oregon, novembre 1973) : David Falconer, EPA Documerica / NARA, domaine public.\n#Shorts #nucléaire #planMessmer #chocpétrolier\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i3.ytimg.com/vi/vLsrNRl5h-Y/hqdefault.jpg",
       "source_id": "eco-en-batons",
