@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-03T18:15:06.005218+00:00",
+  "generated_at": "2026-12-04T09:44:39.533240+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
-      "item_count": 124
+      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
+      "item_count": 126
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-03T18:15:06.005218+00:00",
+      "last_success_at": "2026-12-04T09:44:39.533240+00:00",
       "item_count": 31
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-03T18:15:06.005218+00:00",
       "item_count": 20
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-03T18:15:06.005218+00:00",
       "item_count": 53
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-03T18:15:06.005218+00:00",
       "item_count": 45
     },
@@ -79,13 +79,37 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-03T18:15:06.005218+00:00",
       "item_count": 46
     }
   ],
   "items": [
+    {
+      "id": "youtube:QWQWrmftdpU",
+      "title": "Merci à tous d’être embarqué dans le bateau Investi",
+      "url": "https://www.youtube.com/watch?v=QWQWrmftdpU",
+      "published_at": "2026-12-03T23:43:14+00:00",
+      "updated_at": "2026-12-04T09:18:49+00:00",
+      "description": "Merci à tous d’être embarqué dans le bateau Investi",
+      "image_url": "https://i2.ytimg.com/vi/QWQWrmftdpU/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:l4Q6n1pRNy0",
+      "title": "La fin de Warren Buffett… et des SaaS? | Investi (Ép. 76)",
+      "url": "https://www.youtube.com/watch?v=l4Q6n1pRNy0",
+      "published_at": "2026-12-03T20:00:17+00:00",
+      "updated_at": "2026-12-04T04:15:54+00:00",
+      "description": "On lève notre Cherry Coke à Warren Buffett, le plus grand investisseur de tous les temps. Pour lui rendre hommage, on revient sur sa vie, ses investissements, sa philosophie et quelques anecdotes plutôt surprenantes dans un quiz intitulé « Connaissais-tu ton Warren? ».\n\nOn reçoit Guillaume Falardeau, cofondateur du fonds Les 100 associés, pour faire le point sur le SaaSpocalypse. L’intelligence artificielle va-t-elle tuer les entreprises de logiciels ou simplement les multiples auxquels elles se négociaient?\n\nAu menu :\n\n- L’héritage de Warren Buffett\n- Les SaaS qui vont mourrir et ceux qui vont survivre\n- Salesforce, Adobe, ServiceNow, Shopify, Constellation Software,\n- ServiceTitan, DocuSign et autres. \n- Une potentielle vague d’acquisitions dans le secteur technologique\n\nLa présentation powerpoint de Guillaume à laquelle on réfère est ici : https://f.io/IUFYPgh1 \n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero.\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nBNCD ne charge aucun frais d’administration annuel si vous détenez un compte chèque à la Banque Nationale. Bref,  un compte de banque à 0 $ et compte de courtage à 0 $.\n\nPour découvrir les FNB de Banque Nationale Investissements, rends-toi au https://www.bninvestissements.ca/prix-rendements.html?pro=2\n\nPMC Tire : Si tu n'as pas encore tes pneus d'hiver, utilise le code promo INVESTI12 pour 12 % de rabais au https://pmctire.com\n\nLes informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES :\n\n00:00 Hommage à Warren Buffett\n02:09 Quiz : connais-tu ton Warren?\n12:03 Qu’est-ce qu’un bon SaaS?\n16:10 L’impact de l’IA sur les marges\n18:51 Quels SaaS sont les plus résilients?\n22:48 Acquérir et transformer des logiciels\n27:12 Financer la croissance des SaaS\n34:15 Les craintes liées à l’IA se concrétisent-elles?\n39:30 SaaS verticaux vs logiciels génériques\n48:57 Les 4 raisons de la chute des valorisations\n59:13 Pourquoi les acquisitions se multiplient\n1:03:20 Agents IA : la fin du modèle d’abonnement?\n1:12:15 Étude Stripe : pourquoi les logiciels sont difficiles à remplacer\n1:18:48 L’open source et l’avenir des SaaS",
+      "image_url": "https://i1.ytimg.com/vi/l4Q6n1pRNy0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100069958479615:1462323216109614",
       "title": "A few hours to go, Tyrians. 🕯️",
@@ -151,7 +175,7 @@
       "title": "Comment évaluer un conseiller financier et faire le bon choix?",
       "url": "https://www.youtube.com/watch?v=tPxG1t5D1PM",
       "published_at": "2026-12-03T16:42:04+00:00",
-      "updated_at": "2026-12-03T17:07:31+00:00",
+      "updated_at": "2026-12-04T09:24:20+00:00",
       "description": "Comment évaluer un conseiller financier et faire le bon choix?",
       "image_url": "https://i1.ytimg.com/vi/tPxG1t5D1PM/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -391,7 +415,7 @@
       "title": "Marc gagnerait toutes les courses à Rapides & Dangeureux",
       "url": "https://www.youtube.com/watch?v=2un4QnRvzug",
       "published_at": "2026-11-30T20:39:27+00:00",
-      "updated_at": "2026-12-01T08:00:49+00:00",
+      "updated_at": "2026-12-03T22:14:27+00:00",
       "description": "Marc gagnerait toutes les courses à Rapides & Dangeureux",
       "image_url": "https://i3.ytimg.com/vi/2un4QnRvzug/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -427,7 +451,7 @@
       "title": "On joue à Guess le Stock dans les secteur du textile 🫣 À l’épisode 65 de Investi",
       "url": "https://www.youtube.com/watch?v=j8fW4cMcrX4",
       "published_at": "2026-11-30T01:42:29+00:00",
-      "updated_at": "2026-11-30T07:59:42+00:00",
+      "updated_at": "2026-12-02T21:32:28+00:00",
       "description": "On joue à Guess le Stock dans les secteur du textile 🫣 À l’épisode 65 de Investi",
       "image_url": "https://i3.ytimg.com/vi/j8fW4cMcrX4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -3283,7 +3307,7 @@
       "title": "Derrière le boom de l'IA, beaucoup de fournisseurs comptent sur les dépenses des hyperscalers #capex",
       "url": "https://www.youtube.com/watch?v=GCAxkoGrGLQ",
       "published_at": "2026-11-02T00:00:47+00:00",
-      "updated_at": "2026-11-30T17:22:36+00:00",
+      "updated_at": "2026-12-02T16:33:47+00:00",
       "description": "Derrière le boom de l'IA, beaucoup d'entreprises comptent sur les dépenses des 4 mêmes clients.\nSelon moi, le plus gros risque du trade sur l'IA, c'est que la croissance anticipée des différents fournisseurs dépend essentiellement des investissements de Meta, Google, Microsoft et Amazon dans leurs infrastructures.",
       "image_url": "https://i4.ytimg.com/vi/GCAxkoGrGLQ/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
