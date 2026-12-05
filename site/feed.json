@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-04T19:09:18.677989+00:00",
+  "generated_at": "2026-12-05T01:51:15.972245+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
-      "item_count": 127
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "item_count": 129
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
       "item_count": 31
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
       "item_count": 20
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
-      "item_count": 54
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "item_count": 55
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
       "item_count": 46
     },
     {
@@ -81,11 +81,59 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-04T19:09:18.677989+00:00",
-      "item_count": 47
+      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "item_count": 48
     }
   ],
   "items": [
+    {
+      "id": "youtube:50wiNkjhOh8",
+      "title": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se",
+      "url": "https://www.youtube.com/watch?v=50wiNkjhOh8",
+      "published_at": "2026-12-05T00:44:41+00:00",
+      "updated_at": "2026-12-05T01:20:01+00:00",
+      "description": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se négocient sous leur moyenne mobile de 200 jours. Ceci n’est pas un conseil financier.",
+      "image_url": "https://i2.ytimg.com/vi/50wiNkjhOh8/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100063889127390:1703917881747833",
+      "title": "Le Bitcoin vient de passer sous les 50,000$ US pour la 1ère fois depuis 2024.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid02bGCGunHhm2A1RpUiUHq4mu6nZHBBxtLctTXzDMnN8P133gi2VWPtez4tYPDqHubpl",
+      "published_at": "2026-12-04T20:45:16+00:00",
+      "updated_at": "2026-12-04T20:45:16+00:00",
+      "description": "Le Bitcoin vient de passer sous les 50,000$ US pour la 1ère fois depuis 2024.\n\nPersonnellement, je serais incapable d’investir dans le Bitcoin ou dans une autre cryptomonnaie.\n\nL’enjeu pour moi c’est que je n’arrive pas à lui attribuer une ",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/932863354_1193254676700276_4186356825752001414_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=809SUKaR67kQ7kNvwGJKFRR&_nc_oc=AdpZrFtxODpy63x2NlC78YrZjmb9pxLSmgXehJmzUu0SGVnuN28zhePyzAcvq-hFHCk&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=9_e7-P3LIJgd83TSOKqX5A&_nc_ss=7f389&oh=00_AQVMd6YuZbYbbqZR1rAPNJIYK_H5Ge3BWOWD9PzhRTjy7Q&oe=6B193A27",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:jY3GT9G3zI4",
+      "title": "La saison de ventes à des fins fiscales bat son plein",
+      "url": "https://www.youtube.com/watch?v=jY3GT9G3zI4",
+      "published_at": "2026-12-04T20:45:05+00:00",
+      "updated_at": "2026-12-05T01:27:48+00:00",
+      "description": "La saison de ventes à des fins fiscales bat son plein",
+      "image_url": "https://i3.ytimg.com/vi/jY3GT9G3zI4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1674293631407028",
+      "title": "The annual player-run concert event Winterfest gets underway today and runs through Sunday on Glamdring! Read more about",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02LjRLNZMohJDAJdVgzS4nr2JAtpx6rB3kVaXGYCWNHUd81grYVGgUTTCJUcaEXYzdl",
+      "published_at": "2026-12-04T19:45:06+00:00",
+      "updated_at": "2026-12-04T19:45:06+00:00",
+      "description": "The annual player-run concert event Winterfest gets underway today and runs through Sunday on Glamdring! Read more about this year's festival in the LOTRO Forums: https://forums.lotro.com/index.php?threads/glamdring-winter-is-coming.28405 #",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/931556758_1016882931474705_1161005360101664369_n.png?stp=dst-jpg_tt6&cstp=mx1280x669&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Drt7rnABchMQ7kNvwHwaTHS&_nc_oc=AdoTtEX11x2cAkMGK7W4EuMsRJztJcjf_tVnm_0wRCE-Y2Q5-CL5FlDmtaL352on4ig&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=Mi_Q6WCmdtSG2EqhW2Y3OA&_nc_ss=7f389&oh=00_AQWYpDOkMvQbUuOUiWPy3COcjI5wsoqyj6xxMgzm4E5j7g&oe=6B19474B",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
     {
       "id": "facebook:100064792208382:1674222244747500",
       "title": "The latest Casual Stroll looks at the cartography of Draugardh! Now available on our YouTube channel: https://youtu.be/_",
@@ -103,7 +151,7 @@
       "title": "Qui ici s’y connait en rendement de taux obligataire?",
       "url": "https://www.youtube.com/watch?v=lr4LSp77u1k",
       "published_at": "2026-12-04T16:44:26+00:00",
-      "updated_at": "2026-12-04T17:18:58+00:00",
+      "updated_at": "2026-12-04T20:36:25+00:00",
       "description": "Qui ici s’y connait en rendement de taux obligataire?",
       "image_url": "https://i1.ytimg.com/vi/lr4LSp77u1k/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -165,7 +213,7 @@
       "published_at": "2026-12-03T18:00:57+00:00",
       "updated_at": "2026-12-03T18:00:57+00:00",
       "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwEPYm4P&_nc_oc=AdqIcxh5-nZbnW82j0dWjr7RDn6nimCt50r2sCuDGUayzzesHynQ8AmDbO1LQdr6964&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Ysy-cbGgPFEY0osulp-sWg&_nc_ss=7f389&oh=00_AQWknmqKUwu1G5x9GkdFe9EnmirW9h8AVUiB1oU4lIwsNQ&oe=6B18FE65",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwHjJA_c&_nc_oc=Adp_O4jI79N7SC7X6iGB18oMYoo5FfaytpViHCH-UmhnJyiwVZu5pUlfHWuG-epvgHw&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=pXY7FfweU0TH6AV59CYFVg&_nc_ss=7f389&oh=00_AQVqwxEX26RTKHHqtlCn91ad8nh3sL0S9z96hov7Voiyqw&oe=6B1936A5",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -343,7 +391,7 @@
       "title": "Marc s’appelait jadis Mark",
       "url": "https://www.youtube.com/watch?v=jIG7BJzXkL8",
       "published_at": "2026-12-01T23:39:14+00:00",
-      "updated_at": "2026-12-02T08:02:22+00:00",
+      "updated_at": "2026-12-04T22:00:04+00:00",
       "description": "Marc s’appelait jadis Mark. On parle de REIT dans un excellent franglais.",
       "image_url": "https://i3.ytimg.com/vi/jIG7BJzXkL8/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -2947,7 +2995,7 @@
       "title": "Après le choc pétrolier : le baril s'effondre en 1986, et le pari nucléaire de la France paie",
       "url": "https://www.youtube.com/watch?v=FJx5enS21IM",
       "published_at": "2026-11-04T18:00:12+00:00",
-      "updated_at": "2026-11-29T04:40:37+00:00",
+      "updated_at": "2026-12-03T18:59:14+00:00",
       "description": "En 1986, l'Arabie saoudite change de stratégie pour reprendre ses clients, et le baril tombe d'environ 25 dollars à 10 ou 12 dollars en quelques mois. En France, le pari du plan Messmer a changé la donne : le nucléaire fournissait environ 8 % de l'électricité française en 1973, et environ 68 % de la production d'électricité en 2025. En 2024, la France produit un peu plus de 60 % de l'énergie qu'elle consomme, contre moins du quart en 1973.\nLes dessins sont des illustrations.\nMontants datés, en dollars de l'époque.\n#Shorts #nucléaire #énergie #chocpétrolier\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i3.ytimg.com/vi/FJx5enS21IM/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -2983,7 +3031,7 @@
       "title": "« En France, on n'a pas de pétrole, mais on a des idées » : chasse au gaspi et heure d'été",
       "url": "https://www.youtube.com/watch?v=5KUPjImkPdk",
       "published_at": "2026-11-04T15:30:08+00:00",
-      "updated_at": "2026-11-29T14:55:44+00:00",
+      "updated_at": "2026-12-03T18:06:00+00:00",
       "description": "Une centrale nucléaire prend des années, donc chaque litre économisé compte tout de suite : l'État crée l'Agence pour les économies d'énergie, celle de la chasse au gaspi. Au milieu des années 1970, une de ses campagnes trouve la formule qui reste : « En France, on n'a pas de pétrole, mais on a des idées ». Une de ces idées touche même votre montre : en 1976, pour économiser l'éclairage du soir, la France applique l'heure d'été. Ce que la France a choisi : rouler moins vite, économiser, et miser sur le nucléaire.\nLes dessins sont des illustrations.\n#Shorts #heuredété #économiesdénergie #chocpétrolier\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i2.ytimg.com/vi/5KUPjImkPdk/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -2995,7 +3043,7 @@
       "title": "La stagflation expliquée : du chômage ET de l'inflation après le choc pétrolier (1974-1975)",
       "url": "https://www.youtube.com/watch?v=EA2GBwKm-x8",
       "published_at": "2026-11-04T13:00:13+00:00",
-      "updated_at": "2026-11-29T11:01:55+00:00",
+      "updated_at": "2026-12-03T18:15:30+00:00",
       "description": "Le choc ralentit tout : aux États-Unis, le chômage passe de moins de 5 % en octobre 1973 à 9 % en mai 1975, et c'est la récession la plus grave de l'après-guerre jusque-là. En France, le PIB, tout ce que le pays produit, baisse de 1 % en 1975, et les demandeurs d'emploi passent d'environ 450 000 à l'été 1974 à 800 000 au printemps 1975. On attendait l'inverse : avec plus de chômeurs, les prix auraient dû se calmer. Or ils continuent de grimper en France, +13,7 % en 1974 et encore +11,8 % en 1975. Ce double mal porte un nom : la stagflation, de l'inflation et du chômage en même temps.\nLes dessins sont des illustrations.\n#Shorts #stagflation #chômage #inflation\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i2.ytimg.com/vi/EA2GBwKm-x8/hqdefault.jpg",
       "source_id": "eco-en-batons",
@@ -3019,7 +3067,7 @@
       "title": "Choc pétrolier : pourquoi le plein n'a pas quadruplé en France en 1974 (le rôle des taxes)",
       "url": "https://www.youtube.com/watch?v=3Xdysrj8L0M",
       "published_at": "2026-11-04T10:30:20+00:00",
-      "updated_at": "2026-11-29T08:34:00+00:00",
+      "updated_at": "2026-12-03T18:46:09+00:00",
       "description": "Le baril coûte presque quatre fois plus cher, et le plein monte aussi, mais beaucoup moins. En France, le 11 janvier 1974, l'essence qui sort des raffineries fait plus que doubler d'un seul coup : plus 110 %. Mais à la pompe, la hausse est bien plus petite. Parce que les taxes faisaient les deux tiers du prix du plein et qu'à part la TVA, elles n'ont pas bougé : elles ne pèsent plus qu'un peu plus de la moitié du prix (de 66,80 % à 54,91 % du prix du super). Les taxes fixes ont amorti le choc.\nLes dessins sont des illustrations.\n#Shorts #essence #taxes #chocpétrolier\n\nVidéo complète : https://youtu.be/PZ3JWONt0gM",
       "image_url": "https://i4.ytimg.com/vi/3Xdysrj8L0M/hqdefault.jpg",
       "source_id": "eco-en-batons",
