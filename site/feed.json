@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-05T01:51:15.972245+00:00",
+  "generated_at": "2026-12-05T10:47:49.577655+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
       "item_count": 38
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
       "item_count": 129
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
       "item_count": 31
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
       "item_count": 20
     },
     {
@@ -61,16 +61,16 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
-      "item_count": 55
+      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
+      "item_count": 56
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-05T01:51:15.972245+00:00",
       "item_count": 46
     },
@@ -79,19 +79,31 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-05T01:51:15.972245+00:00",
       "item_count": 48
     }
   ],
   "items": [
     {
+      "id": "facebook:100064792208382:1674984174671307",
+      "title": "The Winterfest player-run concert event continues today and Sunday on Glamdring at Thorin's Gate Pond! Get more informat",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid024zXsWTXhT6kRFyDAMzbJ11tKdEQZcvm616hrzT8tVvfotyMdEXum6oSbjChTUA28l",
+      "published_at": "2026-12-05T10:05:21+00:00",
+      "updated_at": "2026-12-05T10:05:21+00:00",
+      "description": "The Winterfest player-run concert event continues today and Sunday on Glamdring at Thorin's Gate Pond! Get more information in the LOTRO Forums: https://forums.lotro.com/index.php?threads/glamdring-winter-is-coming.28405 #LOTRO",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/934978999_1186130701033683_871137640337898798_n.png?stp=dst-jpg_tt6&cstp=mx1280x669&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9a9gLKCgba4Q7kNvwHP9iAL&_nc_oc=AdqjXtkNX6Mtn6IAz5rNwBT1KhLy68e5AGkub2dFbxKJMfFDNThAgqM8NCPhAFmQeCA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=e4r3o4laltgMQoJmSzBxug&_nc_ss=7f389&oh=00_AQUfAVN5TRWs-Xm5TNH0OdS2J582fjVHWK6CebywGPaQnQ&oe=6B19B7FE",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
       "id": "youtube:50wiNkjhOh8",
       "title": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se",
       "url": "https://www.youtube.com/watch?v=50wiNkjhOh8",
       "published_at": "2026-12-05T00:44:41+00:00",
-      "updated_at": "2026-12-05T01:20:01+00:00",
+      "updated_at": "2026-12-05T09:43:06+00:00",
       "description": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se négocient sous leur moyenne mobile de 200 jours. Ceci n’est pas un conseil financier.",
       "image_url": "https://i2.ytimg.com/vi/50wiNkjhOh8/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +127,7 @@
       "title": "La saison de ventes à des fins fiscales bat son plein",
       "url": "https://www.youtube.com/watch?v=jY3GT9G3zI4",
       "published_at": "2026-12-04T20:45:05+00:00",
-      "updated_at": "2026-12-05T01:27:48+00:00",
+      "updated_at": "2026-12-05T08:53:34+00:00",
       "description": "La saison de ventes à des fins fiscales bat son plein",
       "image_url": "https://i3.ytimg.com/vi/jY3GT9G3zI4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -151,7 +163,7 @@
       "title": "Qui ici s’y connait en rendement de taux obligataire?",
       "url": "https://www.youtube.com/watch?v=lr4LSp77u1k",
       "published_at": "2026-12-04T16:44:26+00:00",
-      "updated_at": "2026-12-04T20:36:25+00:00",
+      "updated_at": "2026-12-05T09:13:59+00:00",
       "description": "Qui ici s’y connait en rendement de taux obligataire?",
       "image_url": "https://i1.ytimg.com/vi/lr4LSp77u1k/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -209,11 +221,11 @@
     {
       "id": "facebook:100069958479615:1462323216109614",
       "title": "A few hours to go, Tyrians. 🕯️",
-      "url": "https://www.facebook.com/GuildWars/posts/pfbid0fLR9x93HR9VH7EKNRFwHZzqXWEErQ56GCaf7E76Xw3PsGYaKzWwPhSQ84qWtEN7nl",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid02jBrs8oy7Gc3MpfEkychiQAgmmRep183udhvAW1pgwMSPqEaguByJ3mzKUWLZxGiXl",
       "published_at": "2026-12-03T18:00:57+00:00",
       "updated_at": "2026-12-03T18:00:57+00:00",
       "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwHjJA_c&_nc_oc=Adp_O4jI79N7SC7X6iGB18oMYoo5FfaytpViHCH-UmhnJyiwVZu5pUlfHWuG-epvgHw&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=pXY7FfweU0TH6AV59CYFVg&_nc_ss=7f389&oh=00_AQVqwxEX26RTKHHqtlCn91ad8nh3sL0S9z96hov7Voiyqw&oe=6B1936A5",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwEuPV6y&_nc_oc=AdobfntgfzbdltRCOgwURPEioCPi0YQXywTpJ71Vo_RD66VIOMJ6oy9nZ2ROF0IXuME&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=zSY6xOkZT_SrttRFZotbNA&_nc_ss=7f389&oh=00_AQVpV9JDXn5K2fiJTX6uyC2aX1rOEVzZ1MgMd-_IZ3bPLw&oe=6B19A725",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -2875,7 +2887,7 @@
       "title": "Ce caillou suit la Terre depuis 100 ans… et personne ne sait D’OÙ il vient !",
       "url": "https://www.youtube.com/watch?v=bQQJet5No90",
       "published_at": "2026-11-05T17:00:14+00:00",
-      "updated_at": "2026-11-08T22:04:58+00:00",
+      "updated_at": "2026-12-05T10:22:34+00:00",
       "description": "La Terre possède-t-elle une deuxième Lune ? Depuis sa découverte en 2016, l'astéroïde Kamoʻoalewa intrigue les astronomes. Ce petit objet, qui accompagne notre planète autour du Soleil, pourrait être un fragment de la Lune arraché à sa surface lors d'une gigantesque collision, il y a plusieurs millions d'années. \n\nSources :\nhttps://arxiv.org/abs/2111.06372\nhttps://news.arizona.edu/news/near-earth-asteroid-was-blasted-crater-moon-study-finds\nhttps://www.nature.com/articles/s41467-026-73284-w\nhttps://doi.org/10.3847/2041-8213/aea6b6\nhttps://spacenews.com/tianwen-2-arrives-at-asteroid-kamooalewa-first-image-revealed/\nhttps://skyandtelescope.org/astronomy-news/tianwen-2-arrives-at-quasi-moon-kamo%CA%BBoalewa-returns-images/\n\nMusiques : Pedro Macedo Camacho (Star Citizen), Utho Riley, Gérald M. Dorai\nImages : CNSA, NASA, JAXA, ESA\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i3.ytimg.com/vi/bQQJet5No90/hqdefault.jpg",
       "source_id": "hugo-lisoir",
