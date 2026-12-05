@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-05T10:47:49.577655+00:00",
+  "generated_at": "2026-12-05T19:18:32.302363+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
+      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
-      "item_count": 129
+      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
+      "item_count": 130
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
+      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
+      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
       "item_count": 31
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-05T10:47:49.577655+00:00",
       "item_count": 20
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-05T10:47:49.577655+00:00",
       "item_count": 56
     },
@@ -86,6 +86,18 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube:ctIAKVSkJb4",
+      "title": "Devine le stock : une telco canadienne",
+      "url": "https://www.youtube.com/watch?v=ctIAKVSkJb4",
+      "published_at": "2026-12-05T15:38:49+00:00",
+      "updated_at": "2026-12-05T15:59:43+00:00",
+      "description": "Devine le stock : une telco canadienne",
+      "image_url": "https://i4.ytimg.com/vi/ctIAKVSkJb4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1674984174671307",
       "title": "The Winterfest player-run concert event continues today and Sunday on Glamdring at Thorin's Gate Pond! Get more informat",

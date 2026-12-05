@@ -5,8 +5,23 @@
     <link>https://otisdave.github.io/social-feed/</link>
     <description>Un seul fil pour suivre les sources qui comptent.</description>
     <language>fr-ca</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:47:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:18:32 GMT</lastBuildDate>
     <atom:link href="https://otisdave.github.io/social-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Devine le stock : une telco canadienne</title>
+      <link>https://www.youtube.com/watch?v=ctIAKVSkJb4</link>
+      <description>Devine le stock : une telco canadienne</description>
+      <pubDate>Sat, 05 Dec 2026 15:38:49 GMT</pubDate>
+      <category>youtube</category>
+      <guid isPermaLink="false">investi-qc:youtube:ctIAKVSkJb4</guid>
+      <source url="https://otisdave.github.io/social-feed/feed.xml">Investi QC</source>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i4.ytimg.com/vi/ctIAKVSkJb4/hqdefault.jpg" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;Devine le stock : une telco canadienne&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ctIAKVSkJb4"&gt;Voir sur YouTube&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://i4.ytimg.com/vi/ctIAKVSkJb4/hqdefault.jpg" length="0" type="image/jpeg" />
+      <media:thumbnail url="https://i4.ytimg.com/vi/ctIAKVSkJb4/hqdefault.jpg" />
+      <media:content url="https://i4.ytimg.com/vi/ctIAKVSkJb4/hqdefault.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>The Winterfest player-run concert event continues today and Sunday on Glamdring at Thorin's Gate Pond! Get more informat</title>
       <link>https://www.facebook.com/LOTRO/posts/pfbid024zXsWTXhT6kRFyDAMzbJ11tKdEQZcvm616hrzT8tVvfotyMdEXum6oSbjChTUA28l</link>
