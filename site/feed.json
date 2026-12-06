@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-06T10:27:28.295698+00:00",
+  "generated_at": "2026-12-06T19:18:50.377274+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
-      "item_count": 132
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
+      "item_count": 133
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
       "item_count": 31
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
       "item_count": 20
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
       "item_count": 57
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
       "item_count": 46
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
       "item_count": 48
     }
   ],
   "items": [
+    {
+      "id": "youtube:n2EIK7wOAL8",
+      "title": "Prévision de l’audience : Amazon redeviendra la plus grande compagnie au monde (en capitalisation",
+      "url": "https://www.youtube.com/watch?v=n2EIK7wOAL8",
+      "published_at": "2026-12-06T15:38:55+00:00",
+      "updated_at": "2026-12-06T16:11:25+00:00",
+      "description": "Prévision de l’audience : Amazon redeviendra la plus grande compagnie au monde (en capitalisation boursière). Vous en pensez quoi?",
+      "image_url": "https://i3.ytimg.com/vi/n2EIK7wOAL8/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:7Dis8vNc2PA",
       "title": "Qui ici nage tout nu?",
@@ -165,7 +177,7 @@
       "published_at": "2026-12-04T20:45:16+00:00",
       "updated_at": "2026-12-04T20:45:16+00:00",
       "description": "Le Bitcoin vient de passer sous les 50,000$ US pour la 1ère fois depuis 2024.\n\nPersonnellement, je serais incapable d’investir dans le Bitcoin ou dans une autre cryptomonnaie.\n\nL’enjeu pour moi c’est que je n’arrive pas à lui attribuer une ",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/932863354_1193254676700276_4186356825752001414_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WwKg8GccL-oQ7kNvwEguxRk&_nc_oc=AdqbhV5IYSbE_3q8NzMt5RYaxdIOkC6pJhjcwSOm4moy6Lhuwc7xfG7GAK6f_eZ6Pus&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=6OTse6TYkp7AFHrKOCkTiw&_nc_ss=7f389&oh=00_AQU7XYVsWY19tq4i7pKIYKVxQB_kB4Q5J__Z6Sf-MDT-CA&oe=6B1AFC27",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/932863354_1193254676700276_4186356825752001414_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WwKg8GccL-oQ7kNvwFiRYzp&_nc_oc=AdqEm7BErRGm6HIzcP6N9wz1yL78MCW0AZQ91qrk_o4sjFmY23EZJCN26G3EO3ILKpg&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=ZqCUI_0J4dLqJdZ4kJ5dyw&_nc_ss=7f389&oh=00_AQWqkd6WPAS1b9-8pgPsgftMoYGFlFcuwdF251h_-ThFsA&oe=6B1B6CA7",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -256,10 +268,10 @@
     },
     {
       "id": "youtube:l4Q6n1pRNy0",
-      "title": "La fin de Warren Buffett… et des SaaS? | Investi (Ép. 76)",
+      "title": "Warren Buffett s’éteint. Les SaaS aussi? | Investi (Ép. 76)",
       "url": "https://www.youtube.com/watch?v=l4Q6n1pRNy0",
       "published_at": "2026-12-03T20:00:17+00:00",
-      "updated_at": "2026-12-04T04:15:54+00:00",
+      "updated_at": "2026-12-06T16:14:06+00:00",
       "description": "On lève notre Cherry Coke à Warren Buffett, le plus grand investisseur de tous les temps. Pour lui rendre hommage, on revient sur sa vie, ses investissements, sa philosophie et quelques anecdotes plutôt surprenantes dans un quiz intitulé « Connaissais-tu ton Warren? ».\n\nOn reçoit Guillaume Falardeau, cofondateur du fonds Les 100 associés, pour faire le point sur le SaaSpocalypse. L’intelligence artificielle va-t-elle tuer les entreprises de logiciels ou simplement les multiples auxquels elles se négociaient?\n\nAu menu :\n\n- L’héritage de Warren Buffett\n- Les SaaS qui vont mourrir et ceux qui vont survivre\n- Salesforce, Adobe, ServiceNow, Shopify, Constellation Software,\n- ServiceTitan, DocuSign et autres. \n- Une potentielle vague d’acquisitions dans le secteur technologique\n\nLa présentation powerpoint de Guillaume à laquelle on réfère est ici : https://f.io/IUFYPgh1 \n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero.\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nBNCD ne charge aucun frais d’administration annuel si vous détenez un compte chèque à la Banque Nationale. Bref,  un compte de banque à 0 $ et compte de courtage à 0 $.\n\nPour découvrir les FNB de Banque Nationale Investissements, rends-toi au https://www.bninvestissements.ca/prix-rendements.html?pro=2\n\nPMC Tire : Si tu n'as pas encore tes pneus d'hiver, utilise le code promo INVESTI12 pour 12 % de rabais au https://pmctire.com\n\nLes informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES :\n\n00:00 Hommage à Warren Buffett\n02:09 Quiz : connais-tu ton Warren?\n12:03 Qu’est-ce qu’un bon SaaS?\n16:10 L’impact de l’IA sur les marges\n18:51 Quels SaaS sont les plus résilients?\n22:48 Acquérir et transformer des logiciels\n27:12 Financer la croissance des SaaS\n34:15 Les craintes liées à l’IA se concrétisent-elles?\n39:30 SaaS verticaux vs logiciels génériques\n48:57 Les 4 raisons de la chute des valorisations\n59:13 Pourquoi les acquisitions se multiplient\n1:03:20 Agents IA : la fin du modèle d’abonnement?\n1:12:15 Étude Stripe : pourquoi les logiciels sont difficiles à remplacer\n1:18:48 L’open source et l’avenir des SaaS",
       "image_url": "https://i1.ytimg.com/vi/l4Q6n1pRNy0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -273,7 +285,7 @@
       "published_at": "2026-12-03T18:00:57+00:00",
       "updated_at": "2026-12-03T18:00:57+00:00",
       "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwEMho40&_nc_oc=AdqQa3cWMX-_4vGlQnmOgoSpNyCIOpylGycdowv_0wQ53ZeqHrzjjUIE9ZS7m_2kFO4&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=tr2Gy2wQ8VZvzb159DdagA&_nc_ss=7f389&oh=00_AQXjnTFAOlUyHQXXbj0J0R2dA39HT7gcJo9Uip3ZYGK-Og&oe=6B1AF8A5",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwGdB2nk&_nc_oc=AdqhKMkP6FD9dDlKxrkrIABciJtnlCkMlnT8cUCEjUFhoVXymTa5YftxPkqFpNJlZqg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Fq4XPBbJYQ5s-MoP4UmpSg&_nc_ss=7f389&oh=00_AQVCmOv5lO4O03qtPotmrYUkrCTOrZxDOY8deRsKvjyCsw&oe=6B1BA165",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
