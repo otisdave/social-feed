@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-06T01:43:28.611652+00:00",
+  "generated_at": "2026-12-06T10:27:28.295698+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,8 +11,8 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
-      "item_count": 38
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "item_count": 53
     },
     {
       "id": "investi-qc",
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
       "item_count": 132
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
       "item_count": 31
     },
     {
@@ -49,9 +49,9 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
       "item_count": 20
     },
     {
@@ -59,19 +59,19 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-05T10:47:49.577655+00:00",
-      "item_count": 56
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
+      "item_count": 57
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
       "item_count": 46
     },
     {
@@ -79,9 +79,9 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-05T01:51:15.972245+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-06T10:27:28.295698+00:00",
       "item_count": 48
     }
   ],
@@ -91,7 +91,7 @@
       "title": "Qui ici nage tout nu?",
       "url": "https://www.youtube.com/watch?v=7Dis8vNc2PA",
       "published_at": "2026-12-06T00:43:08+00:00",
-      "updated_at": "2026-12-06T00:53:00+00:00",
+      "updated_at": "2026-12-06T08:45:59+00:00",
       "description": "Qui ici nage tout nu?",
       "image_url": "https://i4.ytimg.com/vi/7Dis8vNc2PA/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -99,11 +99,23 @@
       "platform": "youtube"
     },
     {
+      "id": "facebook:100064792208382:1675646537938404",
+      "title": "Time is running out to get your free gifts! Use the Coupon Code SAURONSGIFT through December 10th. Read more on LOTRO.co",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02oJhkmHDKTKwJaRntBFe99drs2tdVtrk3t1mNiGy1FiDopavX9obSTYfciRskQZN2l",
+      "published_at": "2026-12-05T22:10:21+00:00",
+      "updated_at": "2026-12-05T22:10:21+00:00",
+      "description": "Time is running out to get your free gifts! Use the Coupon Code SAURONSGIFT through December 10th. Read more on LOTRO.com: https://www.lotro.com/news/lotro-free-gift-coupon-26-en\n #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
       "id": "youtube:1jTnMqyONeQ",
       "title": "Vendre pour prendre la perte ou conserver? Comment évaluer l'ampleur potentielle de la tax-loss",
       "url": "https://www.youtube.com/watch?v=1jTnMqyONeQ",
       "published_at": "2026-12-05T20:45:47+00:00",
-      "updated_at": "2026-12-05T21:19:58+00:00",
+      "updated_at": "2026-12-06T09:06:32+00:00",
       "description": "Vendre pour prendre la perte ou conserver? Comment évaluer l'ampleur potentielle de la tax-loss season? Demandez à votre conseillerou à l’IA : 1. Le pourcentage de titres en baisse depuis le début de l'année. 2. L'ampleur moyenne des pertes de ces titres. 3. Le pourcentage de titres près de leur creux de 52 semaines. 4. Le pourcentage de titres sous leur SMA 200. Une année où le marché monte moins que les années précédentes et une année où davantage de titres affichent des rendements négatifs favorise généralement les ventes fiscales. C'est documenté scientifiquement. Une étude de Michael S. Rozeff publiée en 1986 démontre que les années propices aux ventes à perte fiscale présentent généralement : - Des rendements plus faibles en décembre. - Des rendements plus élevés en janvier suivant. - Un phénomène plus prononcé chez les petites capitalisations. Selon cette étude, les ventes fiscales expliqueraient environ la moitié de l'effet janvier. Le scénario particulièrement intéressant C'est lorsque le marché a connu plusieurs bonnes années, suivies d'une année difficile ou d'une correction sectorielle importante. Les investisseurs ont potentiellement accumulé des gains en capital, tout en disposant maintenant de positions perdantes permettant de réduire leur facture fiscale.",
       "image_url": "https://i2.ytimg.com/vi/1jTnMqyONeQ/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +127,7 @@
       "title": "Devine le stock : une telco canadienne",
       "url": "https://www.youtube.com/watch?v=ctIAKVSkJb4",
       "published_at": "2026-12-05T15:38:49+00:00",
-      "updated_at": "2026-12-05T15:59:43+00:00",
+      "updated_at": "2026-12-06T09:01:39+00:00",
       "description": "Devine le stock : une telco canadienne",
       "image_url": "https://i4.ytimg.com/vi/ctIAKVSkJb4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -149,11 +161,11 @@
     {
       "id": "facebook:100063889127390:1703917881747833",
       "title": "Le Bitcoin vient de passer sous les 50,000$ US pour la 1ère fois depuis 2024.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid02bGCGunHhm2A1RpUiUHq4mu6nZHBBxtLctTXzDMnN8P133gi2VWPtez4tYPDqHubpl",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0XiZ5zcfLuxJTNeNxyBsY6jHQj1y8U3ZfVEPvyhr2L9P1X7AyfQtDFKQQZh6yiiuCl",
       "published_at": "2026-12-04T20:45:16+00:00",
       "updated_at": "2026-12-04T20:45:16+00:00",
       "description": "Le Bitcoin vient de passer sous les 50,000$ US pour la 1ère fois depuis 2024.\n\nPersonnellement, je serais incapable d’investir dans le Bitcoin ou dans une autre cryptomonnaie.\n\nL’enjeu pour moi c’est que je n’arrive pas à lui attribuer une ",
-      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/932863354_1193254676700276_4186356825752001414_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=809SUKaR67kQ7kNvwGJKFRR&_nc_oc=AdpZrFtxODpy63x2NlC78YrZjmb9pxLSmgXehJmzUu0SGVnuN28zhePyzAcvq-hFHCk&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=9_e7-P3LIJgd83TSOKqX5A&_nc_ss=7f389&oh=00_AQVMd6YuZbYbbqZR1rAPNJIYK_H5Ge3BWOWD9PzhRTjy7Q&oe=6B193A27",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/932863354_1193254676700276_4186356825752001414_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WwKg8GccL-oQ7kNvwEguxRk&_nc_oc=AdqbhV5IYSbE_3q8NzMt5RYaxdIOkC6pJhjcwSOm4moy6Lhuwc7xfG7GAK6f_eZ6Pus&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=6OTse6TYkp7AFHrKOCkTiw&_nc_ss=7f389&oh=00_AQU7XYVsWY19tq4i7pKIYKVxQB_kB4Q5J__Z6Sf-MDT-CA&oe=6B1AFC27",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -209,7 +221,7 @@
     {
       "id": "facebook:100064655653099:1609851781179995",
       "title": "Il semblerait que le père Noël ait fait quelques heureux lors de son passage à Lavaltrie le 28 novembre dernier! 🎅🎁🎄",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02rAhfks8YtzBiPXvPT4rfWeqrTsqVYKap8x9w83ieAj52rHeWhrBZGj1TD6guvHXal",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02rUWC2NS1u5evio2cFwjEq5yPWjLMWV6yijVwPBEN8QAruemYmQY7j3WDJ1yuGcCVl",
       "published_at": "2026-12-04T15:51:52+00:00",
       "updated_at": "2026-12-04T15:51:52+00:00",
       "description": "Il semblerait que le père Noël ait fait quelques heureux lors de son passage à Lavaltrie le 28 novembre dernier! 🎅🎁🎄\n\nOn espère que vos enfants garderont d’aussi beaux souvenirs de cette journée que nous avons eu de plaisir à l’organiser.\n\n",
@@ -257,11 +269,11 @@
     {
       "id": "facebook:100069958479615:1462323216109614",
       "title": "A few hours to go, Tyrians. 🕯️",
-      "url": "https://www.facebook.com/GuildWars/posts/pfbid02jBrs8oy7Gc3MpfEkychiQAgmmRep183udhvAW1pgwMSPqEaguByJ3mzKUWLZxGiXl",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid0fAG9ezmYbYNwWAPUXPrukJ1pz2WWhimKgioEqBtVRfAPeVxY2Rd7Jok78UNJjnPdl",
       "published_at": "2026-12-03T18:00:57+00:00",
       "updated_at": "2026-12-03T18:00:57+00:00",
       "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwEuPV6y&_nc_oc=AdobfntgfzbdltRCOgwURPEioCPi0YQXywTpJ71Vo_RD66VIOMJ6oy9nZ2ROF0IXuME&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=zSY6xOkZT_SrttRFZotbNA&_nc_ss=7f389&oh=00_AQVpV9JDXn5K2fiJTX6uyC2aX1rOEVzZ1MgMd-_IZ3bPLw&oe=6B19A725",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwEMho40&_nc_oc=AdqQa3cWMX-_4vGlQnmOgoSpNyCIOpylGycdowv_0wQ53ZeqHrzjjUIE9ZS7m_2kFO4&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=tr2Gy2wQ8VZvzb159DdagA&_nc_ss=7f389&oh=00_AQXjnTFAOlUyHQXXbj0J0R2dA39HT7gcJo9Uip3ZYGK-Og&oe=6B1AF8A5",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -4671,6 +4683,42 @@
       "platform": "youtube"
     },
     {
+      "id": "youtube:B6oLdYFePKA",
+      "title": "1819 : Raffles débarque dans un marais de 1 000 habitants, pile sur la route maritime du monde",
+      "url": "https://www.youtube.com/watch?v=B6oLdYFePKA",
+      "published_at": "2026-10-17T09:30:18+00:00",
+      "updated_at": "2026-11-29T09:11:59+00:00",
+      "description": "Le 28 janvier 1819, le Britannique Stamford Raffles débarque sur une île d'environ mille habitants, un marais infesté de moustiques. Son pari : elle se trouve pile entre l'Inde et la Chine, sur la route maritime la plus passante du monde, un véritable péage que les Britanniques tiendront plus d'un siècle, avant de le perdre en dix semaines.\n#Shorts #Singapour #Raffles #histoire\n\nVidéo complète : https://youtu.be/xD969aM5RQk",
+      "image_url": "https://i3.ytimg.com/vi/B6oLdYFePKA/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:LydYWGKjFd4",
+      "title": "Le soir où le Premier ministre de Singapour a pleuré à la télévision : 5 crises à la fois",
+      "url": "https://www.youtube.com/watch?v=LydYWGKjFd4",
+      "published_at": "2026-10-17T07:00:27+00:00",
+      "updated_at": "2026-11-30T02:45:29+00:00",
+      "description": "9 août 1965 : la Malaisie met Singapour dehors. L'île est plus petite que New York, sans ressource, avec un chômage proche de 9 %, des voisins hostiles, deux bataillons pour toute armée, et même son eau vient du pays qui vient de la chasser. Devant les caméras, le Premier ministre Lee Kuan Yew pleure. Il va pourtant s'attaquer à cinq problèmes à la fois.\nPhoto : Lee Kuan Yew, 1965 — A.K. Bristow, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mr._Lee_Kuan_Yew_at_Mayoral_reception_1965_%28cropped%29.jpg).\n#Shorts #Singapour #LeeKuanYew #histoire\n\nVidéo complète : https://youtu.be/xD969aM5RQk",
+      "image_url": "https://i1.ytimg.com/vi/LydYWGKjFd4/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:rVYzfSjGKkE",
+      "title": "Les tranches d'impôt expliquées en 1 minute (7 % d'impôt à 30 000 €, pas 30 %)",
+      "url": "https://www.youtube.com/watch?v=rVYzfSjGKkE",
+      "published_at": "2026-10-16T11:00:35+00:00",
+      "updated_at": "2026-11-30T20:19:10+00:00",
+      "description": "« Si je passe dans la tranche supérieure, je vais gagner moins » : c'est une idée reçue. L'impôt sur le revenu est progressif, par tranches, et chaque taux ne s'applique qu'à la partie de revenu qui tombe dans sa tranche. Pour les revenus de 2025 (impôt payé en 2026), par part : 0 % jusqu'à 11 600 €, 11 % jusqu'à 29 579 €, 30 % jusqu'à 84 577 €, 41 % jusqu'à 181 917 €, 45 % au-delà (barème appliqué au revenu net imposable).\nExemple pour une personne seule, sans réduction ni crédit d'impôt : à 30 000 € imposables, l'impôt est de 2 103,99 €, soit un taux moyen d'environ 7 % ; à 31 000 €, il est de 2 403,99 € : 1 000 € de plus donnent 300 € d'impôt et 700 € pour vous. Par le seul effet du barème, une augmentation ne fait donc pas baisser ce qui vous reste après impôt sur le revenu (d'autres seuils existent ailleurs, par exemple pour certaines aides).\nSur les revenus de 2024, plus de 8 foyers fiscaux sur 10 avaient un taux marginal de 0 % ou de 11 % (DGFiP).\n\n👉 Quel concept d'économie voulez-vous voir demain ? Dites-le en commentaire. Un concept d'économie par jour, expliqué en bâtons.\n\nSources (lues le 09/10/2026) :\n- Code général des impôts, article 197 (barème des revenus 2025) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542636\n- Loi n° 2026-103 du 19 février 2026 de finances pour 2026, article 4 : https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000053508182\n- Service-public.gouv.fr, « Quel est le barème de l'impôt sur le revenu ? » (exemple à 30 000 €) : https://www.service-public.gouv.fr/particuliers/vosdroits/F1419\n- DGFiP, nombre de foyers par taux marginal (revenus 2024) : https://www.impots.gouv.fr/impot-sur-le-revenu\nCeci n'est pas un conseil fiscal.\n\nMusique : composée avec ElevenLabs Music pour la chaîne.\n\n#impôts #impôtsurlerevenu #fiscalité #économie #apprendre #Shorts",
+      "image_url": "https://i3.ytimg.com/vi/rVYzfSjGKkE/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:b8S3KNTAkoU",
       "title": "Le plan fou du Japon pour ramener Mars sur Terre avant tout le monde !",
       "url": "https://www.youtube.com/watch?v=b8S3KNTAkoU",
@@ -4680,6 +4728,90 @@
       "image_url": "https://i3.ytimg.com/vi/b8S3KNTAkoU/hqdefault.jpg",
       "source_id": "hugo-lisoir",
       "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:ZMOltd-c4jw",
+      "title": "La fraude fiscale expliquée en 1 minute (le compte caché du ministre du Budget)",
+      "url": "https://www.youtube.com/watch?v=ZMOltd-c4jw",
+      "published_at": "2026-10-15T11:00:19+00:00",
+      "updated_at": "2026-11-30T02:40:04+00:00",
+      "description": "La fraude fiscale, c'est se soustraire volontairement à l'impôt, par exemple en cachant des revenus : un délit (article 1741 du code général des impôts). Elle se loge là où personne ne déclare à votre place : votre salaire est déclaré par votre employeur, vos intérêts par votre banque. Utiliser une réduction d'impôt prévue par la loi relève de l'optimisation, pas de la fraude. Depuis 2017, plus de cent pays s'échangent automatiquement les informations sur les comptes des non-résidents.\nCas d'école : Jérôme Cahuzac, ministre délégué chargé du Budget de 2012 à 2013, détenait un compte caché en Suisse, transféré en 2009 à Singapour. La cour d'appel de Paris l'a condamné le 15 mai 2018 pour fraude fiscale, blanchiment et déclaration mensongère de patrimoine, à quatre ans de prison dont deux avec sursis, 300 000 € d'amende et cinq ans d'inéligibilité ; faute de pourvoi en cassation, la condamnation est définitive.\nCombien coûte la fraude ? La Cour des comptes écrit (décembre 2025) que nul ne peut affirmer si le montant est proche de 30 ou de 130 milliards d'euros. En 2025, le fisc a réclamé 17,1 milliards d'euros de droits et pénalités après ses contrôles (erreurs de bonne foi comprises), environ 250 € par habitant, et en a encaissé 11,4 milliards.\n\n👉 Quel concept d'économie voulez-vous voir demain ? Dites-le en commentaire. Un concept d'économie par jour, expliqué en bâtons.\n\nSources (lues le 09/10/2026) :\n- Code général des impôts, article 1741 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037526294\n- Cour des comptes, « La lutte contre la fraude fiscale », décembre 2025 : https://www.ccomptes.fr/sites/default/files/2025-12/20251216-Lutte-contre-la-fraude-fiscale.pdf\n- Ministère de l'Économie, bilan du contrôle fiscal 2025 : https://www.economie.gouv.fr/actualites/lutte-contre-la-fraude-un-controle-fiscal-toujours-plus-efficace-en-2025\n- Parquet général de Paris, communiqué du 15 mai 2018 : https://www.cours-appel.justice.fr/sites/default/files/2018-06/ComPresse_Cahuzac.pdf\n- Décret n° 2012-796 du 9 juin 2012 (attributions du ministre délégué chargé du budget) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000025990799/\nCeci n'est pas un conseil fiscal.\n\nMusique : composée avec ElevenLabs Music pour la chaîne.\n\n#fraudefiscale #impôts #Cahuzac #économie #apprendre #Shorts",
+      "image_url": "https://i3.ytimg.com/vi/ZMOltd-c4jw/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:3g0slaBlSG4",
+      "title": "Frexit : ce qu'il aurait fallu pour éviter ce scénario (et pourquoi 52 % décident de 5 ans)",
+      "url": "https://www.youtube.com/watch?v=3g0slaBlSG4",
+      "published_at": "2026-10-14T17:00:07+00:00",
+      "updated_at": "2026-11-30T03:14:40+00:00",
+      "description": "Ce scénario est sombre, et il ne cherche pas le plus spectaculaire : à chaque étape, il reprend ce qui s'est réellement produit ailleurs, surtout au Royaume-Uni. Ce qu'il aurait fallu pour l'éviter ? Garder l'euro, négocier les frontières comme la Norvège, et accepter de payer pour rester dans Erasmus, comme l'ont finalement fait les Britanniques. Autrement dit : sortir en restant à moitié dedans. C'est un scénario, pas une prédiction, et il part d'un vote serré, alors qu'au printemps 2025, six Français sur dix jugeaient encore l'appartenance à l'Union plutôt une bonne chose (Ifop). Mais 52 %, ça ne décide pas le lendemain. Ça décide les cinq années d'après.\nAucun parti ni personne n'est jugé dans cette vidéo.\nSources : Ifop, « Les Français et l'Europe », juin 2025 : https://www.ifop.com/wp-content/uploads/2025/06/121633-les-francais-et-leurope-20-ans-apres-le-referendum-sur-le-tce.pdf ; retour du Royaume-Uni dans Erasmus+ (gov.uk) : https://www.gov.uk/government/news/young-people-from-all-backgrounds-to-get-opportunity-to-study-abroad-as-uk-eu-deal-unlocks-erasmus\n#Shorts #Frexit #UnionEuropéenne #EtSi\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i4.ytimg.com/vi/3g0slaBlSG4/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:1_cF3KHsn4s",
+      "title": "Frexit : la France perdrait 15 fois ce qu'elle économise à Bruxelles (scénario)",
+      "url": "https://www.youtube.com/watch?v=1_cF3KHsn4s",
+      "published_at": "2026-10-14T14:30:05+00:00",
+      "updated_at": "2026-11-30T15:39:20+00:00",
+      "description": "Dix ans après leur vote, une majorité de Britanniques jugent la décision mauvaise, et près d'un électeur du Brexit sur quatre a changé d'avis (YouGov, juin 2026). Posez le précédent britannique sur la France : si elle le suit, elle perd à terme quelques points de richesse, de l'ordre de 1 700 € par habitant et par an (règle de trois depuis l'estimation de l'Office budgétaire britannique, −4 % de productivité à long terme, appliquée au PIB français 2025 de l'INSEE). En face, la centaine d'euros par habitant économisée à Bruxelles. Elle perd quinze fois ce qu'elle économise. Et c'est sans compter le franc, que le Royaume-Uni n'a jamais eu à inventer : il avait gardé sa livre.\nScénario, pas prédiction : l'ordre de grandeur sur la France est une transposition, pas une prévision ; les chiffres britanniques sont officiels. Aucun parti ni personne n'est jugé.\nSources : YouGov, juin 2026 : https://yougov.com/en-gb/articles/54925-what-do-britons-think-of-brexit-10-years-since-the-referendum ; Office for Budget Responsibility, Brexit analysis : https://obr.uk/forecasts-in-depth/the-economy-forecast/brexit-analysis/ ; contribution de la France au budget européen (Sénat, PLF 2026) : https://www.senat.fr/rap/l25-139-312/l25-139-312_mono.html\n#Shorts #Frexit #Brexit #économie\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i2.ytimg.com/vi/1_cF3KHsn4s/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:ATCjZokE-ZY",
+      "title": "1er janvier 2029 : votre salaire passe en francs. Ce qui change vraiment pour vous (scénario)",
+      "url": "https://www.youtube.com/watch?v=ATCjZokE-ZY",
+      "published_at": "2026-10-14T12:00:22+00:00",
+      "updated_at": "2026-11-30T19:29:17+00:00",
+      "description": "Le vrai gain du jour de la sortie, dans notre scénario : une centaine d'euros par an et par habitant, ce que la France versait au budget européen de plus qu'elle n'en recevait. Le vrai coût : les camions, les files et les formulaires, qui ne se voient dans aucun budget mais dans les prix. Puis, six mois plus tard, le franc arrive. Lundi 1er janvier 2029 : votre salaire, votre loyer, votre livret et votre crédit passent en francs, au même taux, le même jour ; ça ne vous appauvrit pas. Ce qui vous appauvrit, c'est tout ce qui vient de l'étranger et se paie en euros ou en dollars : l'essence, votre téléphone, les médicaments, une partie de votre assiette. Pour un franc qui aurait perdu un cinquième, les estimations de 2017 parlaient d'environ 2 000 € par an et par ménage.\nC'est un scénario, pas une prédiction : le vote est imaginaire, chaque étape reprend ce qui s'est réellement produit ailleurs, surtout au Royaume-Uni, avec des chiffres officiels. Aucun parti ni personne n'est jugé.\nSources : contribution de la France au budget européen, projet de loi de finances 2026 (Sénat) : https://www.senat.fr/rap/l25-139-312/l25-139-312_mono.html ; estimations de 2017 sur une sortie de l'euro (Institut Montaigne) : https://institutmontaigne.org/expressions/anti-brouillard-sortie-de-leuro-marine-le-pen-nous-propose-la-ruine\n#Shorts #Frexit #franc #pouvoirdachat\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i2.ytimg.com/vi/ATCjZokE-ZY/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:uI0JUzIgJw4",
+      "title": "La dette publique expliquée en 1 minute (3 600 milliards, 940 € d'intérêts par habitant)",
+      "url": "https://www.youtube.com/watch?v=uI0JUzIgJw4",
+      "published_at": "2026-10-14T11:00:11+00:00",
+      "updated_at": "2026-11-29T21:58:03+00:00",
+      "description": "Fin juin 2026, la dette publique au sens de Maastricht atteignait 3 595,5 milliards d'euros, soit 119,0 % du PIB (Insee) : environ 52 000 € rapportés au nombre d'habitants. Elle grossit parce que l'État, la Sécurité sociale et les collectivités dépensent plus qu'ils ne perçoivent : en 2025, le déficit public a atteint 152,5 milliards d'euros (5,1 % du PIB). Pour le financer, l'État vend des obligations, des reconnaissances de dette achetées par des investisseurs, et leur verse des intérêts.\nEn 2021, ses nouveaux emprunts lui coûtaient en moyenne 0 % ; en 2026, 3,55 % en moyenne (Agence France Trésor, au 30 septembre). Les intérêts payés par les administrations publiques ont atteint 64,7 milliards d'euros en 2025, environ 940 € par habitant. Selon la Cour des comptes, l'effet « boule de neige », où les intérêts font grossir la dette par rapport au PIB, est déjà à l'œuvre.\nPour l'État seul, la loi de finances 2026 prévoit 58,6 milliards de charge de la dette pour 363,6 milliards de recettes fiscales nettes : environ 1,60 € sur 10 €.\n\n👉 Quel concept d'économie voulez-vous voir demain ? Dites-le en commentaire. Un concept d'économie par jour, expliqué en bâtons.\n\nSources (lues le 09/10/2026) :\n- Insee, dette au deuxième trimestre 2026 (29/09/2026) : https://www.insee.fr/fr/statistiques/9053525\n- Insee Première n° 2106, comptes de la Nation 2025 (déficit, intérêts) : https://www.insee.fr/fr/statistiques/8997691\n- Cour des comptes, situation et perspectives des finances publiques, juin 2026 : https://www.vie-publique.fr/files/rapport/pdf/303867.pdf\n- Loi n° 2026-103 du 19 février 2026 de finances pour 2026 : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053508155\n- Agence France Trésor, chiffres clés : https://www.aft.gouv.fr/fr\nLes montants par habitant sont des moyennes (population au 1er janvier 2026, Insee, provisoire).\n\nMusique : composée avec ElevenLabs Music pour la chaîne.\n\n#dettepublique #budget #impôts #économie #apprendre #Shorts",
+      "image_url": "https://i2.ytimg.com/vi/uI0JUzIgJw4/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:yMkdXn49STk",
+      "title": "Frexit, le jour J : le camion de fraises s'arrête à une frontière qui n'existait pas hier",
+      "url": "https://www.youtube.com/watch?v=yMkdXn49STk",
+      "published_at": "2026-10-14T09:30:02+00:00",
+      "updated_at": "2026-11-19T16:26:59+00:00",
+      "description": "Samedi 1er juillet 2028, dans notre scénario : les traités cessent de s'appliquer. Pour vous, ce matin-là ressemble à la veille. Pour le camion de fraises qui arrive d'Espagne vers votre supermarché, non : il s'arrête à une barrière qui n'existait pas hier. Le marché unique, c'est d'abord ça : des marchandises qui passent sans déclaration ni contrôle. Hors du marché, chaque camion redevient une importation : déclaration en douane, origine des produits, contrôle sanitaire. Au Royaume-Uni, les files de camions à Douvres ont fait le tour du monde. Et la France vend plus de la moitié de ce qu'elle exporte à ses voisins de l'Union : chaque formulaire, chaque heure d'attente, c'est un coût pour l'usine, donc pour l'emploi.\nC'est un scénario, pas une prédiction : le vote est imaginaire, chaque étape reprend ce qui s'est réellement produit ailleurs, surtout au Royaume-Uni, avec des chiffres officiels. Aucun parti ni personne n'est jugé.\nSource : exportations françaises vers l'Union européenne, 2025 (Douanes) : https://www.douane.gouv.fr/actualites/resultats-du-commerce-exterieur-de-la-france-pour-le-mois-de-decembre-et-pour-lannee\nPhoto : files de camions au port de Douvres, 2024 — DS Pugh, CC BY-SA 2.0 (Wikimedia Commons, geograph.org.uk).\n#Shorts #Frexit #douane #marchéunique\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i2.ytimg.com/vi/yMkdXn49STk/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:aoIga81aAXQ",
+      "title": "Frexit : le jour où tout le monde court au distributeur (Grèce 2015, Chypre, Argentine)",
+      "url": "https://www.youtube.com/watch?v=aoIga81aAXQ",
+      "published_at": "2026-10-14T07:00:39+00:00",
+      "updated_at": "2026-11-19T16:31:10+00:00",
+      "description": "Dans notre scénario, le retour du franc est annoncé : un euro sur votre compte vaudra moins demain, donc vous allez au distributeur. Tout le monde y va. C'est exactement pour ça que les pays passés par là ont fermé leurs banques : la Grèce en 2015 (trois semaines de fermeture, 60 € de retrait par jour), Chypre (douze jours), l'Argentine (des dépôts convertis de force dans la nouvelle monnaie). Un vendredi soir de l'automne 2027, le gouvernement annonce la même chose : banques fermées lundi, retraits limités, interdiction de sortir de l'argent du pays. Combien perdrait le franc ? Personne ne le sait d'avance : les estimations publiées en 2017 tablaient sur une baisse d'un cinquième, avec une récession modérée la première année et profonde à terme. Des ordres de grandeur, pas des prédictions. Mais une monnaie qu'on crée pour qu'elle baisse… baisse.\nC'est un scénario, pas une prédiction : le vote est imaginaire, chaque étape reprend ce qui s'est réellement produit ailleurs, surtout au Royaume-Uni, avec des chiffres officiels. Aucun parti ni personne n'est jugé.\nSources : Grèce 2015, banques fermées et retraits limités : https://www.dhnet.be/actu/economie/2015/06/29/grece-banques-fermees-jusquau-6-juillet-retraits-limites-a-60-euros-NQGSMSWI6RG6BLGQJRX5A7OQ3U/ ; estimations de 2017 sur une sortie de l'euro (Institut Montaigne) : https://institutmontaigne.org/expressions/anti-brouillard-sortie-de-leuro-marine-le-pen-nous-propose-la-ruine\nPhoto : message sur un distributeur grec, 29 juin 2015 — SucreRouge, CC BY-SA 4.0 (Wikimedia Commons).\n#Shorts #Frexit #banques #euro\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i2.ytimg.com/vi/aoIga81aAXQ/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
       "platform": "youtube"
     },
     {
@@ -4695,6 +4827,18 @@
       "platform": "youtube"
     },
     {
+      "id": "youtube:TRC5fXw8co8",
+      "title": "Frexit : quitter l'UE, c'est quitter l'euro. La BCE l'a écrit en 2009 (scénario)",
+      "url": "https://www.youtube.com/watch?v=TRC5fXw8co8",
+      "published_at": "2026-10-13T17:00:13+00:00",
+      "updated_at": "2026-11-30T19:40:38+00:00",
+      "description": "Un an après le vote, dans notre scénario, le ministre de l'Économie annonce au 20 h le retour du franc pour le 1er janvier 2029. Il n'a pas vraiment le choix : la Banque centrale européenne l'a écrit noir sur blanc dès 2009, un pays qui quitte l'Union quitte la zone euro et doit rétablir son ancienne monnaie ou en créer une nouvelle. Des pays utilisent l'euro sans en être membres (Monténégro, Kosovo), mais sans filet : Francfort n'aiderait ni leurs banques en cas de panique, ni leur État. Le lendemain, les agences de notation rendent le verdict qu'elles avaient déjà annoncé en 2017 : rembourser en francs une dette contractée en euros, c'est un défaut de paiement.\nC'est un scénario, pas une prédiction : le vote est imaginaire, chaque étape reprend ce qui s'est réellement produit ailleurs, surtout au Royaume-Uni, avec des chiffres officiels. Aucun parti ni personne n'est jugé.\nSource : BCE, Legal Working Paper n° 10 (2009), « Withdrawal and expulsion from the EU and EMU » : https://www.ecb.europa.eu/pub/pdf/scplps/ecblwp10.pdf\n#Shorts #Frexit #euro #BCE\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i1.ytimg.com/vi/TRC5fXw8co8/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:LEeF2xTmTR0",
       "title": "Incroyable, une planète naît des cendres de son étoile ! DNDE",
       "url": "https://www.youtube.com/watch?v=LEeF2xTmTR0",
@@ -4704,6 +4848,54 @@
       "image_url": "https://i1.ytimg.com/vi/LEeF2xTmTR0/hqdefault.jpg",
       "source_id": "hugo-lisoir",
       "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:8x0W3iHwnzQ",
+      "title": "Brexit : 3 ans et 7 mois d'attente, et l'investissement des entreprises a fait un plateau",
+      "url": "https://www.youtube.com/watch?v=8x0W3iHwnzQ",
+      "published_at": "2026-10-13T14:30:32+00:00",
+      "updated_at": "2026-11-24T09:30:09+00:00",
+      "description": "Le seul pays qui a quitté l'Union : le Royaume-Uni. Sa lettre de sortie est partie neuf mois après le vote, les deux ans ont été prolongés trois fois, et la sortie a eu lieu le 31 janvier 2020, trois ans et sept mois après le référendum. Pendant tout ce temps, l'investissement des entreprises britanniques, qui grimpait chaque année avant le vote, est resté plat : pas d'effondrement, un plateau. Pourquoi ? Un patron qui ne sait pas dans quel pays il vendra dans deux ans ne commande pas la machine, n'embauche pas, n'agrandit pas. C'est comme mettre sa maison en vente en annonçant qu'on déménagera dans quatre ans : personne ne fait d'offre. Et pour une économie, un plateau est déjà une perte.\nExtrait de « Et si la France quittait l'Europe ? », un scénario (pas une prédiction) construit sur ce précédent.\nSources : investissement des entreprises britanniques (Economics Observatory) : https://economicsobservatory.com/how-has-brexit-affected-business-investment-in-the-uk ; prolongations de l'article 50 (Conseil européen) : https://www.consilium.europa.eu/en/press/press-releases/2019/10/29/brexit-european-council-adopts-decision-to-extend-the-period-under-article-50/\nPhoto : Parliament Square, Londres, 31 janvier 2020 — Andrew Davidson, CC BY-SA 4.0 (Wikimedia Commons).\n#Shorts #Brexit #Frexit #économie\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i1.ytimg.com/vi/8x0W3iHwnzQ/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:n5aBzeJwRo0",
+      "title": "La lettre de sortie de l'UE : l'article 50 expliqué simplement (scénario Frexit)",
+      "url": "https://www.youtube.com/watch?v=n5aBzeJwRo0",
+      "published_at": "2026-10-13T12:00:02+00:00",
+      "updated_at": "2026-11-19T16:28:21+00:00",
+      "description": "Trois semaines après le vote, dans notre scénario, le président signe une lettre d'une page adressée au président du Conseil européen (la réunion des chefs d'État et de gouvernement des 27 autres pays membres). C'est l'article 50 du traité sur l'Union européenne : le bouton officiel de sortie. Dès que la lettre arrive, un compte à rebours de deux ans démarre ; au bout, les traités cessent de s'appliquer, sauf délai accordé à l'unanimité des 27. Le soir même, les 27 publient une déclaration commune : ils regrettent, ils respectent, et ils demandent que ça aille vite. Le Royaume-Uni avait reçu la même, mot pour mot, au lendemain de son vote de 2016. Pendant ces deux ans, officiellement rien ne change : même monnaie, mêmes frontières, mêmes règles. Sauf que tout le monde attend. Et c'est l'attente qui coûte.\nC'est un scénario, pas une prédiction : le vote est imaginaire, chaque étape reprend ce qui s'est réellement produit ailleurs, surtout au Royaume-Uni, avec des chiffres officiels. Aucun parti ni personne n'est jugé.\nSources : article 50 du traité sur l'Union européenne (EUR-Lex) : https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12016M050 ; déclaration commune des 27, 24 juin 2016 (Conseil européen) : https://www.consilium.europa.eu/en/press/press-releases/2016/06/24/joint-statement-uk-referendum/ ; lettre britannique du 29 mars 2017 (gov.uk, Open Government Licence v3.0) : https://www.gov.uk/government/publications/prime-ministers-letter-to-donald-tusk-triggering-article-50\n#Shorts #Frexit #Article50 #UnionEuropéenne\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i3.ytimg.com/vi/n5aBzeJwRo0/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:06E4bC97Ncg",
+      "title": "La pyramide de Ponzi expliquée en 1 minute (Madoff, 150 ans de prison)",
+      "url": "https://www.youtube.com/watch?v=06E4bC97Ncg",
+      "published_at": "2026-10-13T11:00:36+00:00",
+      "updated_at": "2026-11-29T22:11:44+00:00",
+      "description": "Dans une pyramide de Ponzi, rien n'est placé : les « gains » versés aux anciens clients sont payés avec l'argent des nouveaux. Il faut donc toujours plus d'argent neuf, et tout s'effondre le jour où les retraits dépassent les entrées. Le nom vient de Charles Ponzi : en 1919-1920, il promettait 150 dollars pour 100 dollars prêtés en 90 jours ; il a plaidé coupable le 30 novembre 1920.\nBernard Madoff a fait la même chose pendant des décennies : ses relevés affichaient près de 65 milliards de dollars (novembre 2008), alors que les pertes réelles en capital des clients sont d'environ 20 milliards. Selon la SEC, début décembre 2008, ses clients réclamaient environ 7 milliards de dollars et il ne lui en restait que 200 à 300 millions. Il a plaidé coupable le 12 mars 2009 et a été condamné le 29 juin 2009 à 150 ans de prison ; il est mort en détention en 2021.\nMise en garde de l'AMF : « une promesse de rendement élevé et sans risque est toujours une arnaque ». Ceci n'est pas un conseil de placement.\n\n👉 Quel concept d'économie voulez-vous voir demain ? Dites-le en commentaire. Un concept d'économie par jour, expliqué en bâtons.\n\nSources (lues le 09/10/2026) :\n- SEC, Investor.gov, « Ponzi Scheme » : https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme\n- Cour suprême des États-Unis, Cunningham v. Brown, 265 U.S. 1 (1924) : https://www.law.cornell.edu/supremecourt/text/265/1\n- SEC, plainte SEC v. Madoff (11/12/2008) : https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf\n- US Attorney SDNY, condamnation à 150 ans (29/06/2009) : https://www.justice.gov/archive/usao/nys/pressreleases/June09/madoffbernardsentencingpr.pdf\n- Liquidateur SIPA (pertes en capital, sommes récupérées) : https://www.madofftrustee.com/\n- AMF, « Arnaques : les signes qui doivent vous mettre la puce à l'oreille » : https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/eviter-les-arnaques/arnaques-les-signes-qui-doivent-vous-mettre-la-puce-loreille\n\nMusique : composée avec ElevenLabs Music pour la chaîne.\n\n#Ponzi #Madoff #arnaque #économie #apprendre #Shorts",
+      "image_url": "https://i1.ytimg.com/vi/06E4bC97Ncg/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:SsBfgrKL1rw",
+      "title": "Frexit, semaine 1 : votre voisin perd son taux, et 500 € par an pour un seul point (scénario)",
+      "url": "https://www.youtube.com/watch?v=SsBfgrKL1rw",
+      "published_at": "2026-10-13T09:30:31+00:00",
+      "updated_at": "2026-11-30T04:41:30+00:00",
+      "description": "Dans ce scénario, la semaine qui suit le vote s'enchaîne : mardi, les agences de notation (des sociétés privées qui notent chaque pays comme un prof note une copie) réunissent leurs comités ; mercredi, Berlin « prend acte » ; jeudi, la Banque centrale européenne « suit la situation » ; vendredi, votre voisin apprend que sa banque ne lui garantit plus le taux promis pour son crédit immobilier. Parce que les taux de vos crédits suivent ceux auxquels l'État emprunte. Et chaque point de taux en plus coûte à l'État d'abord quelques milliards par an, puis des dizaines de milliards une fois toute la dette renouvelée : de l'ordre de 500 € par an et par habitant, pour un seul point.\nC'est un scénario, pas une prédiction : le vote est imaginaire, chaque étape reprend ce qui s'est réellement produit ailleurs, surtout au Royaume-Uni, avec des chiffres officiels. Aucun parti ni personne n'est jugé.\nSource : Sénat, rapport général sur le projet de loi de finances 2026, coût d'une hausse d'un point de taux (chiffrage de l'Agence France Trésor) : https://www.senat.fr/rap/l25-139-22/l25-139-221.pdf\nPhoto : siège de la Banque centrale européenne, Francfort — DXR, CC BY-SA 4.0 (Wikimedia Commons).\n#Shorts #Frexit #tauxdintérêt #crédit\n\nVidéo complète : https://youtu.be/0HTnBjGQwXE",
+      "image_url": "https://i4.ytimg.com/vi/SsBfgrKL1rw/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
       "platform": "youtube"
     },
     {
