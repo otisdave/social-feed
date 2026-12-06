@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-05T19:18:32.302363+00:00",
+  "generated_at": "2026-12-06T01:43:28.611652+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
+      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
       "item_count": 38
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
-      "item_count": 130
+      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
+      "item_count": 132
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
+      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-05T19:18:32.302363+00:00",
+      "last_success_at": "2026-12-06T01:43:28.611652+00:00",
       "item_count": 31
     },
     {
@@ -86,6 +86,30 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube:7Dis8vNc2PA",
+      "title": "Qui ici nage tout nu?",
+      "url": "https://www.youtube.com/watch?v=7Dis8vNc2PA",
+      "published_at": "2026-12-06T00:43:08+00:00",
+      "updated_at": "2026-12-06T00:53:00+00:00",
+      "description": "Qui ici nage tout nu?",
+      "image_url": "https://i4.ytimg.com/vi/7Dis8vNc2PA/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:1jTnMqyONeQ",
+      "title": "Vendre pour prendre la perte ou conserver? Comment évaluer l'ampleur potentielle de la tax-loss",
+      "url": "https://www.youtube.com/watch?v=1jTnMqyONeQ",
+      "published_at": "2026-12-05T20:45:47+00:00",
+      "updated_at": "2026-12-05T21:19:58+00:00",
+      "description": "Vendre pour prendre la perte ou conserver? Comment évaluer l'ampleur potentielle de la tax-loss season? Demandez à votre conseillerou à l’IA : 1. Le pourcentage de titres en baisse depuis le début de l'année. 2. L'ampleur moyenne des pertes de ces titres. 3. Le pourcentage de titres près de leur creux de 52 semaines. 4. Le pourcentage de titres sous leur SMA 200. Une année où le marché monte moins que les années précédentes et une année où davantage de titres affichent des rendements négatifs favorise généralement les ventes fiscales. C'est documenté scientifiquement. Une étude de Michael S. Rozeff publiée en 1986 démontre que les années propices aux ventes à perte fiscale présentent généralement : - Des rendements plus faibles en décembre. - Des rendements plus élevés en janvier suivant. - Un phénomène plus prononcé chez les petites capitalisations. Selon cette étude, les ventes fiscales expliqueraient environ la moitié de l'effet janvier. Le scénario particulièrement intéressant C'est lorsque le marché a connu plusieurs bonnes années, suivies d'une année difficile ou d'une correction sectorielle importante. Les investisseurs ont potentiellement accumulé des gains en capital, tout en disposant maintenant de positions perdantes permettant de réduire leur facture fiscale.",
+      "image_url": "https://i2.ytimg.com/vi/1jTnMqyONeQ/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:ctIAKVSkJb4",
       "title": "Devine le stock : une telco canadienne",
@@ -463,7 +487,7 @@
       "title": "Quelque chose de massif tord les orbites au-delà de Neptune ! DNDE",
       "url": "https://www.youtube.com/watch?v=_78dR5ogfYg",
       "published_at": "2026-12-01T17:00:15+00:00",
-      "updated_at": "2026-12-01T17:00:16+00:00",
+      "updated_at": "2026-12-04T22:18:51+00:00",
       "description": "Dernières Nouvelles des Étoiles (DNDE) est un format hebdomadaire qui fait le tour de l’actualité spatiale. SpaceX, NASA, ESA, Chine : quels seront les prochains grands défis de l’humanité en matière d’exploration de l’espace ?\nAu programme cette semaine : une nouvelle étude explore l’existence d’une planète cachée au-delà de Neptune, Hera dévoile les conséquences spectaculaires de l’impact de DART sur Dimorphos, ICEYE veut racheter Avio pour réunir satellites et lanceurs, et SpaceX obtient une autorisation conditionnelle pour un million de satellites dédiés au calcul, soulevant de lourdes questions sur l’encombrement et le partage de l’orbite terrestre.\n\nSources :\nPlanet X2 : une planète inconnue aux confins du Système solaire ?\nhttps://academic.oup.com/mnras/article/553/3/stag2033/9003824\nHera : \nhttps://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact%20\nICEYE x Avio\nhttps://www.iceye.com/hubfs/102%20Notice%20%2817.11.2026%29%20%5BENG%5D.pdf\nSpaceX et Starmind\nhttps://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nImages : ESA, NASA/Johns Hopkins APL, SpaceX, ICEYE, Avio, Patryk Sofia Lykawka et collaborateurs\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i4.ytimg.com/vi/_78dR5ogfYg/hqdefault.jpg",
       "source_id": "hugo-lisoir",
