@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-07T01:53:41.923544+00:00",
+  "generated_at": "2026-12-07T11:38:50.756404+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 134
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 32
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 20
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 58
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 46
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 49
     }
   ],
@@ -91,7 +91,7 @@
       "title": "Arrêtez de perdre votre temps à chercher le meilleur taux d'intérêt sur les CPG",
       "url": "https://www.youtube.com/watch?v=QvIkb0XWGwA",
       "published_at": "2026-12-06T23:20:17+00:00",
-      "updated_at": "2026-12-06T23:22:27+00:00",
+      "updated_at": "2026-12-07T06:41:17+00:00",
       "description": "Vous auriez probablement beaucoup plus à gagner en consacrant ce temps à développer vos compétences et à augmenter vos revenus pour pouvoir investir davantage.\n\nAu début de votre parcours d'investisseur, ce sont principalement vos cotisations qui font croître votre portefeuille.\n\nConcentrez vos efforts là où ils auront le plus d'impact sur votre enrichissement.",
       "image_url": "https://i2.ytimg.com/vi/QvIkb0XWGwA/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -101,11 +101,11 @@
     {
       "id": "facebook:100063889127390:1706515908154697",
       "title": "À partir d’aujourd’hui à 9pm, le NYSE et le NASDAQ passent à un horaire de 23 heures sur 24, cinq jours par semaine.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0349pqcYwMV52LqbtP7y3Ws9GNB49FcmiHYTNTpSyNa5kHqrCAjgs2hEdniv5QU4zyl",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0zcBehPJzdzc2wgdy54yTwmhp7SXFAxhbnRb2hZUVyEAVEstigHmDccrkcpTpVqyJl",
       "published_at": "2026-12-06T23:09:02+00:00",
       "updated_at": "2026-12-06T23:09:02+00:00",
       "description": "À partir d’aujourd’hui à 9pm, le NYSE et le NASDAQ passent à un horaire de 23 heures sur 24, cinq jours par semaine.\n\nMoi qui avais déjà de la misère à ne pas regarder mon portefeuille toutes les 5min pendant les heures normales. Maintenant",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/932264954_1189832813484278_3817669380388797874_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G1vtOscdvNkQ7kNvwGVQGSc&_nc_oc=AdrXmFe44mNp2lBem6hOs9JA09ymqv94V7uFu_NOqHOuALU4voSDlOWgQBLiPmkOrUE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=c4dFRW6kQOKRG_aKcrySzg&_nc_ss=7f389&oh=00_AQXhTpVts6v7tF3q9kiz_0qup5wedd-bjnEC5eFEbkCuLw&oe=6B1BEDCD",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/932264954_1189832813484278_3817669380388797874_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G1vtOscdvNkQ7kNvwHMYTIK&_nc_oc=AdpFVzvQINVans5c2XJg_d3y4J_7J15PCkIKU6nBomDHHlfYYUS_W1AaB15iID1RfQU&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=onTpME4kZgg26G9HN7Cm2Q&_nc_ss=7f389&oh=00_AQXs7iGq2onVMv_-Zsb1ogLLsSHmO-72AGh1MBwYqD_m2A&oe=6B1C5E4D",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -115,7 +115,7 @@
       "title": "On fait le show pour se coucher moins niaiseux",
       "url": "https://www.youtube.com/watch?v=JWUdH13p3Xo",
       "published_at": "2026-12-06T20:43:59+00:00",
-      "updated_at": "2026-12-06T21:04:37+00:00",
+      "updated_at": "2026-12-07T06:21:11+00:00",
       "description": "On fait le show pour se coucher moins niaiseux",
       "image_url": "https://i3.ytimg.com/vi/JWUdH13p3Xo/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -125,7 +125,7 @@
     {
       "id": "facebook:100064792208382:1676861314483593",
       "title": "The 20th Legendary Items and 9th PvP Reward Tracks are now underway! Get more information on https://ow.ly/43Up510clsJ: ",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid026nhJ65LRmoD2HYUo2jsWraA1HUwa5mgThgqdPiZyjsHFZhtpaPK2qZfxnFZiR4Fl",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid025xEQUm1AH3yQRYxW2LBzS3xt5nHJsAAQ8GtowRHNTYwn3iFihoTzorNTnzx7JRvRl",
       "published_at": "2026-12-06T20:05:19+00:00",
       "updated_at": "2026-12-06T20:05:19+00:00",
       "description": "The 20th Legendary Items and 9th PvP Reward Tracks are now underway! Get more information on https://ow.ly/43Up510clsJ: https://ow.ly/ZiSn510clsH #LOTRO",
@@ -139,7 +139,7 @@
       "title": "Prévision de l’audience : Amazon redeviendra la plus grande compagnie au monde (en capitalisation",
       "url": "https://www.youtube.com/watch?v=n2EIK7wOAL8",
       "published_at": "2026-12-06T15:38:55+00:00",
-      "updated_at": "2026-12-06T16:11:25+00:00",
+      "updated_at": "2026-12-07T07:06:45+00:00",
       "description": "Prévision de l’audience : Amazon redeviendra la plus grande compagnie au monde (en capitalisation boursière). Vous en pensez quoi?",
       "image_url": "https://i3.ytimg.com/vi/n2EIK7wOAL8/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -281,7 +281,7 @@
     {
       "id": "facebook:100064655653099:1609851781179995",
       "title": "Il semblerait que le père Noël ait fait quelques heureux lors de son passage à Lavaltrie le 28 novembre dernier! 🎅🎁🎄",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02rUWC2NS1u5evio2cFwjEq5yPWjLMWV6yijVwPBEN8QAruemYmQY7j3WDJ1yuGcCVl",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0nSuUYZETE8fYwWbNHLXuPcnyfjUoBK7PcAKS8Dw72YusLRtVBQVBSU73hb5PKxStl",
       "published_at": "2026-12-04T15:51:52+00:00",
       "updated_at": "2026-12-04T15:51:52+00:00",
       "description": "Il semblerait que le père Noël ait fait quelques heureux lors de son passage à Lavaltrie le 28 novembre dernier! 🎅🎁🎄\n\nOn espère que vos enfants garderont d’aussi beaux souvenirs de cette journée que nous avons eu de plaisir à l’organiser.\n\n",
@@ -329,11 +329,11 @@
     {
       "id": "facebook:100069958479615:1462323216109614",
       "title": "A few hours to go, Tyrians. 🕯️",
-      "url": "https://www.facebook.com/GuildWars/posts/pfbid0fAG9ezmYbYNwWAPUXPrukJ1pz2WWhimKgioEqBtVRfAPeVxY2Rd7Jok78UNJjnPdl",
+      "url": "https://www.facebook.com/GuildWars/posts/pfbid02j1hrqfhNT2y8aGqwtyMQuYUgssvLvMgSK8br5d574LpHoWj1MGqGycbeeUTSXuaVl",
       "published_at": "2026-12-03T18:00:57+00:00",
       "updated_at": "2026-12-03T18:00:57+00:00",
       "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwHv_g9f&_nc_oc=AdpgZmVSkUtI483UpvtNkC75WgLWAntw20TnZxNlOyl2ReM88iJHgLRnOn_6wE_sUOg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=NSYKcGFE5kOjHGvb6EY6eg&_nc_ss=7f389&oh=00_AQUZJHyHWm5vQSSyy8CFRzqetnBnrOnM95ejxVF4Ab_XUw&oe=6B1BD9A5",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qGPSgCOSyJIQ7kNvwGq9MFQ&_nc_oc=AdoLs59tqh7gYIXNbULsjMpd1H0ma95sOKdNjyvDbGVLp43lsViOcrKjNrgQCNIJGpU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Jkpd8nhhZwSk_UxW6_EhiQ&_nc_ss=7f389&oh=00_AQW5fSs8F7Pa9HUTwf0yQ4IfyjZc9qa-2NKcqcdsVB536A&oe=6B1C8265",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -535,7 +535,7 @@
       "title": "13 ans de Leçons Financières en 15 min | Investisseur Québécois",
       "url": "https://www.youtube.com/watch?v=7RybC4PuOnU",
       "published_at": "2026-12-01T23:00:23+00:00",
-      "updated_at": "2026-12-02T00:22:01+00:00",
+      "updated_at": "2026-12-07T10:17:58+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes + un abonnement gratuit à mon infolettre. Inscrivez-vous ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 359\nVous pourriez vous retrouver à 55-60 ans et être encore dépendant de votre prochaine paie. Après 13 ans d'investissement en bourse, je vous partage quelques leçons sur l'argent qui risquent de remettre en question votre définition de la réussite financière. Un épisode à écouter avant de prendre votre prochaine grosse décision financière.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n\n00:00 Intro\n00:22 L'inflation du train de vie\n03:46 Devenir propriétaire?\n07:32 Rendement à tout prix\n10:34 Rabais de 50%\n10:53 Votre patrimoine en 2040\n13:56 Conclusion",
       "image_url": "https://i4.ytimg.com/vi/7RybC4PuOnU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
