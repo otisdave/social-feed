@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-06T19:18:50.377274+00:00",
+  "generated_at": "2026-12-07T01:53:41.923544+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
-      "item_count": 133
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "item_count": 134
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
       "item_count": 34
     },
     {
@@ -41,8 +41,8 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
-      "item_count": 31
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "item_count": 32
     },
     {
       "id": "guild-wars",
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
       "item_count": 20
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
-      "item_count": 57
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "item_count": 58
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
       "item_count": 46
     },
     {
@@ -81,11 +81,59 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-06T19:18:50.377274+00:00",
-      "item_count": 48
+      "last_success_at": "2026-12-07T01:53:41.923544+00:00",
+      "item_count": 49
     }
   ],
   "items": [
+    {
+      "id": "youtube:QvIkb0XWGwA",
+      "title": "Arrêtez de perdre votre temps à chercher le meilleur taux d'intérêt sur les CPG",
+      "url": "https://www.youtube.com/watch?v=QvIkb0XWGwA",
+      "published_at": "2026-12-06T23:20:17+00:00",
+      "updated_at": "2026-12-06T23:22:27+00:00",
+      "description": "Vous auriez probablement beaucoup plus à gagner en consacrant ce temps à développer vos compétences et à augmenter vos revenus pour pouvoir investir davantage.\n\nAu début de votre parcours d'investisseur, ce sont principalement vos cotisations qui font croître votre portefeuille.\n\nConcentrez vos efforts là où ils auront le plus d'impact sur votre enrichissement.",
+      "image_url": "https://i2.ytimg.com/vi/QvIkb0XWGwA/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100063889127390:1706515908154697",
+      "title": "À partir d’aujourd’hui à 9pm, le NYSE et le NASDAQ passent à un horaire de 23 heures sur 24, cinq jours par semaine.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0349pqcYwMV52LqbtP7y3Ws9GNB49FcmiHYTNTpSyNa5kHqrCAjgs2hEdniv5QU4zyl",
+      "published_at": "2026-12-06T23:09:02+00:00",
+      "updated_at": "2026-12-06T23:09:02+00:00",
+      "description": "À partir d’aujourd’hui à 9pm, le NYSE et le NASDAQ passent à un horaire de 23 heures sur 24, cinq jours par semaine.\n\nMoi qui avais déjà de la misère à ne pas regarder mon portefeuille toutes les 5min pendant les heures normales. Maintenant",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/932264954_1189832813484278_3817669380388797874_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G1vtOscdvNkQ7kNvwGVQGSc&_nc_oc=AdrXmFe44mNp2lBem6hOs9JA09ymqv94V7uFu_NOqHOuALU4voSDlOWgQBLiPmkOrUE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=c4dFRW6kQOKRG_aKcrySzg&_nc_ss=7f389&oh=00_AQXhTpVts6v7tF3q9kiz_0qup5wedd-bjnEC5eFEbkCuLw&oe=6B1BEDCD",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:JWUdH13p3Xo",
+      "title": "On fait le show pour se coucher moins niaiseux",
+      "url": "https://www.youtube.com/watch?v=JWUdH13p3Xo",
+      "published_at": "2026-12-06T20:43:59+00:00",
+      "updated_at": "2026-12-06T21:04:37+00:00",
+      "description": "On fait le show pour se coucher moins niaiseux",
+      "image_url": "https://i3.ytimg.com/vi/JWUdH13p3Xo/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1676861314483593",
+      "title": "The 20th Legendary Items and 9th PvP Reward Tracks are now underway! Get more information on https://ow.ly/43Up510clsJ: ",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid026nhJ65LRmoD2HYUo2jsWraA1HUwa5mgThgqdPiZyjsHFZhtpaPK2qZfxnFZiR4Fl",
+      "published_at": "2026-12-06T20:05:19+00:00",
+      "updated_at": "2026-12-06T20:05:19+00:00",
+      "description": "The 20th Legendary Items and 9th PvP Reward Tracks are now underway! Get more information on https://ow.ly/43Up510clsJ: https://ow.ly/ZiSn510clsH #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:n2EIK7wOAL8",
       "title": "Prévision de l’audience : Amazon redeviendra la plus grande compagnie au monde (en capitalisation",
@@ -285,7 +333,7 @@
       "published_at": "2026-12-03T18:00:57+00:00",
       "updated_at": "2026-12-03T18:00:57+00:00",
       "description": "A few hours to go, Tyrians. 🕯️\n\nWatch for Afterlife at the @pcgamer PC Gaming Show today at 12 PM PT. Grab your party and tune in. https://www.pcgamingshow.com/\n\n#PCGamingShow #GuildWars #GWAfterlife",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwGdB2nk&_nc_oc=AdqhKMkP6FD9dDlKxrkrIABciJtnlCkMlnT8cUCEjUFhoVXymTa5YftxPkqFpNJlZqg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Fq4XPBbJYQ5s-MoP4UmpSg&_nc_ss=7f389&oh=00_AQVCmOv5lO4O03qtPotmrYUkrCTOrZxDOY8deRsKvjyCsw&oe=6B1BA165",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937512007_1462323196109616_944618442289882726_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=io4VzlI1E80Q7kNvwHv_g9f&_nc_oc=AdpgZmVSkUtI483UpvtNkC75WgLWAntw20TnZxNlOyl2ReM88iJHgLRnOn_6wE_sUOg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=NSYKcGFE5kOjHGvb6EY6eg&_nc_ss=7f389&oh=00_AQUZJHyHWm5vQSSyy8CFRzqetnBnrOnM95ejxVF4Ab_XUw&oe=6B1BD9A5",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -367,7 +415,7 @@
       "title": "Amazon vient de faire trois annonces majeures lors de sa conférence AWS re:Invent, les 1er et 2",
       "url": "https://www.youtube.com/watch?v=MepzKySMBZ0",
       "published_at": "2026-12-02T21:40:05+00:00",
-      "updated_at": "2026-12-03T08:17:13+00:00",
+      "updated_at": "2026-12-05T21:06:29+00:00",
       "description": "Amazon vient de faire trois annonces majeures lors de sa conférence AWS re:Invent, les 1er et 2 décembre 2026. L'entreprise attaque simultanément le marché des LLM et celui des puces de Nvidia 🔥",
       "image_url": "https://i2.ytimg.com/vi/MepzKySMBZ0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -439,7 +487,7 @@
       "title": "Pourquoi la Chine lance-t-elle une fusée de 400 tonnes depuis un bateau ? 🚀",
       "url": "https://www.youtube.com/watch?v=LCO8WS1OGRI",
       "published_at": "2026-12-02T09:31:09+00:00",
-      "updated_at": "2026-12-03T07:02:52+00:00",
+      "updated_at": "2026-12-05T21:06:11+00:00",
       "description": "Une boule de feu recouvre le pont, puis Gravity-1 surgit du nuage. Cette fusée chinoise de 30 mètres décolle en pleine mer. L’intérêt d’un pas de tir flottant ? Le navire peut changer de position selon l’orbite visée et placer les zones de retombée des étages en plein océan, loin des villages.\n\n#Gravity1 #LancementSpatial #Shorts",
       "image_url": "https://i1.ytimg.com/vi/LCO8WS1OGRI/hqdefault.jpg",
       "source_id": "hugo-lisoir",
