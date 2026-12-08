@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-07T11:38:50.756404+00:00",
+  "generated_at": "2026-12-08T02:06:17.105384+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
+      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
-      "item_count": 134
+      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
+      "item_count": 137
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
+      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
       "item_count": 34
     },
     {
@@ -41,16 +41,16 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-07T11:38:50.756404+00:00",
-      "item_count": 32
+      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
+      "item_count": 33
     },
     {
       "id": "guild-wars",
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 20
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 58
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 46
     },
@@ -79,13 +79,61 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-07T11:38:50.756404+00:00",
       "item_count": 49
     }
   ],
   "items": [
+    {
+      "id": "youtube:PkuQFgNbVGs",
+      "title": "Gagner plus d'argent ne veut pas nécessairement dire que vous vous enrichissez",
+      "url": "https://www.youtube.com/watch?v=PkuQFgNbVGs",
+      "published_at": "2026-12-07T23:42:54+00:00",
+      "updated_at": "2026-12-07T23:44:26+00:00",
+      "description": "Si vos dépenses augmentent au même rythme que vos revenus, votre situation financière ne s'améliore pas.\n\nCe qui compte vraiment c'est l'argent qu'il vous reste à la fin du mois parce que c'est ce surplus-là que vous pouvez investir.",
+      "image_url": "https://i1.ytimg.com/vi/PkuQFgNbVGs/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:RLthRrktJsk",
+      "title": "Flash tes lumières! ❤️JMP",
+      "url": "https://www.youtube.com/watch?v=RLthRrktJsk",
+      "published_at": "2026-12-07T22:43:06+00:00",
+      "updated_at": "2026-12-07T23:13:08+00:00",
+      "description": "Flash tes lumières! ❤️JMP",
+      "image_url": "https://i3.ytimg.com/vi/RLthRrktJsk/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:bA0kNYkcPt8",
+      "title": "Devine le stock : une telco canadienne",
+      "url": "https://www.youtube.com/watch?v=bA0kNYkcPt8",
+      "published_at": "2026-12-07T20:42:02+00:00",
+      "updated_at": "2026-12-07T21:44:25+00:00",
+      "description": "Devine le stock : une telco canadienne",
+      "image_url": "https://i3.ytimg.com/vi/bA0kNYkcPt8/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:lLiKnSBOuks",
+      "title": "Devine le stock du Québec : secteur du génie-conseil.",
+      "url": "https://www.youtube.com/watch?v=lLiKnSBOuks",
+      "published_at": "2026-12-07T16:44:30+00:00",
+      "updated_at": "2026-12-07T17:16:27+00:00",
+      "description": "Devine le stock du Québec : secteur du génie-conseil.",
+      "image_url": "https://i1.ytimg.com/vi/lLiKnSBOuks/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:QvIkb0XWGwA",
       "title": "Arrêtez de perdre votre temps à chercher le meilleur taux d'intérêt sur les CPG",
@@ -211,7 +259,7 @@
       "title": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se",
       "url": "https://www.youtube.com/watch?v=50wiNkjhOh8",
       "published_at": "2026-12-05T00:44:41+00:00",
-      "updated_at": "2026-12-05T09:43:06+00:00",
+      "updated_at": "2026-12-07T19:58:33+00:00",
       "description": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se négocient sous leur moyenne mobile de 200 jours. Ceci n’est pas un conseil financier.",
       "image_url": "https://i2.ytimg.com/vi/50wiNkjhOh8/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -367,7 +415,7 @@
       "title": "Un quart de degré qui pourrait bouleverser la physique !",
       "url": "https://www.youtube.com/watch?v=PeDUTPWoaXY",
       "published_at": "2026-12-03T17:00:15+00:00",
-      "updated_at": "2026-12-03T17:00:16+00:00",
+      "updated_at": "2026-12-06T21:08:53+00:00",
       "description": "La plus vieille lumière observable de l’Univers aurait-elle changé d’orientation pendant son voyage ? Des analyses du fond diffus cosmologique suggèrent une légère rotation de sa polarisation : à peine un quart de degré. Derrière ce décalage pourrait se cacher une interaction encore inconnue. \n\nSources :\nhttps://arxiv.org/abs/2202.13919\nhttps://arxiv.org/abs/2205.13962\nhttps://arxiv.org/abs/2509.13654\nhttps://journals.aps.org/prd/abstract/10.1103/hcsm-39qw\nhttps://arxiv.org/abs/2203.08560\nhttps://www.mpa-garching.mpg.de/1137699/hl202602\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i1.ytimg.com/vi/PeDUTPWoaXY/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -1123,7 +1171,7 @@
       "title": "La Bourse Continue de Plonger | J'ai Acheté Trop Tôt?",
       "url": "https://www.youtube.com/watch?v=WhcrBQDLqiA",
       "published_at": "2026-11-24T23:00:30+00:00",
-      "updated_at": "2026-11-24T23:00:31+00:00",
+      "updated_at": "2026-12-07T14:46:16+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes, plus de détails ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 358\nLe Nasdaq était pas loin d'un bear market et la peur extrême s'est installée chez les investisseurs. Pendant que plusieurs ont paniqué, j'ai décidé d’acheter des actions et de grossir certaines positions. Est-ce que j'ai profité des meilleures aubaines de l'année ou est-ce que je viens d'acheter beaucoup trop tôt?\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:25 Inefficience du marché\n02:01 Mr. Market\n04:13 Black Friday\n04:50 Mes achats d'actions\n08:53 Correction boursière\n10:04 Gestion des liquidités\n11:38 Mes investissements\n13:39 Conclusion",
       "image_url": "https://i4.ytimg.com/vi/WhcrBQDLqiA/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
