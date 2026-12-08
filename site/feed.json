@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-08T02:06:17.105384+00:00",
+  "generated_at": "2026-12-08T13:18:37.200964+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
+      "last_success_at": "2026-12-08T13:18:37.200964+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
+      "last_success_at": "2026-12-08T13:18:37.200964+00:00",
       "item_count": 137
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
+      "last_success_at": "2026-12-08T13:18:37.200964+00:00",
       "item_count": 34
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-08T02:06:17.105384+00:00",
+      "last_success_at": "2026-12-08T13:18:37.200964+00:00",
       "item_count": 33
     },
     {
@@ -91,7 +91,7 @@
       "title": "Gagner plus d'argent ne veut pas nécessairement dire que vous vous enrichissez",
       "url": "https://www.youtube.com/watch?v=PkuQFgNbVGs",
       "published_at": "2026-12-07T23:42:54+00:00",
-      "updated_at": "2026-12-07T23:44:26+00:00",
+      "updated_at": "2026-12-08T09:44:07+00:00",
       "description": "Si vos dépenses augmentent au même rythme que vos revenus, votre situation financière ne s'améliore pas.\n\nCe qui compte vraiment c'est l'argent qu'il vous reste à la fin du mois parce que c'est ce surplus-là que vous pouvez investir.",
       "image_url": "https://i1.ytimg.com/vi/PkuQFgNbVGs/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -103,7 +103,7 @@
       "title": "Flash tes lumières! ❤️JMP",
       "url": "https://www.youtube.com/watch?v=RLthRrktJsk",
       "published_at": "2026-12-07T22:43:06+00:00",
-      "updated_at": "2026-12-07T23:13:08+00:00",
+      "updated_at": "2026-12-08T09:57:24+00:00",
       "description": "Flash tes lumières! ❤️JMP",
       "image_url": "https://i3.ytimg.com/vi/RLthRrktJsk/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +115,7 @@
       "title": "Devine le stock : une telco canadienne",
       "url": "https://www.youtube.com/watch?v=bA0kNYkcPt8",
       "published_at": "2026-12-07T20:42:02+00:00",
-      "updated_at": "2026-12-07T21:44:25+00:00",
+      "updated_at": "2026-12-08T10:09:17+00:00",
       "description": "Devine le stock : une telco canadienne",
       "image_url": "https://i3.ytimg.com/vi/bA0kNYkcPt8/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -127,7 +127,7 @@
       "title": "Devine le stock du Québec : secteur du génie-conseil.",
       "url": "https://www.youtube.com/watch?v=lLiKnSBOuks",
       "published_at": "2026-12-07T16:44:30+00:00",
-      "updated_at": "2026-12-07T17:16:27+00:00",
+      "updated_at": "2026-12-08T10:04:12+00:00",
       "description": "Devine le stock du Québec : secteur du génie-conseil.",
       "image_url": "https://i1.ytimg.com/vi/lLiKnSBOuks/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -355,7 +355,7 @@
       "title": "Merci à tous d’être embarqué dans le bateau Investi",
       "url": "https://www.youtube.com/watch?v=QWQWrmftdpU",
       "published_at": "2026-12-03T23:43:14+00:00",
-      "updated_at": "2026-12-04T09:18:49+00:00",
+      "updated_at": "2026-12-06T21:08:19+00:00",
       "description": "Merci à tous d’être embarqué dans le bateau Investi",
       "image_url": "https://i2.ytimg.com/vi/QWQWrmftdpU/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -439,7 +439,7 @@
       "title": "Comment évaluer un conseiller financier et faire le bon choix?",
       "url": "https://www.youtube.com/watch?v=tPxG1t5D1PM",
       "published_at": "2026-12-03T16:42:04+00:00",
-      "updated_at": "2026-12-04T09:24:20+00:00",
+      "updated_at": "2026-12-06T21:07:57+00:00",
       "description": "Comment évaluer un conseiller financier et faire le bon choix?",
       "image_url": "https://i1.ytimg.com/vi/tPxG1t5D1PM/hqdefault.jpg",
       "source_id": "investi-qc",
