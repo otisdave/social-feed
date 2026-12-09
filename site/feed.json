@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-09T00:46:04.592224+00:00",
+  "generated_at": "2026-12-09T12:50:25.061653+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
+      "last_success_at": "2026-12-09T12:50:25.061653+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
-      "item_count": 140
+      "last_success_at": "2026-12-09T12:50:25.061653+00:00",
+      "item_count": 141
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
-      "item_count": 35
+      "last_success_at": "2026-12-09T12:50:25.061653+00:00",
+      "item_count": 36
     },
     {
       "id": "alex-demers-finance360",
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
+      "last_success_at": "2026-12-09T12:50:25.061653+00:00",
       "item_count": 34
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-09T00:46:04.592224+00:00",
       "item_count": 21
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-09T00:46:04.592224+00:00",
       "item_count": 59
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-09T00:46:04.592224+00:00",
       "item_count": 47
     },
@@ -79,13 +79,37 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-09T00:46:04.592224+00:00",
       "item_count": 50
     }
   ],
   "items": [
+    {
+      "id": "youtube:q23RrJWid-o",
+      "title": "La plus grosse éruption jamais vue sur Io !",
+      "url": "https://www.youtube.com/watch?v=q23RrJWid-o",
+      "published_at": "2026-12-09T12:31:38+00:00",
+      "updated_at": "2026-12-09T12:32:25+00:00",
+      "description": "Io, la lune de Jupiter, est le monde le plus volcanique du Système solaire, avec environ 400 volcans actifs. La sonde Juno de la NASA y a photographié Loki Patera, un lac de lave de 200 km, puis détecté fin 2024 une éruption record, six fois plus puissante que toutes les centrales électriques de la Terre. D'où vient cette chaleur ? Des forces de marée de Jupiter, Europe et Ganymède, qui déforment Io en permanence.\n\nAbonne-toi pour plus d'actus sur l'espace 🚀\n\n#io #jupiter #espace #astronomie #shorts",
+      "image_url": "https://i2.ytimg.com/vi/q23RrJWid-o/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:GgSFTx7P4xA",
+      "title": "Pratiquer 20 000 heures avant de trader des options?",
+      "url": "https://www.youtube.com/watch?v=GgSFTx7P4xA",
+      "published_at": "2026-12-09T01:40:43+00:00",
+      "updated_at": "2026-12-09T09:49:16+00:00",
+      "description": "Pratiquer 20 000 heures avant de trader des options?",
+      "image_url": "https://i4.ytimg.com/vi/GgSFTx7P4xA/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100063889127390:1708987494574205",
       "title": "Si je perdais tout mon argent demain matin, comment est-ce que je m'y prendrais pour reconstruire mon patrimoine?",
@@ -103,7 +127,7 @@
       "title": "Si Je Devais Repartir de Zéro (Financièrement)",
       "url": "https://www.youtube.com/watch?v=bB8DsfuvHQQ",
       "published_at": "2026-12-08T23:00:32+00:00",
-      "updated_at": "2026-12-08T23:00:34+00:00",
+      "updated_at": "2026-12-09T01:09:18+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes, plus de détails ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 360\nSi je perdais tout mon argent demain matin, comment est-ce que je m'y prendrais pour reconstruire mon patrimoine? Pour ce 360e épisode du podcast, je vous partage les 4 choses que je ferais pour m'enrichir en partant de zéro. Je vous parle également de mon obsession pour l'argent et des événements qui m'ont amené à remettre en question certaines de mes priorités après 13 ans à accumuler de la richesse. Un épisode beaucoup plus personnel qu'à l'habitude.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n\n00:00 Intro\n00:15 Épisode 360\n03:28 Revenus maximum\n05:54 Surplus budgétaire\n07:40 Acheter des actions\n10:18 Être patient\n12:06 Liberté financière?",
       "image_url": "https://i3.ytimg.com/vi/bB8DsfuvHQQ/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -127,7 +151,7 @@
       "title": "C’est pour qui les options? Épisode 67 de Investi.",
       "url": "https://www.youtube.com/watch?v=vZsETy46ftE",
       "published_at": "2026-12-08T21:40:50+00:00",
-      "updated_at": "2026-12-09T00:06:56+00:00",
+      "updated_at": "2026-12-09T09:48:54+00:00",
       "description": "C’est pour qui les options? Épisode 67 de Investi.",
       "image_url": "https://i3.ytimg.com/vi/vZsETy46ftE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -139,7 +163,7 @@
       "title": "C’est quoi une option? Épisode 67 de Investi",
       "url": "https://www.youtube.com/watch?v=pO5cY6dFids",
       "published_at": "2026-12-08T18:42:25+00:00",
-      "updated_at": "2026-12-08T19:48:19+00:00",
+      "updated_at": "2026-12-09T10:11:39+00:00",
       "description": "C’est quoi une option? Épisode 67 de Investi",
       "image_url": "https://i1.ytimg.com/vi/pO5cY6dFids/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -151,7 +175,7 @@
       "title": "Les premières images de Roman sont là (et elles sont folles !) DNDE",
       "url": "https://www.youtube.com/watch?v=7TX4OWXuzyE",
       "published_at": "2026-12-08T17:00:23+00:00",
-      "updated_at": "2026-12-08T22:22:54+00:00",
+      "updated_at": "2026-12-09T10:58:19+00:00",
       "description": "Pour un cadeau exceptionnel, -10% sur tous les Hoverpens de novium avec le code HUGOLISOIR ou avec mon lien https://go.noviumdesign.fr/hugolisoir - Livraison gratuite en France, Belgique, Suisse et partout en Europe !\n\nDernières Nouvelles des Étoiles (DNDE) est un format hebdomadaire qui fait le tour de l’actualité spatiale. SpaceX, NASA, ESA, Chine : quels seront les prochains grands défis de l’humanité en matière de conquête et d’exploration de l’espace ?\nAu programme cette semaine : Gaia dévoile son catalogue DR4 et le trou noir connu le plus proche de la Terre, l’Europe se prépare au rendez-vous du 15 décembre sur son avenir dans le vol habité, Isar Aerospace présente son lanceur géant partiellement réutilisable Spectrum Super Heavy et la Chine aurait testé un intercepteur antimissile depuis l’orbite, sur fond de militarisation croissante de l’espace.\n\nSources :\nGaia DR4 : \nhttps://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\nVol habité européen : \nhttps://www.esa.int/events/esa-intermediate-ministerial-meeting-2026\nIsar Aerospace dévoile Spectrum Super Heavy\nhttps://isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher\nChine : un essai d’intercepteur antimissile orbital\nhttps://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nImages : ESA/Gaia/DPAC, The Exploration Company, Thales Alenia Space, Dassault Aviation, Isar Aerospace, US Space Force, Vantor\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i4.ytimg.com/vi/7TX4OWXuzyE/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -175,7 +199,7 @@
       "title": "Tu penses quoi de Groupe Dynamite? Vos prédictions pour les résultats du trimestre annoncé ce matin,",
       "url": "https://www.youtube.com/watch?v=XG1szXPirco",
       "published_at": "2026-12-08T13:39:53+00:00",
-      "updated_at": "2026-12-08T14:37:22+00:00",
+      "updated_at": "2026-12-09T10:46:11+00:00",
       "description": "Tu penses quoi de Groupe Dynamite? Vos prédictions pour les résultats du trimestre annoncé ce matin, mardi 8 décembre 👇",
       "image_url": "https://i1.ytimg.com/vi/XG1szXPirco/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -367,7 +391,7 @@
       "title": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se",
       "url": "https://www.youtube.com/watch?v=50wiNkjhOh8",
       "published_at": "2026-12-05T00:44:41+00:00",
-      "updated_at": "2026-12-07T19:58:33+00:00",
+      "updated_at": "2026-12-07T22:50:02+00:00",
       "description": "Malgré la performance positive du S&P 500 en 2026, près de deux actions américaines sur trois, se négocient sous leur moyenne mobile de 200 jours. Ceci n’est pas un conseil financier.",
       "image_url": "https://i2.ytimg.com/vi/50wiNkjhOh8/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -391,7 +415,7 @@
       "title": "La saison de ventes à des fins fiscales bat son plein",
       "url": "https://www.youtube.com/watch?v=jY3GT9G3zI4",
       "published_at": "2026-12-04T20:45:05+00:00",
-      "updated_at": "2026-12-05T08:53:34+00:00",
+      "updated_at": "2026-12-07T22:53:30+00:00",
       "description": "La saison de ventes à des fins fiscales bat son plein",
       "image_url": "https://i3.ytimg.com/vi/jY3GT9G3zI4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -427,7 +451,7 @@
       "title": "Qui ici s’y connait en rendement de taux obligataire?",
       "url": "https://www.youtube.com/watch?v=lr4LSp77u1k",
       "published_at": "2026-12-04T16:44:26+00:00",
-      "updated_at": "2026-12-05T09:13:59+00:00",
+      "updated_at": "2026-12-07T22:54:32+00:00",
       "description": "Qui ici s’y connait en rendement de taux obligataire?",
       "image_url": "https://i1.ytimg.com/vi/lr4LSp77u1k/hqdefault.jpg",
       "source_id": "investi-qc",
