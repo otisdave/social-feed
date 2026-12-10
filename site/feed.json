@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-10T04:12:31.686661+00:00",
+  "generated_at": "2026-12-10T19:45:23.519926+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T04:12:31.686661+00:00",
+      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T04:12:31.686661+00:00",
-      "item_count": 143
+      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
+      "item_count": 144
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T04:12:31.686661+00:00",
-      "item_count": 36
+      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
+      "item_count": 37
     },
     {
       "id": "alex-demers-finance360",
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T04:12:31.686661+00:00",
+      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
       "item_count": 34
     },
     {
@@ -87,11 +87,35 @@
   ],
   "items": [
     {
+      "id": "youtube:mkeW3ZtBjZA",
+      "title": "Le moteur autophage : la folle idée d'Alpha Impulsion !",
+      "url": "https://www.youtube.com/watch?v=mkeW3ZtBjZA",
+      "published_at": "2026-12-10T17:00:07+00:00",
+      "updated_at": "2026-12-10T17:00:07+00:00",
+      "description": "Une fusée qui brûle ses propres réservoirs pour atteindre l'orbite ? C'est le pari fou d'Alpha Impulsion, une start-up française qui développe un moteur-fusée autophage. Et ça pourrait enfin rendre possible le vieux rêve du spatial : le lanceur à un seul étage (SSTO).\nsource : https://alpha-impulsion.com/\n\n\nAbonne-toi pour plus de vidéos sur l'espace, l'astronautique et l'innovation spatiale française !\n\n#Fusée #Espace #SpaceX",
+      "image_url": "https://i2.ytimg.com/vi/mkeW3ZtBjZA/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:ZTg-wHFE9OE",
+      "title": "Le prix de l’option est basé sur quoi?",
+      "url": "https://www.youtube.com/watch?v=ZTg-wHFE9OE",
+      "published_at": "2026-12-10T15:41:02+00:00",
+      "updated_at": "2026-12-10T19:31:16+00:00",
+      "description": "Le prix de l’option est basé sur quoi?",
+      "image_url": "https://i3.ytimg.com/vi/ZTg-wHFE9OE/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:ix5MilXQFAs",
       "title": "Acheter ou vendre un droit d’acheter?! 🤷‍♂️",
       "url": "https://www.youtube.com/watch?v=ix5MilXQFAs",
       "published_at": "2026-12-09T20:40:12+00:00",
-      "updated_at": "2026-12-09T22:06:58+00:00",
+      "updated_at": "2026-12-10T10:23:54+00:00",
       "description": "Acheter ou vendre un droit d’acheter?! 🤷‍♂️",
       "image_url": "https://i2.ytimg.com/vi/ix5MilXQFAs/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -103,7 +127,7 @@
       "title": "Les options journalières (0 DTE) sont de plus en plus populaires, ce qui n’aide pas à la réputation",
       "url": "https://www.youtube.com/watch?v=qYtrtG0Br40",
       "published_at": "2026-12-09T16:44:34+00:00",
-      "updated_at": "2026-12-09T17:54:06+00:00",
+      "updated_at": "2026-12-10T09:03:14+00:00",
       "description": "Les options journalières (0 DTE) sont de plus en plus populaires, ce qui n’aide pas à la réputation que les options c’est du gambling.",
       "image_url": "https://i2.ytimg.com/vi/qYtrtG0Br40/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +139,7 @@
       "title": "La plus grosse éruption jamais vue sur Io !",
       "url": "https://www.youtube.com/watch?v=q23RrJWid-o",
       "published_at": "2026-12-09T12:31:38+00:00",
-      "updated_at": "2026-12-09T13:55:20+00:00",
+      "updated_at": "2026-12-10T09:37:30+00:00",
       "description": "Io, la lune de Jupiter, est le monde le plus volcanique du Système solaire, avec environ 400 volcans actifs. La sonde Juno de la NASA y a photographié Loki Patera, un lac de lave de 200 km, puis détecté fin 2024 une éruption record, six fois plus puissante que toutes les centrales électriques de la Terre. D'où vient cette chaleur ? Des forces de marée de Jupiter, Europe et Ganymède, qui déforment Io en permanence.\n\nAbonne-toi pour plus d'actus sur l'espace 🚀\n\n#io #jupiter #espace #astronomie #shorts",
       "image_url": "https://i2.ytimg.com/vi/q23RrJWid-o/hqdefault.jpg",
       "source_id": "hugo-lisoir",
