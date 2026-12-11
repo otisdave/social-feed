@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-10T19:45:23.519926+00:00",
+  "generated_at": "2026-12-11T10:18:17.135476+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
+      "last_success_at": "2026-12-11T10:18:17.135476+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
-      "item_count": 144
+      "last_success_at": "2026-12-11T10:18:17.135476+00:00",
+      "item_count": 146
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
+      "last_success_at": "2026-12-11T10:18:17.135476+00:00",
       "item_count": 37
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-10T19:45:23.519926+00:00",
+      "last_success_at": "2026-12-11T10:18:17.135476+00:00",
       "item_count": 34
     },
     {
@@ -87,6 +87,30 @@
   ],
   "items": [
     {
+      "id": "youtube:BqwJNeUyaE4",
+      "title": "Vendre des puts avant les earnings?",
+      "url": "https://www.youtube.com/watch?v=BqwJNeUyaE4",
+      "published_at": "2026-12-11T00:45:26+00:00",
+      "updated_at": "2026-12-11T08:50:43+00:00",
+      "description": "Vendre des puts avant les earnings?",
+      "image_url": "https://i3.ytimg.com/vi/BqwJNeUyaE4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:AkUz-7fHHR4",
+      "title": "Faire de l’argent de son vivant avec une assurance vie? | Investi (Ép. 77)",
+      "url": "https://www.youtube.com/watch?v=AkUz-7fHHR4",
+      "published_at": "2026-12-10T20:00:32+00:00",
+      "updated_at": "2026-12-11T08:22:58+00:00",
+      "description": "J'ai 10 000 $ de lousse par année. Je prends une assurance vie participative ou une assurance temporaire et je place la différence? \n\nPour décortique tout cela, on reçoit Jonathan Marcil, fondateur de Marcil Solutions Financières : https://marcilcsf.ca/\n\nAu menu : \n- C'est pour tout le monde ou juste pour les entrepreneurs\n- Quand prendre l'assurance et quand passer son tour\n- D’où viennent les participations\n- Qu'est-ce qui est garanti dans une soumission\n- Pourquoi détenir une assurance dans ta compagnie\n- Au décès, combien revient aux autres actionnaires sans impôt\n- Si je vends ma compagnie, il se passe quoi avec la police\n- Il arrive quoi si tu as besoin de cash après cinq ans\n- Peux-tu emprunter sur ta police d'assurance\n- Les intérêts sont-ils déductibles\n- Taux de barème des participations vs rendement de ta police\n- Combien le conseiller touche en commissions\n- Combien je peux récupérer de mon vivant\n- Combien mes proches toucheront à mon décès\n\nOn revient aussi sur vos questions Facebook, de l’« infinite banking » à la place de l’assurance vie dans une stratégie de succession.\n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nCELI : Pour ouvrir et cotiser à un Compte d'épargne libre d'impôt : https://www.bnc.ca/particuliers/epargne-placements/celi.html\n\nREEE : Toutes les infos concernant les cotisations au Régime enregistré d'épargne étude sont ici : https://www.bnc.ca/particuliers/epargne-placements/reee.html\n\nCette entrevue a été rémunérée. Les informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES : \n00:00 Assurance vie : un investissement?\n04:57 Comment fonctionne la valeur de rachat?\n17:55 L’assurance vie en entreprise\n33:17 Assurance vie ou placements?\n48:25 Les commissions des conseillers\n1:01:14 Peut-on voir l’assurance vie comme un placement?\n1:17:34 Le plan de financement immédiat",
+      "image_url": "https://i2.ytimg.com/vi/AkUz-7fHHR4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:mkeW3ZtBjZA",
       "title": "Le moteur autophage : la folle idée d'Alpha Impulsion !",
       "url": "https://www.youtube.com/watch?v=mkeW3ZtBjZA",
@@ -103,7 +127,7 @@
       "title": "Le prix de l’option est basé sur quoi?",
       "url": "https://www.youtube.com/watch?v=ZTg-wHFE9OE",
       "published_at": "2026-12-10T15:41:02+00:00",
-      "updated_at": "2026-12-10T19:31:16+00:00",
+      "updated_at": "2026-12-11T07:39:18+00:00",
       "description": "Le prix de l’option est basé sur quoi?",
       "image_url": "https://i3.ytimg.com/vi/ZTg-wHFE9OE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -763,7 +787,7 @@
       "title": "13 ans de Leçons Financières en 15 min | Investisseur Québécois",
       "url": "https://www.youtube.com/watch?v=7RybC4PuOnU",
       "published_at": "2026-12-01T23:00:23+00:00",
-      "updated_at": "2026-12-07T10:17:58+00:00",
+      "updated_at": "2026-12-11T09:47:47+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes + un abonnement gratuit à mon infolettre. Inscrivez-vous ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 359\nVous pourriez vous retrouver à 55-60 ans et être encore dépendant de votre prochaine paie. Après 13 ans d'investissement en bourse, je vous partage quelques leçons sur l'argent qui risquent de remettre en question votre définition de la réussite financière. Un épisode à écouter avant de prendre votre prochaine grosse décision financière.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n\n00:00 Intro\n00:22 L'inflation du train de vie\n03:46 Devenir propriétaire?\n07:32 Rendement à tout prix\n10:34 Rabais de 50%\n10:53 Votre patrimoine en 2040\n13:56 Conclusion",
       "image_url": "https://i4.ytimg.com/vi/7RybC4PuOnU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -1255,7 +1279,7 @@
       "title": "Des étoiles disparaissent mystérieusement… et on vient peut-être de comprendre pourquoi !",
       "url": "https://www.youtube.com/watch?v=TjInOrZdLJY",
       "published_at": "2026-11-26T17:00:23+00:00",
-      "updated_at": "2026-11-29T04:14:13+00:00",
+      "updated_at": "2026-12-11T04:43:07+00:00",
       "description": "Sur des photographies du ciel prises dans les années 1950, des points lumineux restent aujourd’hui sans équivalent identifié. Le projet VASCO tente de comprendre ces disparitions. Défauts photographiques, étoiles cachées ou véritables morts silencieuses ? Comment les observations de Hubble et de James-Webb peuvent-elles nous aider à reconnaître la naissance d’un trou noir ?\n\nSources :\nhttps://www.astro.uu.se/~oleg/papers/vasco.pdf\nhttps://doi.org/10.1093/mnras/stac1552\nhttps://arxiv.org/abs/2310.09035\nhttps://doi.org/10.1093/rasti/rzae004\nhttps://doi.org/10.33232/001c.172381\nhttps://arxiv.org/abs/1609.01283\nhttps://arxiv.org/abs/2309.16121\nhttps://arxiv.org/abs/2604.05019\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nImages : [à compléter selon les visuels utilisés]\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i1.ytimg.com/vi/TjInOrZdLJY/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -2779,7 +2803,7 @@
       "title": "J'ai pas besoin de prédire la date de la prochaine récession pour investir en bourse",
       "url": "https://www.youtube.com/watch?v=8_60uBRcD00",
       "published_at": "2026-11-08T23:37:32+00:00",
-      "updated_at": "2026-11-11T23:28:31+00:00",
+      "updated_at": "2026-12-09T14:38:59+00:00",
       "description": "Ma job d'investisseur autonome c'est de devenir actionnaire d'entreprises assez solides pour traverser les périodes difficiles, peu importe la direction des taux d'intérêt.\n\nJe veux pouvoir me tromper sur l'économie et quand même être à l'aise avec les entreprises que je détiens.",
       "image_url": "https://i1.ytimg.com/vi/8_60uBRcD00/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
