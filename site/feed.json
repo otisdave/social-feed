@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-12T04:15:32.517943+00:00",
+  "generated_at": "2026-12-12T19:49:02.197542+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T04:15:32.517943+00:00",
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T04:15:32.517943+00:00",
-      "item_count": 149
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "item_count": 150
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T04:15:32.517943+00:00",
-      "item_count": 37
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "item_count": 38
     },
     {
       "id": "alex-demers-finance360",
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T04:15:32.517943+00:00",
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
       "item_count": 34
     },
     {
@@ -49,49 +49,97 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
-      "item_count": 21
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "item_count": 22
     },
     {
       "id": "lotro",
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
-      "item_count": 59
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "item_count": 60
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
-      "item_count": 47
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "item_count": 48
     },
     {
       "id": "traders-360",
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-09T00:46:04.592224+00:00",
-      "item_count": 50
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "item_count": 51
     }
   ],
   "items": [
+    {
+      "id": "youtube:yGpIFrPrHIw",
+      "title": "Les options et le forex s’attirent comme des aimants",
+      "url": "https://www.youtube.com/watch?v=yGpIFrPrHIw",
+      "published_at": "2026-12-12T16:44:47+00:00",
+      "updated_at": "2026-12-12T18:06:32+00:00",
+      "description": "Les options et le forex s’attirent comme des aimants",
+      "image_url": "https://i2.ytimg.com/vi/yGpIFrPrHIw/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1684060640430327",
+      "title": "Check out some of the new rewards available in this year's Yuletide Festival or Yuletide Hobbit Gifts! #LOTRO",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0hd7Tqy5ZcuGYmQXDSXSK8P5RimE6CjjnLWtzNTnWMNGTAcfk2co6iTVGsot4kkWwl",
+      "published_at": "2026-12-12T16:10:20+00:00",
+      "updated_at": "2026-12-12T16:10:20+00:00",
+      "description": "Check out some of the new rewards available in this year's Yuletide Festival or Yuletide Hobbit Gifts! #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:tTBcs254KZE",
+      "title": "La NASA vient de photographier 300 millions d'étoiles d'un coup !",
+      "url": "https://www.youtube.com/watch?v=tTBcs254KZE",
+      "published_at": "2026-12-12T14:46:00+00:00",
+      "updated_at": "2026-12-12T15:04:18+00:00",
+      "description": "Ce petit point est un soleil, au cœur de la Voie lactée. Et sur cette seule image du télescope spatial Roman de la NASA, il y en a 300 millions 🤯 10 milliards de pixels : il faudrait plus de 1 000 écrans 4K pour l'afficher en entier. Dès janvier, Roman va rephotographier cette zone toutes les 12 minutes pour traquer les exoplanètes : la NASA espère en trouver 100 000, soit 15 fois plus que tout ce qu'on connaît aujourd'hui. Tu penses qu'on y trouvera une autre Terre ? 👇\n\n#shorts #espace #astronomie #voielactee #nasa #telescoperoman #exoplanetes",
+      "image_url": "https://i1.ytimg.com/vi/tTBcs254KZE/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1617988127033027",
+      "title": "𝐎𝐮𝐢, 𝐥𝐚 𝐬𝐚𝐢𝐬𝐨𝐧 𝐝𝐞𝐬 𝐫𝐡𝐮𝐦𝐞𝐬 𝐞𝐬𝐭 𝐛𝐢𝐞𝐧 𝐩𝐚𝐫𝐦𝐢 𝐧𝐨𝐮𝐬 🤧",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid021egwP5GjzWv6YDVzendfNzPj1DeE6AoAQ8e8jzhuReTiQ9q5QtFcQXSri59HqxL5l",
+      "published_at": "2026-12-12T12:00:04+00:00",
+      "updated_at": "2026-12-12T12:00:04+00:00",
+      "description": "𝐎𝐮𝐢, 𝐥𝐚 𝐬𝐚𝐢𝐬𝐨𝐧 𝐝𝐞𝐬 𝐫𝐡𝐮𝐦𝐞𝐬 𝐞𝐬𝐭 𝐛𝐢𝐞𝐧 𝐩𝐚𝐫𝐦𝐢 𝐧𝐨𝐮𝐬 🤧\n\nSanté Québec Lanaudière vous rappelle qu'avant de vous déplacer à l'urgence, prenez un moment pour vérifier si une autre ressource peut répondre à votre besoin.\n\n📞 Appelez Info-Santé au 811, ",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/935831379_2345498532951045_4496929977508188876_n.png?stp=dst-jpg_tt6&cstp=mx940x788&ctp=s600x600&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=169vVvUu1k8Q7kNvwF-uM5i&_nc_oc=AdopLpNvd78gZsOuI1_sA3Is0ctnHoz5ekZaKS0uBnhD4WBukDAbK6Z_TRkCbbK_6z4&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=SA0yru8peG1UgYXE-KBeWA&_nc_ss=7f389&oh=00_AQUvGh-Kp4fr-Q3lB1X0jKQ8k5N0gkkVn4Md9__q4tvWiA&oe=6B238943",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:8WnXztZ7Lz0",
       "title": "Il fait sa recherche de stocks assis sur la bolle",
       "url": "https://www.youtube.com/watch?v=8WnXztZ7Lz0",
       "published_at": "2026-12-12T00:43:44+00:00",
-      "updated_at": "2026-12-12T03:14:01+00:00",
+      "updated_at": "2026-12-12T09:25:30+00:00",
       "description": "Il fait sa recherche de stocks assis sur la bolle",
       "image_url": "https://i1.ytimg.com/vi/8WnXztZ7Lz0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -99,11 +147,35 @@
       "platform": "youtube"
     },
     {
+      "id": "facebook:100069958479615:1471163611892241",
+      "title": "What unfinished business would bring your character to the Unformed? Tell us their story below. 👇",
+      "url": "https://www.facebook.com/reel/2035737517103460/",
+      "published_at": "2026-12-11T21:58:13+00:00",
+      "updated_at": "2026-12-11T21:58:13+00:00",
+      "description": "What unfinished business would bring your character to the Unformed? Tell us their story below. 👇\n\nAfterlife, January 13. Prepurchase today. store.guildwars.com\n\n#MMORPG #GuildWarsReforged #GuildWars #Gaming #mmorpggames #GWAfterlife",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/958296102_1437838041459287_2623914635223382351_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=slbGq3swYjsQ7kNvwH8OyRQ&_nc_oc=AdqUcsLlUepJfH_KwZt53oD6T7eZ72hDZwRE2MczovvpCW6C77EnsnSx3pocqNjrNCA&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=hfGI8X6XwQu8ms6uALpzwQ&_nc_ss=7f389&oh=00_AQW0S6taUcaurNu68L7MAoeRcIzL2gVWwG5J2Mqz9QVCLA&oe=6B237C68",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100063889127390:1712554997550788",
+      "title": "JPMorgan vient de nommer Meta, la plus grosse position de mon portefeuille, parmi ses 3 actions Internet favorites pour ",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid048xUyFpHe3qEVa87hXsr1LnG5aZFeHoLf7UhqJxaMwZs2NKDNQ87EfuhHRN4RoVFl",
+      "published_at": "2026-12-11T21:00:05+00:00",
+      "updated_at": "2026-12-11T21:00:05+00:00",
+      "description": "JPMorgan vient de nommer Meta, la plus grosse position de mon portefeuille, parmi ses 3 actions Internet favorites pour 2027.\n\nOn a également appris que Netflix (dont je suis aussi actionnaire) aurait remporté les droits de diffusion améric",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/931881427_4611251915760119_1659550948053011815_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M5d0sgbJMoUQ7kNvwGvkw9w&_nc_oc=AdrDE_Mvbxl3VXqE-SE0cjysF7gonE55cTqmYVWulaw6ctgNY0wAx_9IOvbkE6hd-1g&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=iFop1MoyjxzrojqXY6YtFw&_nc_ss=7f389&oh=00_AQWmOx4i5Wq0GwNHMIIAT3pBSuHKmY6fDO1sssCCj0uJrw&oe=6B237C20",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
       "id": "youtube:ZK8KfF35Bsw",
       "title": "C’est normal que tu comprennes rien aux options 🤷‍♂️😂",
       "url": "https://www.youtube.com/watch?v=ZK8KfF35Bsw",
       "published_at": "2026-12-11T20:44:38+00:00",
-      "updated_at": "2026-12-12T01:21:11+00:00",
+      "updated_at": "2026-12-12T08:28:54+00:00",
       "description": "C’est normal que tu comprennes rien aux options 🤷‍♂️😂",
       "image_url": "https://i3.ytimg.com/vi/ZK8KfF35Bsw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +187,7 @@
       "title": "Garder un titre et se hedger?",
       "url": "https://www.youtube.com/watch?v=aD_R4xNeEtE",
       "published_at": "2026-12-11T15:39:11+00:00",
-      "updated_at": "2026-12-11T18:01:20+00:00",
+      "updated_at": "2026-12-12T09:09:24+00:00",
       "description": "Garder un titre et se hedger?",
       "image_url": "https://i2.ytimg.com/vi/aD_R4xNeEtE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -136,10 +208,10 @@
     },
     {
       "id": "youtube:AkUz-7fHHR4",
-      "title": "10 000 $ en bourse ou en assurance vie? | Investi (Ép. 77)",
+      "title": "Investir en bourse ou dans une assurance vie? | Investi (Ép. 77)",
       "url": "https://www.youtube.com/watch?v=AkUz-7fHHR4",
       "published_at": "2026-12-10T20:00:32+00:00",
-      "updated_at": "2026-12-11T13:46:28+00:00",
+      "updated_at": "2026-12-12T15:56:48+00:00",
       "description": "J'ai 10 000 $ de lousse par année. Je le place en bourse, je prends une assurance vie participative ou une assurance temporaire et je place la différence? \n\nPour décortique tout cela, on reçoit Jonathan Marcil, fondateur de Marcil Solutions Financières : https://marcilcsf.ca/\n\nAu menu : \n- C'est pour tout le monde ou juste pour les entrepreneurs\n- Quand prendre l'assurance et quand passer son tour\n- D’où viennent les participations\n- Qu'est-ce qui est garanti dans une soumission\n- Pourquoi détenir une assurance dans ta compagnie\n- Au décès, combien revient aux autres actionnaires sans impôt\n- Si je vends ma compagnie, il se passe quoi avec la police\n- Il arrive quoi si tu as besoin de cash après cinq ans\n- Peux-tu emprunter sur ta police d'assurance\n- Les intérêts sont-ils déductibles\n- Taux de barème des participations vs rendement de ta police\n- Combien le conseiller touche en commissions\n- Combien je peux récupérer de mon vivant\n- Combien mes proches toucheront à mon décès\n\nOn revient aussi sur vos questions Facebook, de l’« infinite banking » à la place de l’assurance vie dans une stratégie de succession.\n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nCELI : Pour ouvrir et cotiser à un Compte d'épargne libre d'impôt : https://www.bnc.ca/particuliers/epargne-placements/celi.html\n\nREEE : Toutes les infos concernant les cotisations au Régime enregistré d'épargne étude sont ici : https://www.bnc.ca/particuliers/epargne-placements/reee.html\n\nCette entrevue a été rémunérée. Les informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES : \n00:00 Assurance vie : un investissement?\n04:57 Comment fonctionne la valeur de rachat?\n17:55 L’assurance vie en entreprise\n33:17 Assurance vie ou placements?\n48:25 Les commissions des conseillers\n1:01:14 Peut-on voir l’assurance vie comme un placement?\n1:17:34 Le plan de financement immédiat",
       "image_url": "https://i2.ytimg.com/vi/AkUz-7fHHR4/hqdefault.jpg",
       "source_id": "investi-qc",
