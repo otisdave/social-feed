@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-12T19:49:02.197542+00:00",
+  "generated_at": "2026-12-13T08:38:16.952448+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
-      "item_count": 150
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
+      "item_count": 152
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
       "item_count": 38
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
       "item_count": 34
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
       "item_count": 22
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
-      "item_count": 60
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
+      "item_count": 61
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
       "item_count": 48
     },
     {
@@ -81,11 +81,47 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-12T19:49:02.197542+00:00",
+      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
       "item_count": 51
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1684501790386212",
+      "title": "LOTRO Creator Program creator Zojalyx has a look at the new Patron's Coffer of Courtly Splendour! https://ow.ly/2RRm510f",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0zwr15kHETbj44oFTwQ2r8taGz1muDxKHTp9Kjs63Xnyh5EFWS6aNkCbxZLw6imcfl",
+      "published_at": "2026-12-13T01:20:17+00:00",
+      "updated_at": "2026-12-13T01:20:17+00:00",
+      "description": "LOTRO Creator Program creator Zojalyx has a look at the new Patron's Coffer of Courtly Splendour! https://ow.ly/2RRm510fowq #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:8TNVJkfv5mg",
+      "title": "Un entraînement quasi-militaire pour devenir trader",
+      "url": "https://www.youtube.com/watch?v=8TNVJkfv5mg",
+      "published_at": "2026-12-13T00:42:12+00:00",
+      "updated_at": "2026-12-13T05:03:04+00:00",
+      "description": "Un entraînement quasi-militaire pour devenir trader",
+      "image_url": "https://i1.ytimg.com/vi/8TNVJkfv5mg/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:cJzmnq7eXY0",
+      "title": "Se péter la gueule en démo 🧠",
+      "url": "https://www.youtube.com/watch?v=cJzmnq7eXY0",
+      "published_at": "2026-12-12T20:41:45+00:00",
+      "updated_at": "2026-12-12T21:02:08+00:00",
+      "description": "Se péter la gueule en démo 🧠",
+      "image_url": "https://i4.ytimg.com/vi/cJzmnq7eXY0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:yGpIFrPrHIw",
       "title": "Les options et le forex s’attirent comme des aimants",
@@ -125,11 +161,11 @@
     {
       "id": "facebook:100064655653099:1617988127033027",
       "title": "𝐎𝐮𝐢, 𝐥𝐚 𝐬𝐚𝐢𝐬𝐨𝐧 𝐝𝐞𝐬 𝐫𝐡𝐮𝐦𝐞𝐬 𝐞𝐬𝐭 𝐛𝐢𝐞𝐧 𝐩𝐚𝐫𝐦𝐢 𝐧𝐨𝐮𝐬 🤧",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid021egwP5GjzWv6YDVzendfNzPj1DeE6AoAQ8e8jzhuReTiQ9q5QtFcQXSri59HqxL5l",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid035W8eZkCZqpKQwZicWDxFiDjM44PMftMSFinUhnGH64HVsk4EuipPVY8Vk7p7RfLkl",
       "published_at": "2026-12-12T12:00:04+00:00",
       "updated_at": "2026-12-12T12:00:04+00:00",
       "description": "𝐎𝐮𝐢, 𝐥𝐚 𝐬𝐚𝐢𝐬𝐨𝐧 𝐝𝐞𝐬 𝐫𝐡𝐮𝐦𝐞𝐬 𝐞𝐬𝐭 𝐛𝐢𝐞𝐧 𝐩𝐚𝐫𝐦𝐢 𝐧𝐨𝐮𝐬 🤧\n\nSanté Québec Lanaudière vous rappelle qu'avant de vous déplacer à l'urgence, prenez un moment pour vérifier si une autre ressource peut répondre à votre besoin.\n\n📞 Appelez Info-Santé au 811, ",
-      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/935831379_2345498532951045_4496929977508188876_n.png?stp=dst-jpg_tt6&cstp=mx940x788&ctp=s600x600&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=169vVvUu1k8Q7kNvwF-uM5i&_nc_oc=AdopLpNvd78gZsOuI1_sA3Is0ctnHoz5ekZaKS0uBnhD4WBukDAbK6Z_TRkCbbK_6z4&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=SA0yru8peG1UgYXE-KBeWA&_nc_ss=7f389&oh=00_AQUvGh-Kp4fr-Q3lB1X0jKQ8k5N0gkkVn4Md9__q4tvWiA&oe=6B238943",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/935831379_2345498532951045_4496929977508188876_n.png?stp=dst-jpg_tt6&cstp=mx940x788&ctp=s600x600&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=169vVvUu1k8Q7kNvwG-nLGk&_nc_oc=AdqbJ2d_T39_q5egXxHYAVl_1ktxeCt-vm4l02jhpHGbBttONilAkotRU08mJtmtDuc&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=-YL22YhGcsdnHmN-OLrCQQ&_nc_ss=7f389&oh=00_AQVUenO-YkDiJNylTeqgA6l6-RZj3c9KvatrPzcN-2RoGA&oe=6B243203",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -153,7 +189,7 @@
       "published_at": "2026-12-11T21:58:13+00:00",
       "updated_at": "2026-12-11T21:58:13+00:00",
       "description": "What unfinished business would bring your character to the Unformed? Tell us their story below. 👇\n\nAfterlife, January 13. Prepurchase today. store.guildwars.com\n\n#MMORPG #GuildWarsReforged #GuildWars #Gaming #mmorpggames #GWAfterlife",
-      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/958296102_1437838041459287_2623914635223382351_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=slbGq3swYjsQ7kNvwH8OyRQ&_nc_oc=AdqUcsLlUepJfH_KwZt53oD6T7eZ72hDZwRE2MczovvpCW6C77EnsnSx3pocqNjrNCA&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=hfGI8X6XwQu8ms6uALpzwQ&_nc_ss=7f389&oh=00_AQW0S6taUcaurNu68L7MAoeRcIzL2gVWwG5J2Mqz9QVCLA&oe=6B237C68",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/958296102_1437838041459287_2623914635223382351_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=osXDw6hFLT8Q7kNvwEx5snf&_nc_oc=Adr9HBAPw702f4YYb30m3MAQCEUDxaodnMZXot9M-lAQ0_rocjrj_PvlHm_E1_XbXZw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=0VV9LqHWSzh3R38geXeDjQ&_nc_ss=7f389&oh=00_AQXVzpJwbJTRmQnnNqh4Je4yjqI_NT7JK5u6vg-tUxjMRQ&oe=6B242528",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -165,7 +201,7 @@
       "published_at": "2026-12-11T21:00:05+00:00",
       "updated_at": "2026-12-11T21:00:05+00:00",
       "description": "JPMorgan vient de nommer Meta, la plus grosse position de mon portefeuille, parmi ses 3 actions Internet favorites pour 2027.\n\nOn a également appris que Netflix (dont je suis aussi actionnaire) aurait remporté les droits de diffusion améric",
-      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/931881427_4611251915760119_1659550948053011815_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M5d0sgbJMoUQ7kNvwGvkw9w&_nc_oc=AdrDE_Mvbxl3VXqE-SE0cjysF7gonE55cTqmYVWulaw6ctgNY0wAx_9IOvbkE6hd-1g&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=iFop1MoyjxzrojqXY6YtFw&_nc_ss=7f389&oh=00_AQWmOx4i5Wq0GwNHMIIAT3pBSuHKmY6fDO1sssCCj0uJrw&oe=6B237C20",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/931881427_4611251915760119_1659550948053011815_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M5d0sgbJMoUQ7kNvwGvclls&_nc_oc=AdoWK2h_F3f22g1Io707Y0g5m0ptk916hQnAFrWcGhHgmhJkj8VcaU71NYGlBh_Izwo&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=g-j-hcPdQH3isZFLC7L6fw&_nc_ss=7f389&oh=00_AQXcH47oLrRqaNf8rRKsK7ezm3btdpank5vtZFh17wLPVw&oe=6B2424E0",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -283,7 +319,7 @@
       "title": "Pratiquer 20 000 heures avant de trader des options?",
       "url": "https://www.youtube.com/watch?v=GgSFTx7P4xA",
       "published_at": "2026-12-09T01:40:43+00:00",
-      "updated_at": "2026-12-09T09:49:16+00:00",
+      "updated_at": "2026-12-11T21:49:55+00:00",
       "description": "Pratiquer 20 000 heures avant de trader des options?",
       "image_url": "https://i4.ytimg.com/vi/GgSFTx7P4xA/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -331,7 +367,7 @@
       "title": "C’est pour qui les options? Épisode 67 de Investi.",
       "url": "https://www.youtube.com/watch?v=vZsETy46ftE",
       "published_at": "2026-12-08T21:40:50+00:00",
-      "updated_at": "2026-12-09T09:48:54+00:00",
+      "updated_at": "2026-12-11T21:47:10+00:00",
       "description": "C’est pour qui les options? Épisode 67 de Investi.",
       "image_url": "https://i3.ytimg.com/vi/vZsETy46ftE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -343,7 +379,7 @@
       "title": "C’est quoi une option? Épisode 67 de Investi",
       "url": "https://www.youtube.com/watch?v=pO5cY6dFids",
       "published_at": "2026-12-08T18:42:25+00:00",
-      "updated_at": "2026-12-09T10:11:39+00:00",
+      "updated_at": "2026-12-11T21:50:41+00:00",
       "description": "C’est quoi une option? Épisode 67 de Investi",
       "image_url": "https://i1.ytimg.com/vi/pO5cY6dFids/hqdefault.jpg",
       "source_id": "investi-qc",
