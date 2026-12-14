@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-14T00:59:46.223360+00:00",
+  "generated_at": "2026-12-14T15:42:58.684678+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
       "item_count": 155
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
       "item_count": 39
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
       "item_count": 35
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
       "item_count": 22
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
       "item_count": 62
     },
     {
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
-      "item_count": 49
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
+      "item_count": 50
     },
     {
       "id": "traders-360",
@@ -81,17 +81,41 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
-      "item_count": 52
+      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
+      "item_count": 53
     }
   ],
   "items": [
+    {
+      "id": "facebook:100063889127390:1715767193896235",
+      "title": "L’inflation au Canada vient de passer de 3,1% en octobre à 2,4% en novembre.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid02AbSQ1TBXGUZrXSvMA6fvrypfvVKbXPbbppDosiVGjE22spTwwzHkZ2z1ZFb2eXH7l",
+      "published_at": "2026-12-14T14:39:34+00:00",
+      "updated_at": "2026-12-14T14:39:34+00:00",
+      "description": "L’inflation au Canada vient de passer de 3,1% en octobre à 2,4% en novembre.\n\nLa baisse des prix à la pompe explique une bonne partie du ralentissement de l’inflation. En excluant l’énergie et les aliments, l’IPC est maintenant à 1,9%.\n\nAut",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/932700469_1746024936867554_3696870298788318324_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DyvKnM3g__AQ7kNvwH5Gom5&_nc_oc=Adq2m3IAgt4N2kP906TeiswoLFBvDusqWwx3NQdwx3xrGPH8MWaenVc1VkVXuOMVwtA&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=fC8ZXriWU6sUHrSalxCX0A&_nc_ss=7f389&oh=00_AQXr3NyOHjelfQuLDbKvc_y80mYEQZh_-zZXs9jsy3yU_g&oe=6B25FB5B",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100064655653099:1621361246695715",
+      "title": "𝐒𝐞́𝐚𝐧𝐜𝐞 𝐞𝐱𝐭𝐫𝐚𝐨𝐫𝐝𝐢𝐧𝐚𝐢𝐫𝐞 - 𝐁𝐮𝐝𝐠𝐞𝐭 𝟐𝟎𝟐𝟕 ",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02Rm8GVwa9HMKAQPk1fvRHaNhhT3fFSPpruDwHf5VHyeUaPwTXmqgHs1XEWZw4KpYZl",
+      "published_at": "2026-12-14T13:53:13+00:00",
+      "updated_at": "2026-12-14T13:53:13+00:00",
+      "description": "𝐒𝐞́𝐚𝐧𝐜𝐞 𝐞𝐱𝐭𝐫𝐚𝐨𝐫𝐝𝐢𝐧𝐚𝐢𝐫𝐞 - 𝐁𝐮𝐝𝐠𝐞𝐭 𝟐𝟎𝟐𝟕 \n\nUne séance extraordinaire du conseil municipal présentant le budget 2027 aura lieu ce lundi 14 décembre, à 19 h, à l'hôtel de ville. \n\nCette séance spéciale du budget sera suivie d'une seconde séance e",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/939671543_3079866699024422_7997628789410806010_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QcJFOJCislYQ7kNvwF6u8Kg&_nc_oc=AdpcBeLXLDnumrbpyMv-21sA2AvO4AA6YQ8cwJd7h9f7QxQLiPv0ExD_Fb4Zf3uLXDs&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=9zA8c20P1-TA1ccGLe3pmw&_nc_ss=7f389&oh=00_AQUw7ptiVa8509JVkEbbWgtieczcig0TbJ0mXhOTgyUXOg&oe=6B25F0B8",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:pzu5Q5iff28",
       "title": "Jo Cormier a pris son hypothèque à taux variable",
       "url": "https://www.youtube.com/watch?v=pzu5Q5iff28",
       "published_at": "2026-12-14T00:46:10+00:00",
-      "updated_at": "2026-12-14T00:53:22+00:00",
+      "updated_at": "2026-12-14T08:01:06+00:00",
       "description": "Jo Cormier a pris son hypothèque à taux variable",
       "image_url": "https://i1.ytimg.com/vi/pzu5Q5iff28/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -103,7 +127,7 @@
       "title": "Mon objectif a toujours été d'atteindre une valeur nette de 10 millions à l'âge de 45 ans",
       "url": "https://www.youtube.com/watch?v=Ef4HqFGjfVc",
       "published_at": "2026-12-14T00:00:47+00:00",
-      "updated_at": "2026-12-14T00:02:45+00:00",
+      "updated_at": "2026-12-14T09:13:02+00:00",
       "description": "Depuis des années, je prends la majorité de mes décisions en fonction de cet objectif. \n\nMais le décès de ma mère, quelques jours avant son 60e anniversaire, m'amène à remettre en question mon style de vie axé sur l'accumulation de richesse.\n\nJe n'ai pas perdu mon ambition mais je commence à réfléchir au prix que je suis prêt à payer pour atteindre mes objectifs financiers.",
       "image_url": "https://i2.ytimg.com/vi/Ef4HqFGjfVc/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -113,7 +137,7 @@
     {
       "id": "facebook:100064792208382:1685718136931244",
       "title": "LOTRO Creator Program creator Druidsfire looks at the new Patron's Coffer of Courtly Splendour! https://www.youtube.com/",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid0xx5mJvG8PWK3z2o199jokpYbhS4wwn6dqDf2oibc7Km9dkCajuVv1Bsc9kdnoptVl",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid032oXUVbBxF2qEjwixmbduG2HzBqLsoU73NQjCBdNVXRN7y88q4Gww2vPs4a2tU1bvl",
       "published_at": "2026-12-13T23:20:18+00:00",
       "updated_at": "2026-12-13T23:20:18+00:00",
       "description": "LOTRO Creator Program creator Druidsfire looks at the new Patron's Coffer of Courtly Splendour! https://www.youtube.com/watch?v=HDrkj4SJLA8 #LOTRO",
@@ -139,7 +163,7 @@
       "title": "Jo Cormier fait ses propres placements et il aime les FNB",
       "url": "https://www.youtube.com/watch?v=Ef37uJCSvgE",
       "published_at": "2026-12-13T20:41:30+00:00",
-      "updated_at": "2026-12-13T22:29:48+00:00",
+      "updated_at": "2026-12-14T08:25:57+00:00",
       "description": "Jo Cormier fait ses propres placements et il aime les FNB",
       "image_url": "https://i2.ytimg.com/vi/Ef37uJCSvgE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -175,7 +199,7 @@
       "title": "Quand ça devient plate c’est bon signe",
       "url": "https://www.youtube.com/watch?v=1SNaTzrjfW0",
       "published_at": "2026-12-13T15:38:47+00:00",
-      "updated_at": "2026-12-13T17:25:34+00:00",
+      "updated_at": "2026-12-14T08:42:49+00:00",
       "description": "Quand ça devient plate c’est bon signe",
       "image_url": "https://i2.ytimg.com/vi/1SNaTzrjfW0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -199,7 +223,7 @@
       "title": "Un entraînement quasi-militaire pour devenir trader",
       "url": "https://www.youtube.com/watch?v=8TNVJkfv5mg",
       "published_at": "2026-12-13T00:42:12+00:00",
-      "updated_at": "2026-12-13T05:03:04+00:00",
+      "updated_at": "2026-12-14T08:05:29+00:00",
       "description": "Un entraînement quasi-militaire pour devenir trader",
       "image_url": "https://i1.ytimg.com/vi/8TNVJkfv5mg/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -211,7 +235,7 @@
       "title": "Se péter la gueule en démo 🧠",
       "url": "https://www.youtube.com/watch?v=cJzmnq7eXY0",
       "published_at": "2026-12-12T20:41:45+00:00",
-      "updated_at": "2026-12-12T21:02:08+00:00",
+      "updated_at": "2026-12-14T07:26:04+00:00",
       "description": "Se péter la gueule en démo 🧠",
       "image_url": "https://i4.ytimg.com/vi/cJzmnq7eXY0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -223,7 +247,7 @@
       "title": "Les options et le forex s’attirent comme des aimants",
       "url": "https://www.youtube.com/watch?v=yGpIFrPrHIw",
       "published_at": "2026-12-12T16:44:47+00:00",
-      "updated_at": "2026-12-12T18:06:32+00:00",
+      "updated_at": "2026-12-14T08:47:47+00:00",
       "description": "Les options et le forex s’attirent comme des aimants",
       "image_url": "https://i2.ytimg.com/vi/yGpIFrPrHIw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -247,7 +271,7 @@
       "title": "La NASA vient de photographier 300 millions d'étoiles d'un coup !",
       "url": "https://www.youtube.com/watch?v=tTBcs254KZE",
       "published_at": "2026-12-12T14:46:00+00:00",
-      "updated_at": "2026-12-12T15:04:18+00:00",
+      "updated_at": "2026-12-14T06:44:47+00:00",
       "description": "Ce petit point est un soleil, au cœur de la Voie lactée. Et sur cette seule image du télescope spatial Roman de la NASA, il y en a 300 millions 🤯 10 milliards de pixels : il faudrait plus de 1 000 écrans 4K pour l'afficher en entier. Dès janvier, Roman va rephotographier cette zone toutes les 12 minutes pour traquer les exoplanètes : la NASA espère en trouver 100 000, soit 15 fois plus que tout ce qu'on connaît aujourd'hui. Tu penses qu'on y trouvera une autre Terre ? 👇\n\n#shorts #espace #astronomie #voielactee #nasa #telescoperoman #exoplanetes",
       "image_url": "https://i1.ytimg.com/vi/tTBcs254KZE/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -285,7 +309,7 @@
       "published_at": "2026-12-11T21:58:13+00:00",
       "updated_at": "2026-12-11T21:58:13+00:00",
       "description": "What unfinished business would bring your character to the Unformed? Tell us their story below. 👇\n\nAfterlife, January 13. Prepurchase today. store.guildwars.com\n\n#MMORPG #GuildWarsReforged #GuildWars #Gaming #mmorpggames #GWAfterlife",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t15.5256-10/958296102_1437838041459287_2623914635223382351_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=osXDw6hFLT8Q7kNvwGAZz_x&_nc_oc=AdrG_SyYJbkNCh3YqxpUqbTUWz2KdGJ7P0dURHabPXda5SpWWK0hPOYkJS_LF-myhX4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7UmIUIOHZS7JrCre35RKxg&_nc_ss=7f389&oh=00_AQX0DrmDVld4fwEMAdGA7JOBjfXXJlr0fweDoZ2qhCFCcA&oe=6B250628",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/958296102_1437838041459287_2623914635223382351_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=osXDw6hFLT8Q7kNvwGp_j8K&_nc_oc=AdpWnM9L-LEtWKu2B56ZXduevuMYGx6DR7FSRo9T-cE9WFV3Cbp0T-2P5QyJgLbEL-0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=UKRqj5SnBGgYNtY_JI1M9A&_nc_ss=7f389&oh=00_AQUheHkQ40ghoTjWsUpvgeTV8N1j5osJai2y-aWjaIygOA&oe=6B25E728",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -343,7 +367,7 @@
       "title": "Investir en bourse ou dans une assurance vie? | Investi (Ép. 77)",
       "url": "https://www.youtube.com/watch?v=AkUz-7fHHR4",
       "published_at": "2026-12-10T20:00:32+00:00",
-      "updated_at": "2026-12-12T15:56:48+00:00",
+      "updated_at": "2026-12-14T12:22:24+00:00",
       "description": "J'ai 10 000 $ de lousse par année. Je le place en bourse, je prends une assurance vie participative ou une assurance temporaire et je place la différence? \n\nPour décortique tout cela, on reçoit Jonathan Marcil, fondateur de Marcil Solutions Financières : https://marcilcsf.ca/\n\nAu menu : \n- C'est pour tout le monde ou juste pour les entrepreneurs\n- Quand prendre l'assurance et quand passer son tour\n- D’où viennent les participations\n- Qu'est-ce qui est garanti dans une soumission\n- Pourquoi détenir une assurance dans ta compagnie\n- Au décès, combien revient aux autres actionnaires sans impôt\n- Si je vends ma compagnie, il se passe quoi avec la police\n- Il arrive quoi si tu as besoin de cash après cinq ans\n- Peux-tu emprunter sur ta police d'assurance\n- Les intérêts sont-ils déductibles\n- Taux de barème des participations vs rendement de ta police\n- Combien le conseiller touche en commissions\n- Combien je peux récupérer de mon vivant\n- Combien mes proches toucheront à mon décès\n\nOn revient aussi sur vos questions Facebook, de l’« infinite banking » à la place de l’assurance vie dans une stratégie de succession.\n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nCELI : Pour ouvrir et cotiser à un Compte d'épargne libre d'impôt : https://www.bnc.ca/particuliers/epargne-placements/celi.html\n\nREEE : Toutes les infos concernant les cotisations au Régime enregistré d'épargne étude sont ici : https://www.bnc.ca/particuliers/epargne-placements/reee.html\n\nCette entrevue a été rémunérée. Les informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES : \n00:00 Assurance vie : un investissement?\n04:57 Comment fonctionne la valeur de rachat?\n17:55 L’assurance vie en entreprise\n33:17 Assurance vie ou placements?\n48:25 Les commissions des conseillers\n1:01:14 Peut-on voir l’assurance vie comme un placement?\n1:17:34 Le plan de financement immédiat",
       "image_url": "https://i2.ytimg.com/vi/AkUz-7fHHR4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -379,7 +403,7 @@
       "title": "Acheter ou vendre un droit d’acheter?! 🤷‍♂️",
       "url": "https://www.youtube.com/watch?v=ix5MilXQFAs",
       "published_at": "2026-12-09T20:40:12+00:00",
-      "updated_at": "2026-12-10T10:23:54+00:00",
+      "updated_at": "2026-12-12T23:08:02+00:00",
       "description": "Acheter ou vendre un droit d’acheter?! 🤷‍♂️",
       "image_url": "https://i2.ytimg.com/vi/ix5MilXQFAs/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -391,7 +415,7 @@
       "title": "Les options journalières (0 DTE) sont de plus en plus populaires, ce qui n’aide pas à la réputation",
       "url": "https://www.youtube.com/watch?v=qYtrtG0Br40",
       "published_at": "2026-12-09T16:44:34+00:00",
-      "updated_at": "2026-12-10T09:03:14+00:00",
+      "updated_at": "2026-12-12T23:08:47+00:00",
       "description": "Les options journalières (0 DTE) sont de plus en plus populaires, ce qui n’aide pas à la réputation que les options c’est du gambling.",
       "image_url": "https://i2.ytimg.com/vi/qYtrtG0Br40/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -403,7 +427,7 @@
       "title": "La plus grosse éruption jamais vue sur Io !",
       "url": "https://www.youtube.com/watch?v=q23RrJWid-o",
       "published_at": "2026-12-09T12:31:38+00:00",
-      "updated_at": "2026-12-10T09:37:30+00:00",
+      "updated_at": "2026-12-12T23:08:13+00:00",
       "description": "Io, la lune de Jupiter, est le monde le plus volcanique du Système solaire, avec environ 400 volcans actifs. La sonde Juno de la NASA y a photographié Loki Patera, un lac de lave de 200 km, puis détecté fin 2024 une éruption record, six fois plus puissante que toutes les centrales électriques de la Terre. D'où vient cette chaleur ? Des forces de marée de Jupiter, Europe et Ganymède, qui déforment Io en permanence.\n\nAbonne-toi pour plus d'actus sur l'espace 🚀\n\n#io #jupiter #espace #astronomie #shorts",
       "image_url": "https://i2.ytimg.com/vi/q23RrJWid-o/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -859,7 +883,7 @@
       "title": "Un quart de degré qui pourrait bouleverser la physique !",
       "url": "https://www.youtube.com/watch?v=PeDUTPWoaXY",
       "published_at": "2026-12-03T17:00:15+00:00",
-      "updated_at": "2026-12-06T21:08:53+00:00",
+      "updated_at": "2026-12-14T01:29:19+00:00",
       "description": "La plus vieille lumière observable de l’Univers aurait-elle changé d’orientation pendant son voyage ? Des analyses du fond diffus cosmologique suggèrent une légère rotation de sa polarisation : à peine un quart de degré. Derrière ce décalage pourrait se cacher une interaction encore inconnue. \n\nSources :\nhttps://arxiv.org/abs/2202.13919\nhttps://arxiv.org/abs/2205.13962\nhttps://arxiv.org/abs/2509.13654\nhttps://journals.aps.org/prd/abstract/10.1103/hcsm-39qw\nhttps://arxiv.org/abs/2203.08560\nhttps://www.mpa-garching.mpg.de/1137699/hl202602\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i1.ytimg.com/vi/PeDUTPWoaXY/hqdefault.jpg",
       "source_id": "hugo-lisoir",
