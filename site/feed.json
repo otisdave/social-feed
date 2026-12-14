@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-13T08:38:16.952448+00:00",
+  "generated_at": "2026-12-14T00:59:46.223360+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
-      "item_count": 152
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "item_count": 155
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
-      "item_count": 38
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "item_count": 39
     },
     {
       "id": "alex-demers-finance360",
@@ -41,8 +41,8 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
-      "item_count": 34
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "item_count": 35
     },
     {
       "id": "guild-wars",
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
       "item_count": 22
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
-      "item_count": 61
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "item_count": 62
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
-      "item_count": 48
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "item_count": 49
     },
     {
       "id": "traders-360",
@@ -81,11 +81,107 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-13T08:38:16.952448+00:00",
-      "item_count": 51
+      "last_success_at": "2026-12-14T00:59:46.223360+00:00",
+      "item_count": 52
     }
   ],
   "items": [
+    {
+      "id": "youtube:pzu5Q5iff28",
+      "title": "Jo Cormier a pris son hypothèque à taux variable",
+      "url": "https://www.youtube.com/watch?v=pzu5Q5iff28",
+      "published_at": "2026-12-14T00:46:10+00:00",
+      "updated_at": "2026-12-14T00:53:22+00:00",
+      "description": "Jo Cormier a pris son hypothèque à taux variable",
+      "image_url": "https://i1.ytimg.com/vi/pzu5Q5iff28/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:Ef4HqFGjfVc",
+      "title": "Mon objectif a toujours été d'atteindre une valeur nette de 10 millions à l'âge de 45 ans",
+      "url": "https://www.youtube.com/watch?v=Ef4HqFGjfVc",
+      "published_at": "2026-12-14T00:00:47+00:00",
+      "updated_at": "2026-12-14T00:02:45+00:00",
+      "description": "Depuis des années, je prends la majorité de mes décisions en fonction de cet objectif. \n\nMais le décès de ma mère, quelques jours avant son 60e anniversaire, m'amène à remettre en question mon style de vie axé sur l'accumulation de richesse.\n\nJe n'ai pas perdu mon ambition mais je commence à réfléchir au prix que je suis prêt à payer pour atteindre mes objectifs financiers.",
+      "image_url": "https://i2.ytimg.com/vi/Ef4HqFGjfVc/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1685718136931244",
+      "title": "LOTRO Creator Program creator Druidsfire looks at the new Patron's Coffer of Courtly Splendour! https://www.youtube.com/",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0xx5mJvG8PWK3z2o199jokpYbhS4wwn6dqDf2oibc7Km9dkCajuVv1Bsc9kdnoptVl",
+      "published_at": "2026-12-13T23:20:18+00:00",
+      "updated_at": "2026-12-13T23:20:18+00:00",
+      "description": "LOTRO Creator Program creator Druidsfire looks at the new Patron's Coffer of Courtly Splendour! https://www.youtube.com/watch?v=HDrkj4SJLA8 #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100063889127390:1715045347301753",
+      "title": "Mon portefeuille affiche un rendement YTD de +6,4%.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0LQKD58rcjhKpbSwHinASnWvMBCRuBSojyUpbQK9rBuGEiVxDpe7sQ1C67532V6Ljl",
+      "published_at": "2026-12-13T23:03:49+00:00",
+      "updated_at": "2026-12-13T23:03:49+00:00",
+      "description": "Mon portefeuille affiche un rendement YTD de +6,4%.\n\nD’habitude quand je surperforme le S&P 500, ça vient justifier les efforts et le temps que je passe à faire du stock picking. Pourtant, même si je bats les deux indices américains, je sui",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/936995083_1710403054127786_3574970362343107017_n.png?stp=dst-jpg_tt6&cstp=mx1680x960&ctp=p180x540&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QPSQq2QoLg4Q7kNvwEtJ2Y7&_nc_oc=Ado6gkfLfmaHXTeHF4tI1j57pWekkiQWGMtX6YtTwPYiOYkhJT6K9L4G4uSL86-IHWs&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7c6WD4941A_MlAIi0uNNlw&_nc_ss=7f389&oh=00_AQXusfLewZ2fWqVgkfuuHgm4QQJA9meTHBpCUamJjA3iWA&oe=6B24F85A",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:Ef37uJCSvgE",
+      "title": "Jo Cormier fait ses propres placements et il aime les FNB",
+      "url": "https://www.youtube.com/watch?v=Ef37uJCSvgE",
+      "published_at": "2026-12-13T20:41:30+00:00",
+      "updated_at": "2026-12-13T22:29:48+00:00",
+      "description": "Jo Cormier fait ses propres placements et il aime les FNB",
+      "image_url": "https://i2.ytimg.com/vi/Ef37uJCSvgE/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1618159463682560",
+      "title": "𝐎𝐧 𝐞𝐧 𝐩𝐚𝐫𝐥𝐞 𝐫𝐚𝐫𝐞𝐦𝐞𝐧𝐭, 𝐦𝐚𝐢𝐬 𝐢𝐥 𝐬𝐞 𝐩𝐚𝐬𝐬𝐞 𝐛𝐞𝐚𝐮𝐜𝐨𝐮𝐩 𝐝𝐞 𝐜𝐡𝐨𝐬𝐞𝐬 𝐬𝐨𝐮𝐬 𝐯𝐨𝐬 𝐩𝐢𝐞𝐝𝐬 👀",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0fo4zaQsW1jFVrkoxsHjYV3R7coQxe6kevnWn4W7TdXewrAHhW1BHEtUkrRJ6VY5tl",
+      "published_at": "2026-12-13T18:00:02+00:00",
+      "updated_at": "2026-12-13T18:00:02+00:00",
+      "description": "𝐎𝐧 𝐞𝐧 𝐩𝐚𝐫𝐥𝐞 𝐫𝐚𝐫𝐞𝐦𝐞𝐧𝐭, 𝐦𝐚𝐢𝐬 𝐢𝐥 𝐬𝐞 𝐩𝐚𝐬𝐬𝐞 𝐛𝐞𝐚𝐮𝐜𝐨𝐮𝐩 𝐝𝐞 𝐜𝐡𝐨𝐬𝐞𝐬 𝐬𝐨𝐮𝐬 𝐯𝐨𝐬 𝐩𝐢𝐞𝐝𝐬 👀\n\nChaque fois que vous prenez une douche, faites une brassée de lavage ou tirez la chasse d’eau, l’eau entreprend un petit voyage sous les rues de Lavaltrie. Mais sav",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/934340412_2192681784947167_5964877145995787548_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3ejuDTTfe3kQ7kNvwHYXHKv&_nc_oc=Adr-mkBopsUCttYwNmHiLOiRllqa4aNbZuTW1xXzmoxIXfxHhJCH_wAAL5QVmRxRqjs&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0K6OWIczgCVfgyPexUEmnQ&_nc_ss=7f389&oh=00_AQVjaOASTR7sKmyeAoRboGOAbds8OTFAZqqcVaPP-4zFjQ&oe=6B25041A",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:LoY9fxrzS8s",
+      "title": "Les AUTOROUTES INVISIBLES du Système solaire !",
+      "url": "https://www.youtube.com/watch?v=LoY9fxrzS8s",
+      "published_at": "2026-12-13T16:00:08+00:00",
+      "updated_at": "2026-12-13T16:00:08+00:00",
+      "description": "En 2011, les sondes GRAIL ont mis presque quatre mois pour rejoindre la Lune, contre trois jours pour Apollo. Pourquoi choisir un tel détour ? Derrière cet itinéraire se cache un réseau d’« autoroutes » gravitationnelles, qui permet d’économiser de précieux ergols en exploitant le mouvement des astres. Des points de Lagrange aux propositions de missions vers les lunes de Jupiter et de Saturne.\n\nSources :\nhttps://www.jpl.nasa.gov/news/press_kits/graiLaunch.pdf\nhttps://science.nasa.gov/solar-system/resources/faq/what-are-lagrange-points/\nhttps://www.jpl.nasa.gov/news/interplanetary-superhighway-makes-space-travel-simpler/\nhttps://science.nasa.gov/mission/themis-artemis/\nhttps://authors.library.caltech.edu/records/kbvjp-yp092\nhttps://ntrs.nasa.gov/citations/20205008712\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nMoteur 3D : Space Engine Pro",
+      "image_url": "https://i1.ytimg.com/vi/LoY9fxrzS8s/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:1SNaTzrjfW0",
+      "title": "Quand ça devient plate c’est bon signe",
+      "url": "https://www.youtube.com/watch?v=1SNaTzrjfW0",
+      "published_at": "2026-12-13T15:38:47+00:00",
+      "updated_at": "2026-12-13T17:25:34+00:00",
+      "description": "Quand ça devient plate c’est bon signe",
+      "image_url": "https://i2.ytimg.com/vi/1SNaTzrjfW0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1684501790386212",
       "title": "LOTRO Creator Program creator Zojalyx has a look at the new Patron's Coffer of Courtly Splendour! https://ow.ly/2RRm510f",
@@ -189,7 +285,7 @@
       "published_at": "2026-12-11T21:58:13+00:00",
       "updated_at": "2026-12-11T21:58:13+00:00",
       "description": "What unfinished business would bring your character to the Unformed? Tell us their story below. 👇\n\nAfterlife, January 13. Prepurchase today. store.guildwars.com\n\n#MMORPG #GuildWarsReforged #GuildWars #Gaming #mmorpggames #GWAfterlife",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/958296102_1437838041459287_2623914635223382351_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=osXDw6hFLT8Q7kNvwEx5snf&_nc_oc=Adr9HBAPw702f4YYb30m3MAQCEUDxaodnMZXot9M-lAQ0_rocjrj_PvlHm_E1_XbXZw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=0VV9LqHWSzh3R38geXeDjQ&_nc_ss=7f389&oh=00_AQXVzpJwbJTRmQnnNqh4Je4yjqI_NT7JK5u6vg-tUxjMRQ&oe=6B242528",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t15.5256-10/958296102_1437838041459287_2623914635223382351_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=osXDw6hFLT8Q7kNvwGAZz_x&_nc_oc=AdrG_SyYJbkNCh3YqxpUqbTUWz2KdGJ7P0dURHabPXda5SpWWK0hPOYkJS_LF-myhX4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7UmIUIOHZS7JrCre35RKxg&_nc_ss=7f389&oh=00_AQX0DrmDVld4fwEMAdGA7JOBjfXXJlr0fweDoZ2qhCFCcA&oe=6B250628",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
