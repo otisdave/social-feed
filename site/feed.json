@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-14T15:42:58.684678+00:00",
+  "generated_at": "2026-12-15T12:42:55.958594+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
-      "item_count": 155
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "item_count": 157
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
-      "item_count": 39
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "item_count": 40
     },
     {
       "id": "alex-demers-finance360",
@@ -41,8 +41,8 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
-      "item_count": 35
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "item_count": 36
     },
     {
       "id": "guild-wars",
@@ -51,8 +51,8 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
-      "item_count": 22
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "item_count": 23
     },
     {
       "id": "lotro",
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
-      "item_count": 62
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "item_count": 63
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
-      "item_count": 50
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "item_count": 51
     },
     {
       "id": "traders-360",
@@ -81,11 +81,107 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-14T15:42:58.684678+00:00",
-      "item_count": 53
+      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "item_count": 54
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064655653099:1944730730299023",
+      "title": "[Séance extraordinaire du conseil municipal – En direct] 🎥",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/videos/1944730730299023/",
+      "published_at": "2026-12-15T01:10:49+00:00",
+      "updated_at": "2026-12-15T01:10:49+00:00",
+      "description": "[Séance extraordinaire du conseil municipal – En direct] 🎥\n\nLes séances extraordinaires du conseil municipal sont présentées en public et en direct sur la page Facebook de la Ville, afin de rendre plus accessible la prise de décisions des é",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/899776948_1206962811686589_8935169482762436833_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=032300&_nc_ohc=GcYkDQytAbsQ7kNvwGrbBOl&_nc_oc=Adp8oKRU4Ha63sIUYIzu2d7Phlrl5u3Nt5ndy8DEmbBIlGD1TxCnU6xPa-6iixZfvKE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=RJRpZdFqMY_VGjAgfsCn6A&_nc_ss=7f389&oh=00_AQWiSWJrd9Gg9S-sVBb6OLc3oscvf-bZNt0PZ0I7C7cvtw&oe=6B27141F",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100063889127390:1716257870513834",
+      "title": "Les banques américaines viennent de battre un record historique. ",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0VBzuVTV17mu41Wey1RfXGw3VgEQ1PAEJKbKqyki8xFyqnGLHYt3wmtYtu6sYQywzl",
+      "published_at": "2026-12-15T00:10:48+00:00",
+      "updated_at": "2026-12-15T00:10:48+00:00",
+      "description": "Les banques américaines viennent de battre un record historique. \n\nLes FNB du secteur bancaire américain viennent d’enchaîner 11 séances consécutives de baisse, du jamais-vu depuis leur création.\n\nDepuis leur sommet de 2026, on peut voir qu",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/939720368_1786888422375485_600995941932418814_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=h2m_deSQK_UQ7kNvwG5KrbN&_nc_oc=Adr4b8OgYhYOK05BGoCjgnV8qHnFyilM3Huj0HDzMxb9fNB8DWMdTgiAMUlm6RVUJOA&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=11iKYlXswYqDFJW0Ey338Q&_nc_ss=7f389&oh=00_AQVW53IEIVG48wtxAFuBOdwORutrmSul-CeEhjx0KXpEbw&oe=6B272332",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:OVGdwUVe5FU",
+      "title": "J'ai du plaisir à trouver des façons de gagner de l'argent et à le multiplier en bourse #podcast",
+      "url": "https://www.youtube.com/watch?v=OVGdwUVe5FU",
+      "published_at": "2026-12-14T23:02:43+00:00",
+      "updated_at": "2026-12-15T06:51:20+00:00",
+      "description": "Pour moi, l'argent, c'est un jeu. Quand je regarde mon portefeuille boursier, je vois des chiffres sur un écran, un peu comme des points dans un jeu vidéo.\n\nCertains travaillent pour se payer des choses qui leur procurent du plaisir. Dans mon cas, c'est le processus d'accumulation de richesse qui me procure du plaisir.",
+      "image_url": "https://i4.ytimg.com/vi/OVGdwUVe5FU/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:L6flTmc16h4",
+      "title": "Ça ou Ça : un revenu stable ou un revenu variable?",
+      "url": "https://www.youtube.com/watch?v=L6flTmc16h4",
+      "published_at": "2026-12-14T20:40:11+00:00",
+      "updated_at": "2026-12-15T07:08:24+00:00",
+      "description": "Ça ou Ça : un revenu stable ou un revenu variable?",
+      "image_url": "https://i1.ytimg.com/vi/L6flTmc16h4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100069958479615:1474269208248348",
+      "title": "Know your enemy: Avicara Fierce 🏹",
+      "url": "https://www.facebook.com/reel/1799967584991197/",
+      "published_at": "2026-12-14T19:08:38+00:00",
+      "updated_at": "2026-12-14T19:08:38+00:00",
+      "description": "Know your enemy: Avicara Fierce 🏹\n\nWeak to lightning. Strong opinions about you walking through their mountains.\n\n#GuildWarsReforged #GuildWars",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/958333457_1370474768441046_4363421445928222299_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5ZQQi5OK9WMQ7kNvwFS2LVF&_nc_oc=AdrOVMM0rOEq-FwaoT52pm_1UdoWhX7w6t4AG9Tp0LRPrBC7mE8krYd0Oq_de2cn_-Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=gjT_ortb08-rt9mtn6T89A&_nc_ss=7f389&oh=00_AQUDLqQNb3lq88-cYXqHV_5h_PjA22Q1nuKhvlRCvXvmog&oe=6B27106C",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100064792208382:1686590703510654",
+      "title": "Character transfers and shared item transfers have been temporarily disabled for reasons of maintenance. We will announc",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0295xmFavFKXJ9epNdWFWneruwL52TckaeQW2AVkNgxUqczBucXsZcVNp8PLbd51qjl",
+      "published_at": "2026-12-14T16:51:43+00:00",
+      "updated_at": "2026-12-14T16:51:43+00:00",
+      "description": "Character transfers and shared item transfers have been temporarily disabled for reasons of maintenance. We will announce when transfers are once again available. #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:mtfOITJDIp4",
+      "title": "unknown",
+      "url": "https://www.youtube.com/watch?v=mtfOITJDIp4",
+      "published_at": "2026-12-14T16:48:23+00:00",
+      "updated_at": "2026-12-15T07:06:48+00:00",
+      "description": "",
+      "image_url": "https://i2.ytimg.com/vi/mtfOITJDIp4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:sPTFt0wIOeU",
+      "title": "Une sonde s'approche à 15 m d'un débris spatial 🚀 (première mondiale)",
+      "url": "https://www.youtube.com/watch?v=sPTFt0wIOeU",
+      "published_at": "2026-12-14T16:46:57+00:00",
+      "updated_at": "2026-12-15T07:02:03+00:00",
+      "description": "En 2024, la sonde japonaise ADRAS-J d'Astroscale s'est approchée à 15 mètres d'un étage de fusée H-2A abandonné en orbite depuis 2009, à 27 000 km/h. C'est une première mondiale. En 2027-2028, ADRAS-J2 devra l'attraper et le faire brûler dans l'atmosphère. Plus de 40 000 objets sont suivis en orbite, et les trois quarts sont des déchets.\n#Shorts #espace #debrisspatiaux #astroscale #ADRASJ #science",
+      "image_url": "https://i4.ytimg.com/vi/sPTFt0wIOeU/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100063889127390:1715767193896235",
       "title": "L’inflation au Canada vient de passer de 3,1% en octobre à 2,4% en novembre.",
@@ -187,7 +283,7 @@
       "title": "Les AUTOROUTES INVISIBLES du Système solaire !",
       "url": "https://www.youtube.com/watch?v=LoY9fxrzS8s",
       "published_at": "2026-12-13T16:00:08+00:00",
-      "updated_at": "2026-12-13T16:00:08+00:00",
+      "updated_at": "2026-12-15T05:05:34+00:00",
       "description": "En 2011, les sondes GRAIL ont mis presque quatre mois pour rejoindre la Lune, contre trois jours pour Apollo. Pourquoi choisir un tel détour ? Derrière cet itinéraire se cache un réseau d’« autoroutes » gravitationnelles, qui permet d’économiser de précieux ergols en exploitant le mouvement des astres. Des points de Lagrange aux propositions de missions vers les lunes de Jupiter et de Saturne.\n\nSources :\nhttps://www.jpl.nasa.gov/news/press_kits/graiLaunch.pdf\nhttps://science.nasa.gov/solar-system/resources/faq/what-are-lagrange-points/\nhttps://www.jpl.nasa.gov/news/interplanetary-superhighway-makes-space-travel-simpler/\nhttps://science.nasa.gov/mission/themis-artemis/\nhttps://authors.library.caltech.edu/records/kbvjp-yp092\nhttps://ntrs.nasa.gov/citations/20205008712\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i1.ytimg.com/vi/LoY9fxrzS8s/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -355,7 +451,7 @@
       "title": "Vendre des puts avant les earnings?",
       "url": "https://www.youtube.com/watch?v=BqwJNeUyaE4",
       "published_at": "2026-12-11T00:45:26+00:00",
-      "updated_at": "2026-12-11T08:50:43+00:00",
+      "updated_at": "2026-12-13T21:11:30+00:00",
       "description": "Vendre des puts avant les earnings?",
       "image_url": "https://i3.ytimg.com/vi/BqwJNeUyaE4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -391,7 +487,7 @@
       "title": "Le prix de l’option est basé sur quoi?",
       "url": "https://www.youtube.com/watch?v=ZTg-wHFE9OE",
       "published_at": "2026-12-10T15:41:02+00:00",
-      "updated_at": "2026-12-11T07:39:18+00:00",
+      "updated_at": "2026-12-13T21:10:36+00:00",
       "description": "Le prix de l’option est basé sur quoi?",
       "image_url": "https://i3.ytimg.com/vi/ZTg-wHFE9OE/hqdefault.jpg",
       "source_id": "investi-qc",
