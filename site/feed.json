@@ -2,16 +2,16 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-16T06:35:38.759584+00:00",
+  "generated_at": "2026-12-16T17:59:50.843876+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
-      "item_count": 160
+      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
+      "item_count": 161
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
+      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
       "item_count": 41
     },
     {
@@ -39,18 +39,18 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
-      "item_count": 36
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
+      "item_count": 37
     },
     {
       "id": "guild-wars",
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-16T06:35:38.759584+00:00",
       "item_count": 23
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-16T06:35:38.759584+00:00",
       "item_count": 64
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-16T06:35:38.759584+00:00",
       "item_count": 52
     },
@@ -79,13 +79,25 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-16T06:35:38.759584+00:00",
       "item_count": 55
     }
   ],
   "items": [
+    {
+      "id": "youtube:c-hfJw1g6ME",
+      "title": "Jo Corm fait-il des moves impulsifs en bourse?",
+      "url": "https://www.youtube.com/watch?v=c-hfJw1g6ME",
+      "published_at": "2026-12-16T15:40:53+00:00",
+      "updated_at": "2026-12-16T17:35:35+00:00",
+      "description": "Jo Corm fait-il des moves impulsifs en bourse?",
+      "image_url": "https://i4.ytimg.com/vi/c-hfJw1g6ME/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100063889127390:1717538237052464",
       "title": "J'ai une question pour vous : de combien vous êtes-vous enrichi en 2026? Je ne vous demande pas combien d'argent vous av",
@@ -103,11 +115,23 @@
       "title": "Qui vient traverser le No Man's Land de NVIDIA avec nous? 🪖 -42% en 6 mois $ 👙📉 Y a-t-il des",
       "url": "https://www.youtube.com/watch?v=YxrySayJxKA",
       "published_at": "2026-12-16T00:38:45+00:00",
-      "updated_at": "2026-12-16T00:43:14+00:00",
+      "updated_at": "2026-12-16T07:11:35+00:00",
       "description": "Qui vient traverser le No Man's Land de NVIDIA avec nous? 🪖 -42% en 6 mois $ 👙📉 Y a-t-il des acheteurs sur le champ de bataille?",
       "image_url": "https://i2.ytimg.com/vi/YxrySayJxKA/hqdefault.jpg",
       "source_id": "investi-qc",
       "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:doHdQcfRmV0",
+      "title": "Si vous Voulez que 2027 soit Votre Meilleure Année, Écoutez ça",
+      "url": "https://www.youtube.com/watch?v=doHdQcfRmV0",
+      "published_at": "2026-12-15T23:00:11+00:00",
+      "updated_at": "2026-12-15T23:00:12+00:00",
+      "description": "Pour en apprendre plus sur le modèle de régime d’épargne d’urgence décrit par l’Institut, lisez le livre blanc sur le sujet (en anglais): https://⁠FWL-Emergency-Savings-Accounts-August-2025.pdf⁠\n\nPour en apprendre plus sur l’Institut national de la paie, visitez le ⁠https://paie.ca/⁠\n\nIl vous reste quelques jours pour prendre des décisions financières qui pourraient vous faire économiser des milliers de dollars en impôts. Dans cet épisode, je vous explique comment optimiser votre CELI et votre CELIAPP, transformer vos pertes boursières en économies d'impôt et faire l'autopsie de vos finances personnelles. Si vous voulez que 2027 soit votre meilleure année financièrement, voici ce que vous devriez faire avant le 1er janvier.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:28 CÉLI\n02:57 Commanditaire\n03:56 Perte en capital\n06:18 CÉLIAPP\n08:48 Valeur nette et dépenses\n12:06 Conclusion",
+      "image_url": "https://i1.ytimg.com/vi/doHdQcfRmV0/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
       "platform": "youtube"
     },
     {
@@ -163,7 +187,7 @@
       "title": "Ceux qui connaissent pas la bourse sont les premiers à donner des conseils",
       "url": "https://www.youtube.com/watch?v=ly_hmtaT-7A",
       "published_at": "2026-12-15T15:42:07+00:00",
-      "updated_at": "2026-12-15T19:02:45+00:00",
+      "updated_at": "2026-12-16T06:46:46+00:00",
       "description": "Ceux qui connaissent pas la bourse sont les premiers à donner des conseils",
       "image_url": "https://i1.ytimg.com/vi/ly_hmtaT-7A/hqdefault.jpg",
       "source_id": "investi-qc",
