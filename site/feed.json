@@ -2,15 +2,15 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-15T12:42:55.958594+00:00",
+  "generated_at": "2026-12-16T06:35:38.759584+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-15T12:42:55.958594+00:00",
       "item_count": 53
     },
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
-      "item_count": 157
+      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
+      "item_count": 160
     },
     {
       "id": "hugo-lisoir",
@@ -31,16 +31,16 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
-      "item_count": 40
+      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
+      "item_count": 41
     },
     {
       "id": "alex-demers-finance360",
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-15T12:42:55.958594+00:00",
       "item_count": 36
     },
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
+      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
       "item_count": 23
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
-      "item_count": 63
+      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
+      "item_count": 64
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
-      "item_count": 51
+      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
+      "item_count": 52
     },
     {
       "id": "traders-360",
@@ -81,11 +81,95 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-15T12:42:55.958594+00:00",
-      "item_count": 54
+      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
+      "item_count": 55
     }
   ],
   "items": [
+    {
+      "id": "facebook:100063889127390:1717538237052464",
+      "title": "J'ai une question pour vous : de combien vous êtes-vous enrichi en 2026? Je ne vous demande pas combien d'argent vous av",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0eiAaPP4cnv72PdMEyVB5acA6cqX4BnVVC611X5CzKtT1YU8hkDCQMoKGYzQ8NyjMl",
+      "published_at": "2026-12-16T00:56:28+00:00",
+      "updated_at": "2026-12-16T00:56:28+00:00",
+      "description": "J'ai une question pour vous : de combien vous êtes-vous enrichi en 2026? Je ne vous demande pas combien d'argent vous avez gagné mais de combien votre valeur nette a augmenté.\n\nDans quelques semaines, beaucoup de gens vont prendre la résolu",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/938464451_1624632179691654_1319549760589586828_n.png?stp=dst-jpg_tt6&cstp=mx1672x941&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JklGi9gg59QQ7kNvwFqCr47&_nc_oc=AdrQyw6pcGQ_b9_2ipA2WYBYe75isB6H8JpLuQfBBA33XZLONddUeCqyHAfuwUAfssY&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=cLbdtMsR5kC9Zg7sn5pDIA&_nc_ss=7f389&oh=00_AQVxZNld307UMXgFv2YigJYSmLSB5U6NWRdM4QLEKmm26g&oe=6B27FC11",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:YxrySayJxKA",
+      "title": "Qui vient traverser le No Man's Land de NVIDIA avec nous? 🪖 -42% en 6 mois $ 👙📉 Y a-t-il des",
+      "url": "https://www.youtube.com/watch?v=YxrySayJxKA",
+      "published_at": "2026-12-16T00:38:45+00:00",
+      "updated_at": "2026-12-16T00:43:14+00:00",
+      "description": "Qui vient traverser le No Man's Land de NVIDIA avec nous? 🪖 -42% en 6 mois $ 👙📉 Y a-t-il des acheteurs sur le champ de bataille?",
+      "image_url": "https://i2.ytimg.com/vi/YxrySayJxKA/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1688122870024104",
+      "title": "The LOTRO game worlds will be unavailable on Wednesday, December 16th from 9:00 AM - 1:00 PM Eastern (-5 GMT) for mainte",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid034NpuPVRk33uqtwnQ8BDcoVGPCrD9YXtqRJPt4tgZqyHFUQCdunPVPMcQfA8Tpunal",
+      "published_at": "2026-12-15T22:22:04+00:00",
+      "updated_at": "2026-12-15T22:22:04+00:00",
+      "description": "The LOTRO game worlds will be unavailable on Wednesday, December 16th from 9:00 AM - 1:00 PM Eastern (-5 GMT) for maintenance. Thank you for your patience and we will see you back in the game soon. #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:CNrBT9MUzMQ",
+      "title": "Celi ou placement direct? 🤷‍♂️",
+      "url": "https://www.youtube.com/watch?v=CNrBT9MUzMQ",
+      "published_at": "2026-12-15T20:41:15+00:00",
+      "updated_at": "2026-12-16T06:31:27+00:00",
+      "description": "Celi ou placement direct? 🤷‍♂️",
+      "image_url": "https://i4.ytimg.com/vi/CNrBT9MUzMQ/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1622887033209803",
+      "title": "𝗙𝗲𝗿𝗺𝗲𝘁𝘂𝗿𝗲 𝗱𝗲 𝗹’𝗮𝘂𝘁𝗼𝗿𝗼𝘂𝘁𝗲 𝟯𝟭 𝗡𝗼𝗿𝗱 𝗮̀ 𝗟𝗮𝘃𝗮𝗹𝘁𝗿𝗶𝗲 𝗰𝗲 𝘀𝗼𝗶𝗿 🚧",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02ZLCYA9n6d7UfnDZRkMLMYvc2gKHtBmhtoaEj1voL6PqWXQHbMEDyqv6jwGy97sGl",
+      "published_at": "2026-12-15T20:07:52+00:00",
+      "updated_at": "2026-12-15T20:07:52+00:00",
+      "description": "𝗙𝗲𝗿𝗺𝗲𝘁𝘂𝗿𝗲 𝗱𝗲 𝗹’𝗮𝘂𝘁𝗼𝗿𝗼𝘂𝘁𝗲 𝟯𝟭 𝗡𝗼𝗿𝗱 𝗮̀ 𝗟𝗮𝘃𝗮𝗹𝘁𝗿𝗶𝗲 𝗰𝗲 𝘀𝗼𝗶𝗿 🚧\n\nLe ministère des Transports et de la Mobilité durable (MTMD) nous informe à l’instant que l’autoroute 31 en direction nord sera complètement fermée 𝗱𝘂 𝗺𝗮𝗿𝗱𝗶 𝟭𝟱 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲, 𝗮̀ 𝟭𝟵𝗵, 𝗮𝘂 𝗺",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/962920436_29596394859999696_3599295431039705524_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yJmmHDDpr0cQ7kNvwHZlSZ1&_nc_oc=AdoJku4OkuttTXb_64cuWypBVdXRUD6LotY47PaUypDe8Z6JD6FRVMDlRf1jsKMYH0o&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=_zK8WUU0yDpTAPxXFdpRFw&_nc_ss=7f389&oh=00_AQXxI2vJzYICyPNfkmjmgjIPNKOeXxGiz5JeYjCG5o5YSg&oe=6B281C2C",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:1vOUhZ5_KLM",
+      "title": "La NASA découvre un filament géant à la frontière du système solaire ! DNDE",
+      "url": "https://www.youtube.com/watch?v=1vOUhZ5_KLM",
+      "published_at": "2026-12-15T17:00:10+00:00",
+      "updated_at": "2026-12-15T17:00:10+00:00",
+      "description": "Dernières Nouvelles des Étoiles (DNDE) est un format hebdomadaire qui fait le tour de l’actualité spatiale. SpaceX, NASA, ESA, Chine : quels seront les prochains grands défis de l’humanité en matière de conquête et d’exploration de l’espace ?\nAu programme cette semaine : IMAP découvre un filament qui pourrait révéler de gigantesques tourbillons près de l’héliopause, la NASA prépare un étage propulsif supplémentaire pour Orion afin de simplifier les futures missions Artemis, Themis voit son premier vol de nouveau repoussé tandis que MaiaSpace décroche un contrat de 173 millions d’euros dans le cadre du European Launcher Challenge, et Hera réalise une première manœuvre autonome autour des astéroïdes Didymos et Dimorphos.\n\nSources :\nIMAP : de nouvelles structures aux confins de l’héliosphère\nhttps://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/\nArtemis : un étage propulsif supplémentaire pour Orion\nhttps://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/\nThemis : le premier vol pas avant 2026\nhttps://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/\nMaiaSpace : signature du contrat European Launcher Challenge\nhttps://www.esa.int/articles/about-us/directorates/space-transportation/first-contracts-kick-off-european-launcher-challenge\nHera : \nhttps://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nImages : NASA, ESA, Northrop Grumman, ArianeGroup, MaiaSpace\nMoteur 3D : Space Engine Pro",
+      "image_url": "https://i2.ytimg.com/vi/1vOUhZ5_KLM/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:ly_hmtaT-7A",
+      "title": "Ceux qui connaissent pas la bourse sont les premiers à donner des conseils",
+      "url": "https://www.youtube.com/watch?v=ly_hmtaT-7A",
+      "published_at": "2026-12-15T15:42:07+00:00",
+      "updated_at": "2026-12-15T19:02:45+00:00",
+      "description": "Ceux qui connaissent pas la bourse sont les premiers à donner des conseils",
+      "image_url": "https://i1.ytimg.com/vi/ly_hmtaT-7A/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064655653099:1944730730299023",
       "title": "[Séance extraordinaire du conseil municipal – En direct] 🎥",
@@ -141,7 +225,7 @@
       "published_at": "2026-12-14T19:08:38+00:00",
       "updated_at": "2026-12-14T19:08:38+00:00",
       "description": "Know your enemy: Avicara Fierce 🏹\n\nWeak to lightning. Strong opinions about you walking through their mountains.\n\n#GuildWarsReforged #GuildWars",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/958333457_1370474768441046_4363421445928222299_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5ZQQi5OK9WMQ7kNvwFS2LVF&_nc_oc=AdrOVMM0rOEq-FwaoT52pm_1UdoWhX7w6t4AG9Tp0LRPrBC7mE8krYd0Oq_de2cn_-Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=gjT_ortb08-rt9mtn6T89A&_nc_ss=7f389&oh=00_AQUDLqQNb3lq88-cYXqHV_5h_PjA22Q1nuKhvlRCvXvmog&oe=6B27106C",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/958333457_1370474768441046_4363421445928222299_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5ZQQi5OK9WMQ7kNvwHirQF3&_nc_oc=AdoS_g44jbOMbSBcS_jCEUhRPO7tcYxzBOWsDQRibQed2R86eK4y0pC_nqaFEbExgjU&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=hqmSzyZQYC-v6q1SeODTHA&_nc_ss=7f389&oh=00_AQVKWjLxPVYNN-2X0Zc-545JObUZvHjnkuWkxl3g8zCqaQ&oe=6B27F16C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -391,7 +475,7 @@
       "title": "Il fait sa recherche de stocks assis sur la bolle",
       "url": "https://www.youtube.com/watch?v=8WnXztZ7Lz0",
       "published_at": "2026-12-12T00:43:44+00:00",
-      "updated_at": "2026-12-12T09:25:30+00:00",
+      "updated_at": "2026-12-14T21:53:50+00:00",
       "description": "Il fait sa recherche de stocks assis sur la bolle",
       "image_url": "https://i1.ytimg.com/vi/8WnXztZ7Lz0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -427,7 +511,7 @@
       "title": "C’est normal que tu comprennes rien aux options 🤷‍♂️😂",
       "url": "https://www.youtube.com/watch?v=ZK8KfF35Bsw",
       "published_at": "2026-12-11T20:44:38+00:00",
-      "updated_at": "2026-12-12T08:28:54+00:00",
+      "updated_at": "2026-12-14T21:57:54+00:00",
       "description": "C’est normal que tu comprennes rien aux options 🤷‍♂️😂",
       "image_url": "https://i3.ytimg.com/vi/ZK8KfF35Bsw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -439,7 +523,7 @@
       "title": "Garder un titre et se hedger?",
       "url": "https://www.youtube.com/watch?v=aD_R4xNeEtE",
       "published_at": "2026-12-11T15:39:11+00:00",
-      "updated_at": "2026-12-12T09:09:24+00:00",
+      "updated_at": "2026-12-14T21:56:18+00:00",
       "description": "Garder un titre et se hedger?",
       "image_url": "https://i2.ytimg.com/vi/aD_R4xNeEtE/hqdefault.jpg",
       "source_id": "investi-qc",
