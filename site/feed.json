@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-17T13:12:53.387322+00:00",
+  "generated_at": "2026-12-17T18:28:21.919410+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
-      "item_count": 163
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "item_count": 164
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
-      "item_count": 41
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "item_count": 42
     },
     {
       "id": "alex-demers-finance360",
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
       "item_count": 37
     },
     {
@@ -49,9 +49,9 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-17T05:57:31.807959+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
       "item_count": 24
     },
     {
@@ -59,33 +59,81 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-17T05:57:31.807959+00:00",
-      "item_count": 65
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "item_count": 66
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-17T05:57:31.807959+00:00",
-      "item_count": 53
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "item_count": 54
     },
     {
       "id": "traders-360",
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-17T05:57:31.807959+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
       "item_count": 57
     }
   ],
   "items": [
+    {
+      "id": "youtube:dR_Q50P64FU",
+      "title": "Le mystérieux milliard d’années où les journées duraient 19 heures !",
+      "url": "https://www.youtube.com/watch?v=dR_Q50P64FU",
+      "published_at": "2026-12-17T17:00:01+00:00",
+      "updated_at": "2026-12-17T17:00:02+00:00",
+      "description": "Il y a un milliard d’années, les journées sur Terre ne duraient que 19 heures et une année comptait environ 460 jours. Mais les scientifiques ont découvert quelque chose d’encore plus étrange dans l’histoire de notre planète.\n\nPendant près d’un milliard d’années, le ralentissement de la rotation terrestre aurait été interrompu. Une mystérieuse période durant laquelle les forces exercées par la Lune et le Soleil auraient pu s’équilibrer.\n\nComment expliquer ce phénomène ? Pourquoi la Lune s’éloigne-t-elle de la Terre ? Quel rôle les marées atmosphériques et océaniques ont-elles joué dans l’évolution de notre planète ? Et si la durée de nos journées avait profondément influencé l’apparition de la vie complexe ?\n\nDes mystérieux stromatolites aux profondeurs du lac Huron, en passant par les réflecteurs laissés sur la Lune par les astronautes d’Apollo 11, partons explorer l’une des périodes les plus fascinantes de l’histoire de la Terre, le « Boring Billion ».",
+      "image_url": "https://i1.ytimg.com/vi/dR_Q50P64FU/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1624914089673764",
+      "title": "🎿 𝗕𝗶𝗹𝗹𝗲𝘁𝘀 𝗱𝗲 𝘀𝗸𝗶 𝗮̀ 𝘁𝗮𝗿𝗶𝗳 𝗽𝗿𝗲́𝗳𝗲́𝗿𝗲𝗻𝘁𝗶𝗲𝗹 | 𝗩𝗮𝗹 𝗦𝗮𝗶𝗻𝘁-𝗖𝗼̂𝗺𝗲",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0SM6Mm8kco4bstfEiUYzCTaMED8VQaBPq6L6Qr8jNRgqFNajTJDT5Di1ScbQniz9Pl",
+      "published_at": "2026-12-17T16:57:27+00:00",
+      "updated_at": "2026-12-17T16:57:27+00:00",
+      "description": "🎿 𝗕𝗶𝗹𝗹𝗲𝘁𝘀 𝗱𝗲 𝘀𝗸𝗶 𝗮̀ 𝘁𝗮𝗿𝗶𝗳 𝗽𝗿𝗲́𝗳𝗲́𝗿𝗲𝗻𝘁𝗶𝗲𝗹 | 𝗩𝗮𝗹 𝗦𝗮𝗶𝗻𝘁-𝗖𝗼̂𝗺𝗲\n\nLa Ville de Lavaltrie vous propose des billets de ski et de planche à neige à tarif préférentiel pour la saison 2026-2027! 🏂❄️\n\n▪️ 79,97 $ + taxes par billet\n▪️ Pour les personnes ",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/933079606_1198841749395298_9001298803315950547_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zNVT6AN_Km4Q7kNvwEY72c7&_nc_oc=AdpAa2z1S1wsSB31t9qJpiw3X25mkHAME3Gn86DkwtZvi9eh2cCv_dEVWf-QVPGv2TM&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=VO4QQT-qKUz64LYjc8HLSw&_nc_ss=7f389&oh=00_AQX4HoE_wieiqBaPWHwXUsTA8y1RC52oguHLX92CGe1J1A&oe=6B29E4F9",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100064792208382:1690362233133501",
+      "title": "Up to 85% off expansions in the LOTRO Market:​",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02RKuAp4ncBqFwcu77PRQCDwi2BE3Q4zxGZqhdHuaFEgbi3vRwHZ773fwSvkVqYa39l",
+      "published_at": "2026-12-17T16:45:37+00:00",
+      "updated_at": "2026-12-17T16:45:37+00:00",
+      "description": "Up to 85% off expansions in the LOTRO Market:​\n10% off Wolves of Mordor\n85% off Mordor and Before the Shadow\n70% off Minas Morgul and War of Three Peaks\n60% off Legacy of Morgoth\n50% off Corsairs of Umbar and Fate of Gundabad\n20% off Kingdo",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/941123262_1880568069638554_8942636334993146503_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r8zHLOomDhMQ7kNvwG-N-vO&_nc_oc=Adq6vNXOEIgqh0VFTxcrBhk6UQnoH-HWXwpqNwRk4r9TNcwimrowfXKltj58Bz09U0U&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=Ej9BT8UNYdBmBSHMI6uMJw&_nc_ss=7f389&oh=00_AQUxy54qHPsrks3s5x7s8TTquHE3lIObsdjTDC674eIHjg&oe=6B2A01D5",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:eHivRhx_bjg",
+      "title": "Un nouveau revenu potentiel pour Jo Cormier",
+      "url": "https://www.youtube.com/watch?v=eHivRhx_bjg",
+      "published_at": "2026-12-17T15:40:40+00:00",
+      "updated_at": "2026-12-17T17:08:30+00:00",
+      "description": "Un nouveau revenu potentiel pour Jo Cormier",
+      "image_url": "https://i2.ytimg.com/vi/eHivRhx_bjg/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:aezI2wC3hgA",
       "title": "Le pire investissement c’est ton char",
@@ -141,7 +189,7 @@
       "published_at": "2026-12-16T19:01:11+00:00",
       "updated_at": "2026-12-16T19:01:11+00:00",
       "description": "⚔️ Two beliefs. One realm of memory.\n\n🌖 The Order of the Moonless Night believes the Unformed is a place of redemption, where lost spirits can face their pasts and find peace. You’ll join them in their mission.\n\n👹 But the Cult of Odran beli",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=zJp_PpfOAEYQ7kNvwHJ8bd7&_nc_oc=AdrNeX9H_33Uu__UET63N4I60_cUI0E4vNIuEijQCsnYrwZzXc2ARqEnHFxxj5WgZr4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=k7c8MR1hVBqLuW1CeZi7GQ&_nc_ss=7f389&oh=00_AQURClBkrISqxSsNuy-Vf_svjlboQnILqONDOAJXRk9rcA&oe=6B2939B7",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=zJp_PpfOAEYQ7kNvwHS7OMr&_nc_oc=AdqCuzya5skDXvzFfmLxIlfI-2Muy5op6BI-iKE2uJNlPFp9s4GQL04KNUSwc8-3RbA&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=mp1kH4QSBGZ10PKIjODp6A&_nc_ss=7f389&oh=00_AQUn19icmnGDhlX4dMZ8ehjW3g0SEXS-bcK4BNuZY0OL9Q&oe=6B29E277",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -377,11 +425,11 @@
     {
       "id": "facebook:100063889127390:1715767193896235",
       "title": "L’inflation au Canada vient de passer de 3,1% en octobre à 2,4% en novembre.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid02AbSQ1TBXGUZrXSvMA6fvrypfvVKbXPbbppDosiVGjE22spTwwzHkZ2z1ZFb2eXH7l",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid06seCo9HRbaCAZUmKRSdXrVynB6jxu7nwJdvxikTDJcEC2AqKaVtuWYmdEacqrDsWl",
       "published_at": "2026-12-14T14:39:34+00:00",
       "updated_at": "2026-12-14T14:39:34+00:00",
       "description": "L’inflation au Canada vient de passer de 3,1% en octobre à 2,4% en novembre.\n\nLa baisse des prix à la pompe explique une bonne partie du ralentissement de l’inflation. En excluant l’énergie et les aliments, l’IPC est maintenant à 1,9%.\n\nAut",
-      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/932700469_1746024936867554_3696870298788318324_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DyvKnM3g__AQ7kNvwH5Gom5&_nc_oc=Adq2m3IAgt4N2kP906TeiswoLFBvDusqWwx3NQdwx3xrGPH8MWaenVc1VkVXuOMVwtA&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=fC8ZXriWU6sUHrSalxCX0A&_nc_ss=7f389&oh=00_AQXr3NyOHjelfQuLDbKvc_y80mYEQZh_-zZXs9jsy3yU_g&oe=6B25FB5B",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/932700469_1746024936867554_3696870298788318324_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Y0I2kV3jAFQQ7kNvwGgR0B8&_nc_oc=Ado6pxh4rm1UFeLNSpttglhIubRmjmj5OWIHuqaBLQ10kt0qfN-t1va3Qj8WNFkg3KU&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=MIMR68HF6sahEBKHykW71A&_nc_ss=7f389&oh=00_AQWsWpVgMW4XbDbph92lyjhw3hLxwUMJ1J3XpCXYjnJ9Dg&oe=6B29EFDB",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
