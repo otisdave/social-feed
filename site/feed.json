@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-17T18:28:21.919410+00:00",
+  "generated_at": "2026-12-17T22:50:14.087043+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
-      "item_count": 164
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "item_count": 166
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
       "item_count": 37
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
       "item_count": 24
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
-      "item_count": 66
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "item_count": 67
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
-      "item_count": 54
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "item_count": 55
     },
     {
       "id": "traders-360",
@@ -81,17 +81,65 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T18:28:21.919410+00:00",
-      "item_count": 57
+      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "item_count": 58
     }
   ],
   "items": [
     {
+      "id": "facebook:100064655653099:1625131119652061",
+      "title": "𝗤𝘂𝗼𝗶 𝗳𝗮𝗶𝗿𝗲 𝗰𝗲 𝘄𝗲𝗲𝗸𝗲𝗻𝗱 🌲✨",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid029VYzoqDmXWeFCzBcfARGf7qnTRyEKAndy7iVcnc4WfVHEmyqhttciarCk1tx9gg1l",
+      "published_at": "2026-12-17T22:15:01+00:00",
+      "updated_at": "2026-12-17T22:15:01+00:00",
+      "description": "𝗤𝘂𝗼𝗶 𝗳𝗮𝗶𝗿𝗲 𝗰𝗲 𝘄𝗲𝗲𝗸𝗲𝗻𝗱 🌲✨\n\n𝗔𝘁𝗲𝗹𝗶𝗲𝗿 𝘀𝗽𝗲́𝗰𝗶𝗮𝗹: 𝗔𝘂 𝗰𝗼𝗲𝘂𝗿 𝗱𝘂 𝘀𝗼𝗹𝘀𝘁𝗶𝗰𝗲 ($)\n(108 salutations au soleil)\nPar Isabelle Duclos\n📍 École des Eaux-Vives\n🗓️ Dimanche, 9 h 30 à 12 h 30\nInscription requise 👉 https://www.qidigo.com/u/Ville-de-Lavaltrie/acti",
+      "image_url": null,
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:zbj2GttCUgU",
+      "title": "Le Grinch va-t-il sauver le rally de Noël en bourse? Épisode 78 de Investi sur Youtube dès",
+      "url": "https://www.youtube.com/watch?v=zbj2GttCUgU",
+      "published_at": "2026-12-17T21:44:06+00:00",
+      "updated_at": "2026-12-17T22:02:11+00:00",
+      "description": "Le Grinch va-t-il sauver le rally de Noël en bourse? Épisode 78 de Investi sur Youtube dès maintenant!",
+      "image_url": "https://i3.ytimg.com/vi/zbj2GttCUgU/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1690556376447420",
+      "title": "Accelerate Your Adventure! Get 30% off:",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0guWHcAN2x54NNUxtGfhnJfpsLoH5orZgd375ysJHZNYKAEKc9QCEy4U9GePt5KmFl",
+      "published_at": "2026-12-17T20:50:21+00:00",
+      "updated_at": "2026-12-17T20:50:21+00:00",
+      "description": "Accelerate Your Adventure! Get 30% off:\nGift of the Valar Packs\nGift of the Valar Level Boosts\nMithril Coins\nNow through December 24th! #LOTRO",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/938765227_1746642680304811_1902891698687056624_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DuN0R1tkyXwQ7kNvwFxPNIW&_nc_oc=AdrCPCLdUD04zNVnkZm6axlSubel_0fAj58eQBa2PNsVn4qh5eQs4zWeQWFfXkwslEU&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Q7NzrhOtElDgp_Ce_zjdjg&_nc_ss=7f389&oh=00_AQW178K6zA4YbcRU5VJ9ghwLBf-48l2Phycpc4_v5esUnA&oe=6B2A20FA",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:OoBc4vMBZt0",
+      "title": "Est-il trop tard pour sauver notre année? | Investi (Ép. 78)",
+      "url": "https://www.youtube.com/watch?v=OoBc4vMBZt0",
+      "published_at": "2026-12-17T20:00:31+00:00",
+      "updated_at": "2026-12-17T22:02:08+00:00",
+      "description": "Est-il trop tard pour sauver notre année en bourse?\n\nOn revient sur la correction boursière et vous présente de nouveaux segments pour analyser, comparer et évaluer des entreprises en bourse.\n\nAu menu :\n- Le rallye du père Noël aura-t-il lieu?\n- Marc se paye un abonnement à Rollins pour chasser les souris de son nouveau bureau\n- La pénurie de mémoire : un cycle comme les autres ou une occasion générationnelle?\n- Fournisseurs cachés : Fabrinet et FormFactor profitent de la croissance de l’IA.\n- DoorDash et Instacart : quand la livraison devient une business de publicité.\n- À quel prix Marc acheterait du Apple?\n- Derek vend ses actions de Shopify pour acheter du Micron\n- Cloudflare : le Visa d'Internet\n\nÉpisode enregistré le matin du mercredi 16 décembre.\n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nCELI : Pour ouvrir et cotiser à un Compte d'épargne libre d'impôt : https://www.bnc.ca/particuliers/epargne-placements/celi.html\n\nPour venir assister à l'épisode du 30 décembre : https://goodstockenbourse.com/products/episode-du-jour-de-l-an\n\n*Le contenu d’Investi est présenté à des fins éducatives et de divertissement et ne constitue pas un conseil financier.*",
+      "image_url": "https://i4.ytimg.com/vi/OoBc4vMBZt0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:dR_Q50P64FU",
-      "title": "Le mystérieux milliard d’années où les journées duraient 19 heures !",
+      "title": "Cette anomalie dans la rotation de la Terre intrigue les scientifiques",
       "url": "https://www.youtube.com/watch?v=dR_Q50P64FU",
       "published_at": "2026-12-17T17:00:01+00:00",
-      "updated_at": "2026-12-17T17:00:02+00:00",
+      "updated_at": "2026-12-17T18:39:21+00:00",
       "description": "Il y a un milliard d’années, les journées sur Terre ne duraient que 19 heures et une année comptait environ 460 jours. Mais les scientifiques ont découvert quelque chose d’encore plus étrange dans l’histoire de notre planète.\n\nPendant près d’un milliard d’années, le ralentissement de la rotation terrestre aurait été interrompu. Une mystérieuse période durant laquelle les forces exercées par la Lune et le Soleil auraient pu s’équilibrer.\n\nComment expliquer ce phénomène ? Pourquoi la Lune s’éloigne-t-elle de la Terre ? Quel rôle les marées atmosphériques et océaniques ont-elles joué dans l’évolution de notre planète ? Et si la durée de nos journées avait profondément influencé l’apparition de la vie complexe ?\n\nDes mystérieux stromatolites aux profondeurs du lac Huron, en passant par les réflecteurs laissés sur la Lune par les astronautes d’Apollo 11, partons explorer l’une des périodes les plus fascinantes de l’histoire de la Terre, le « Boring Billion ».",
       "image_url": "https://i1.ytimg.com/vi/dR_Q50P64FU/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -133,6 +181,18 @@
       "source_id": "investi-qc",
       "source_name": "Investi QC",
       "platform": "youtube"
+    },
+    {
+      "id": "facebook:100063889127390:1719406800198941",
+      "title": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid022SLoSSEEvi2eaQzSbUS97Tq4L3Dkjt5CGn5pucXMKU9b4E4M6FHeW4dENwM8B9SGl",
+      "published_at": "2026-12-17T15:20:55+00:00",
+      "updated_at": "2026-12-17T15:20:55+00:00",
+      "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ajk5CSPjJj8Q7kNvwFeh4r2&_nc_oc=Adoczcg64X0SXduOBBxZWs_heNFh1lkT8xEMR7xBe47uPnhvzNHKaTPDpEQZoChiwL0&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=CI0EUTa1j0u8gg30eC3YhQ&_nc_ss=7f389&oh=00_AQXoVEEov1b09AFu_TROjENCMpSYRod_ud3_IS5oOWJP7Q&oe=6B2A4964",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
     },
     {
       "id": "youtube:aezI2wC3hgA",
@@ -189,7 +249,7 @@
       "published_at": "2026-12-16T19:01:11+00:00",
       "updated_at": "2026-12-16T19:01:11+00:00",
       "description": "⚔️ Two beliefs. One realm of memory.\n\n🌖 The Order of the Moonless Night believes the Unformed is a place of redemption, where lost spirits can face their pasts and find peace. You’ll join them in their mission.\n\n👹 But the Cult of Odran beli",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=zJp_PpfOAEYQ7kNvwHS7OMr&_nc_oc=AdqCuzya5skDXvzFfmLxIlfI-2Muy5op6BI-iKE2uJNlPFp9s4GQL04KNUSwc8-3RbA&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=mp1kH4QSBGZ10PKIjODp6A&_nc_ss=7f389&oh=00_AQUn19icmnGDhlX4dMZ8ehjW3g0SEXS-bcK4BNuZY0OL9Q&oe=6B29E277",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=zJp_PpfOAEYQ7kNvwHhj2jl&_nc_oc=Adr82_hCg86mezUgVRA4gaweaijI6rqM7EXVxOPakqzII3JCgzKj6ZKUo1cyN8DmrMo&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=55lzeexoptAYA7ved6o4pw&_nc_ss=7f389&oh=00_AQWt3Z8jBb9P2vo8CynnpVfpplAfYMFSRK3JtresNAqRGA&oe=6B2A52F7",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
