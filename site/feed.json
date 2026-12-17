@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-17T05:57:31.807959+00:00",
+  "generated_at": "2026-12-17T13:12:53.387322+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T05:57:31.807959+00:00",
+      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T05:57:31.807959+00:00",
+      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
       "item_count": 163
     },
     {
@@ -29,9 +29,9 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
       "item_count": 41
     },
     {
@@ -39,9 +39,9 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T13:12:53.387322+00:00",
       "item_count": 37
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-17T05:57:31.807959+00:00",
       "item_count": 24
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-17T05:57:31.807959+00:00",
       "item_count": 65
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-17T05:57:31.807959+00:00",
       "item_count": 53
     },
@@ -79,8 +79,8 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-17T05:57:31.807959+00:00",
       "item_count": 57
     }
@@ -91,7 +91,7 @@
       "title": "Le pire investissement c’est ton char",
       "url": "https://www.youtube.com/watch?v=aezI2wC3hgA",
       "published_at": "2026-12-17T00:44:40+00:00",
-      "updated_at": "2026-12-17T01:03:32+00:00",
+      "updated_at": "2026-12-17T08:49:23+00:00",
       "description": "Le pire investissement c’est ton char. T’en penses quoi?",
       "image_url": "https://i2.ytimg.com/vi/aezI2wC3hgA/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +115,7 @@
       "title": "S’acheter une maison avec des jokes",
       "url": "https://www.youtube.com/watch?v=xIoSNU5nZCI",
       "published_at": "2026-12-16T20:40:02+00:00",
-      "updated_at": "2026-12-16T20:55:18+00:00",
+      "updated_at": "2026-12-17T09:06:57+00:00",
       "description": "S’acheter une maison avec des jokes",
       "image_url": "https://i1.ytimg.com/vi/xIoSNU5nZCI/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -163,7 +163,7 @@
       "title": "Jo Corm fait-il des moves impulsifs en bourse?",
       "url": "https://www.youtube.com/watch?v=c-hfJw1g6ME",
       "published_at": "2026-12-16T15:40:53+00:00",
-      "updated_at": "2026-12-16T18:00:02+00:00",
+      "updated_at": "2026-12-17T09:18:05+00:00",
       "description": "Jo Corm fait-il des moves impulsifs en bourse?",
       "image_url": "https://i4.ytimg.com/vi/c-hfJw1g6ME/hqdefault.jpg",
       "source_id": "investi-qc",
