@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-16T17:59:50.843876+00:00",
+  "generated_at": "2026-12-17T00:09:47.636907+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
-      "item_count": 161
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
+      "item_count": 162
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
       "item_count": 41
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-16T17:59:50.843876+00:00",
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
       "item_count": 37
     },
     {
@@ -49,54 +49,114 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
-      "item_count": 23
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
+      "item_count": 24
     },
     {
       "id": "lotro",
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
-      "item_count": 64
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
+      "item_count": 65
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
-      "item_count": 52
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
+      "item_count": 53
     },
     {
       "id": "traders-360",
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-16T06:35:38.759584+00:00",
-      "item_count": 55
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-17T00:09:47.636907+00:00",
+      "item_count": 56
     }
   ],
   "items": [
+    {
+      "id": "youtube:xIoSNU5nZCI",
+      "title": "S’acheter une maison avec des jokes",
+      "url": "https://www.youtube.com/watch?v=xIoSNU5nZCI",
+      "published_at": "2026-12-16T20:40:02+00:00",
+      "updated_at": "2026-12-16T20:55:18+00:00",
+      "description": "S’acheter une maison avec des jokes",
+      "image_url": "https://i1.ytimg.com/vi/xIoSNU5nZCI/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1623951939769979",
+      "title": "🎄 𝗘𝗻𝘃𝗶𝗲 𝗱𝗲 𝘃𝗼𝘂𝘀 𝗺𝗲𝘁𝘁𝗿𝗲 𝗱𝗮𝗻𝘀 𝗹’𝗮𝗺𝗯𝗶𝗮𝗻𝗰𝗲 𝗱𝗲𝘀 𝗙𝗲̂𝘁𝗲𝘀? Rendez-vous ce soir, dès 18 h 45, à la Place du 350e pour chanter vos",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid09GEG96QKrjgw5z6f8iDUDwDKJHJBE13aHyTVe1jfqJCwckmHWqmLLWXFW5857hwPl",
+      "published_at": "2026-12-16T19:45:04+00:00",
+      "updated_at": "2026-12-16T19:45:04+00:00",
+      "description": "🎄 𝗘𝗻𝘃𝗶𝗲 𝗱𝗲 𝘃𝗼𝘂𝘀 𝗺𝗲𝘁𝘁𝗿𝗲 𝗱𝗮𝗻𝘀 𝗹’𝗮𝗺𝗯𝗶𝗮𝗻𝗰𝗲 𝗱𝗲𝘀 𝗙𝗲̂𝘁𝗲𝘀? Rendez-vous ce soir, dès 18 h 45, à la Place du 350e pour chanter vos classiques de Noël préférés en compagnie de l’équipe de La Chasse-galerie 🎶",
+      "image_url": null,
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100069958479615:1476329391375663",
+      "title": "⚔️ Two beliefs. One realm of memory.",
+      "url": "https://www.facebook.com/reel/30157224923874881/",
+      "published_at": "2026-12-16T19:01:11+00:00",
+      "updated_at": "2026-12-16T19:01:11+00:00",
+      "description": "⚔️ Two beliefs. One realm of memory.\n\n🌖 The Order of the Moonless Night believes the Unformed is a place of redemption, where lost spirits can face their pasts and find peace. You’ll join them in their mission.\n\n👹 But the Cult of Odran beli",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=zJp_PpfOAEYQ7kNvwGKqUik&_nc_oc=AdooDoyayflllM1pv2mLsti94FxDjkUpwfeQGvimlaWziPJIk6cadsi5K8F3gA3fOww&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=DHtaDxeERVwnNu8eL5cstw&_nc_ss=7f389&oh=00_AQVx8idFhuCdNw2ZbkWTkZY_Rm2NcCfQ184TbhSK-YgBUA&oe=6B290177",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100064792208382:1689138996589158",
+      "title": "Angmar and Mordor now have a level cap of 130! Get more information on raid and instance timing on LOTRO.com: https://ww",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0SG4xiaPtFffMu4XB9XGM3ku2MgbZagk5rJHjCjjU3PrzW5XPq8C2S9LK5LZ7U6Mpl",
+      "published_at": "2026-12-16T17:53:14+00:00",
+      "updated_at": "2026-12-16T17:53:14+00:00",
+      "description": "Angmar and Mordor now have a level cap of 130! Get more information on raid and instance timing on LOTRO.com: https://www.lotro.com/news/lotro-angmar-mordor-130-en #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:c-hfJw1g6ME",
       "title": "Jo Corm fait-il des moves impulsifs en bourse?",
       "url": "https://www.youtube.com/watch?v=c-hfJw1g6ME",
       "published_at": "2026-12-16T15:40:53+00:00",
-      "updated_at": "2026-12-16T17:35:35+00:00",
+      "updated_at": "2026-12-16T18:00:02+00:00",
       "description": "Jo Corm fait-il des moves impulsifs en bourse?",
       "image_url": "https://i4.ytimg.com/vi/c-hfJw1g6ME/hqdefault.jpg",
       "source_id": "investi-qc",
       "source_name": "Investi QC",
       "platform": "youtube"
+    },
+    {
+      "id": "facebook:100063889127390:1718229236983364",
+      "title": "On est rendu au point où le gouvernement du Canada nous recommande de garder du cash à la maison pour se préparer aux cy",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0adwkpFDCZoHPc65G1coTvvqU65yZFDPhBbdxkQdGVdHPvD9GXtCrL7aWbyD2wfjnl",
+      "published_at": "2026-12-16T15:08:44+00:00",
+      "updated_at": "2026-12-16T15:08:44+00:00",
+      "description": "On est rendu au point où le gouvernement du Canada nous recommande de garder du cash à la maison pour se préparer aux cyberattaques.\n\nSelon La Presse, Ottawa suggère d’avoir assez d’argent comptant pour couvrir les dépenses essentielles si ",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/930345025_1928464685251880_8333441290861263043_n.png?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=p180x540&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=R6aHyyvqw7QQ7kNvwGkkDME&_nc_oc=AdrBr0pexOBNPceCJA3_JUPwBC-umd8HhNTlSV-uLOgX7NXJ8SxIz84uxTGGZ0ybSyY&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=2F9AV7FTGTBfqChSF392HQ&_nc_ss=7f389&oh=00_AQXOO3GNFSsPY9T1e-VA-OCAXAVJmqbD1P00krVCr2TIaQ&oe=6B291271",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
     },
     {
       "id": "facebook:100063889127390:1717538237052464",
@@ -427,7 +487,7 @@
       "title": "Un entraînement quasi-militaire pour devenir trader",
       "url": "https://www.youtube.com/watch?v=8TNVJkfv5mg",
       "published_at": "2026-12-13T00:42:12+00:00",
-      "updated_at": "2026-12-14T08:05:29+00:00",
+      "updated_at": "2026-12-15T21:54:03+00:00",
       "description": "Un entraînement quasi-militaire pour devenir trader",
       "image_url": "https://i1.ytimg.com/vi/8TNVJkfv5mg/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -439,7 +499,7 @@
       "title": "Se péter la gueule en démo 🧠",
       "url": "https://www.youtube.com/watch?v=cJzmnq7eXY0",
       "published_at": "2026-12-12T20:41:45+00:00",
-      "updated_at": "2026-12-14T07:26:04+00:00",
+      "updated_at": "2026-12-15T21:51:59+00:00",
       "description": "Se péter la gueule en démo 🧠",
       "image_url": "https://i4.ytimg.com/vi/cJzmnq7eXY0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -451,7 +511,7 @@
       "title": "Les options et le forex s’attirent comme des aimants",
       "url": "https://www.youtube.com/watch?v=yGpIFrPrHIw",
       "published_at": "2026-12-12T16:44:47+00:00",
-      "updated_at": "2026-12-14T08:47:47+00:00",
+      "updated_at": "2026-12-15T21:55:23+00:00",
       "description": "Les options et le forex s’attirent comme des aimants",
       "image_url": "https://i2.ytimg.com/vi/yGpIFrPrHIw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -475,7 +535,7 @@
       "title": "La NASA vient de photographier 300 millions d'étoiles d'un coup !",
       "url": "https://www.youtube.com/watch?v=tTBcs254KZE",
       "published_at": "2026-12-12T14:46:00+00:00",
-      "updated_at": "2026-12-14T06:44:47+00:00",
+      "updated_at": "2026-12-15T21:51:18+00:00",
       "description": "Ce petit point est un soleil, au cœur de la Voie lactée. Et sur cette seule image du télescope spatial Roman de la NASA, il y en a 300 millions 🤯 10 milliards de pixels : il faudrait plus de 1 000 écrans 4K pour l'afficher en entier. Dès janvier, Roman va rephotographier cette zone toutes les 12 minutes pour traquer les exoplanètes : la NASA espère en trouver 100 000, soit 15 fois plus que tout ce qu'on connaît aujourd'hui. Tu penses qu'on y trouvera une autre Terre ? 👇\n\n#shorts #espace #astronomie #voielactee #nasa #telescoperoman #exoplanetes",
       "image_url": "https://i1.ytimg.com/vi/tTBcs254KZE/hqdefault.jpg",
       "source_id": "hugo-lisoir",
