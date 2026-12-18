@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-17T22:50:14.087043+00:00",
+  "generated_at": "2026-12-18T02:23:40.976392+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
-      "item_count": 166
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
+      "item_count": 167
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
       "item_count": 37
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
       "item_count": 24
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
-      "item_count": 67
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
+      "item_count": 68
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
       "item_count": 55
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-17T22:50:14.087043+00:00",
+      "last_success_at": "2026-12-18T02:23:40.976392+00:00",
       "item_count": 58
     }
   ],
   "items": [
+    {
+      "id": "youtube:U363R-TWyiE",
+      "title": "Ça ou Ça : un conseiller fan ou du rendement ?",
+      "url": "https://www.youtube.com/watch?v=U363R-TWyiE",
+      "published_at": "2026-12-18T01:42:41+00:00",
+      "updated_at": "2026-12-18T02:02:42+00:00",
+      "description": "Ça ou Ça : un conseiller fan ou du rendement ?",
+      "image_url": "https://i2.ytimg.com/vi/U363R-TWyiE/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064655653099:1625131119652061",
       "title": "𝗤𝘂𝗼𝗶 𝗳𝗮𝗶𝗿𝗲 𝗰𝗲 𝘄𝗲𝗲𝗸𝗲𝗻𝗱 🌲✨",
@@ -133,6 +145,18 @@
       "source_id": "investi-qc",
       "source_name": "Investi QC",
       "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1690519426451115",
+      "title": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02hk1KUBj6ewC15o5yh8EYEXQaDFGaScoJCVJd5L6FtKvYS6WBSZ6sLn6ohVdDiPFl",
+      "published_at": "2026-12-17T19:50:21+00:00",
+      "updated_at": "2026-12-17T19:50:21+00:00",
+      "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nNow through February 24th! Learn more about this coffer on https://ow.ly/esLv510hi6O: https://ow.ly/ByYG510hi6L #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
     },
     {
       "id": "youtube:dR_Q50P64FU",
@@ -189,7 +213,7 @@
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ajk5CSPjJj8Q7kNvwFeh4r2&_nc_oc=Adoczcg64X0SXduOBBxZWs_heNFh1lkT8xEMR7xBe47uPnhvzNHKaTPDpEQZoChiwL0&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=CI0EUTa1j0u8gg30eC3YhQ&_nc_ss=7f389&oh=00_AQXoVEEov1b09AFu_TROjENCMpSYRod_ud3_IS5oOWJP7Q&oe=6B2A4964",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwE4avuY&_nc_oc=Adr53lnk8CPcHVH8yYmNwGVLtogF3V-yq5acfusep0NKr8XsgnuEZVmVAX5R5aN4cY4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=GlFDbniPgIZlunSJC3RMmg&_nc_ss=7f389&oh=00_AQVdOepIndvNpCG_b8XF-o67S-cEdkc_FDWXuyq4Oh5w-A&oe=6B2A81A4",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -249,7 +273,7 @@
       "published_at": "2026-12-16T19:01:11+00:00",
       "updated_at": "2026-12-16T19:01:11+00:00",
       "description": "⚔️ Two beliefs. One realm of memory.\n\n🌖 The Order of the Moonless Night believes the Unformed is a place of redemption, where lost spirits can face their pasts and find peace. You’ll join them in their mission.\n\n👹 But the Cult of Odran beli",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=zJp_PpfOAEYQ7kNvwHhj2jl&_nc_oc=Adr82_hCg86mezUgVRA4gaweaijI6rqM7EXVxOPakqzII3JCgzKj6ZKUo1cyN8DmrMo&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=55lzeexoptAYA7ved6o4pw&_nc_ss=7f389&oh=00_AQWt3Z8jBb9P2vo8CynnpVfpplAfYMFSRK3JtresNAqRGA&oe=6B2A52F7",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=zJp_PpfOAEYQ7kNvwGSi2uo&_nc_oc=AdoD-069HhVRfRx-c-kz713yyCBFBE53BPD8-yqqj6ixvV8KSRLaGECQZDBACwHhxL4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=vR1NJjJsdf24CDr53WLttg&_nc_ss=7f389&oh=00_AQVJNnzy7v_8750-fxJr0YpbLg1HwvFC3ebcKG84oyl_4g&oe=6B2A52F7",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -319,8 +343,8 @@
       "title": "Si vous Voulez que 2027 soit Votre Meilleure Année, Écoutez ça",
       "url": "https://www.youtube.com/watch?v=doHdQcfRmV0",
       "published_at": "2026-12-15T23:00:11+00:00",
-      "updated_at": "2026-12-15T23:00:12+00:00",
-      "description": "Pour en apprendre plus sur le modèle de régime d’épargne d’urgence décrit par l’Institut, lisez le livre blanc sur le sujet (en anglais): https://⁠FWL-Emergency-Savings-Accounts-August-2025.pdf⁠\n\nPour en apprendre plus sur l’Institut national de la paie, visitez le ⁠https://paie.ca/⁠\n\nIl vous reste quelques jours pour prendre des décisions financières qui pourraient vous faire économiser des milliers de dollars en impôts. Dans cet épisode, je vous explique comment optimiser votre CELI et votre CELIAPP, transformer vos pertes boursières en économies d'impôt et faire l'autopsie de vos finances personnelles. Si vous voulez que 2027 soit votre meilleure année financièrement, voici ce que vous devriez faire avant le 1er janvier.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:28 CÉLI\n02:57 Commanditaire\n03:56 Perte en capital\n06:18 CÉLIAPP\n08:48 Valeur nette et dépenses\n12:06 Conclusion",
+      "updated_at": "2026-12-18T01:19:30+00:00",
+      "description": "Pour en apprendre plus sur le modèle de régime d’épargne d’urgence décrit par l’Institut, lisez le livre blanc sur le sujet (en anglais): https://⁠FWL-Emergency-Savings-Accounts-August-2025.pdf⁠\n\nPour en apprendre plus sur l’Institut national de la paie, visitez le ⁠https://paie.ca/⁠\n\nÉp. 361\nIl vous reste quelques jours pour prendre des décisions financières qui pourraient vous faire économiser des milliers de dollars en impôts. Dans cet épisode, je vous explique comment optimiser votre CELI et votre CELIAPP, transformer vos pertes boursières en économies d'impôt et faire l'autopsie de vos finances personnelles. Si vous voulez que 2027 soit votre meilleure année financièrement, voici ce que vous devriez faire avant le 1er janvier.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:28 CÉLI\n02:57 Commanditaire\n03:56 Perte en capital\n06:18 CÉLIAPP\n08:48 Valeur nette et dépenses\n12:06 Conclusion",
       "image_url": "https://i1.ytimg.com/vi/doHdQcfRmV0/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
       "source_name": "Alex Demers — Finance 360",
@@ -511,7 +535,7 @@
       "title": "Jo Cormier a pris son hypothèque à taux variable",
       "url": "https://www.youtube.com/watch?v=pzu5Q5iff28",
       "published_at": "2026-12-14T00:46:10+00:00",
-      "updated_at": "2026-12-14T08:01:06+00:00",
+      "updated_at": "2026-12-16T22:06:18+00:00",
       "description": "Jo Cormier a pris son hypothèque à taux variable",
       "image_url": "https://i1.ytimg.com/vi/pzu5Q5iff28/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -523,7 +547,7 @@
       "title": "Mon objectif a toujours été d'atteindre une valeur nette de 10 millions à l'âge de 45 ans",
       "url": "https://www.youtube.com/watch?v=Ef4HqFGjfVc",
       "published_at": "2026-12-14T00:00:47+00:00",
-      "updated_at": "2026-12-14T09:13:02+00:00",
+      "updated_at": "2026-12-16T22:09:04+00:00",
       "description": "Depuis des années, je prends la majorité de mes décisions en fonction de cet objectif. \n\nMais le décès de ma mère, quelques jours avant son 60e anniversaire, m'amène à remettre en question mon style de vie axé sur l'accumulation de richesse.\n\nJe n'ai pas perdu mon ambition mais je commence à réfléchir au prix que je suis prêt à payer pour atteindre mes objectifs financiers.",
       "image_url": "https://i2.ytimg.com/vi/Ef4HqFGjfVc/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -559,7 +583,7 @@
       "title": "Jo Cormier fait ses propres placements et il aime les FNB",
       "url": "https://www.youtube.com/watch?v=Ef37uJCSvgE",
       "published_at": "2026-12-13T20:41:30+00:00",
-      "updated_at": "2026-12-14T08:25:57+00:00",
+      "updated_at": "2026-12-16T22:09:04+00:00",
       "description": "Jo Cormier fait ses propres placements et il aime les FNB",
       "image_url": "https://i2.ytimg.com/vi/Ef37uJCSvgE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -595,7 +619,7 @@
       "title": "Quand ça devient plate c’est bon signe",
       "url": "https://www.youtube.com/watch?v=1SNaTzrjfW0",
       "published_at": "2026-12-13T15:38:47+00:00",
-      "updated_at": "2026-12-14T08:42:49+00:00",
+      "updated_at": "2026-12-16T22:06:52+00:00",
       "description": "Quand ça devient plate c’est bon signe",
       "image_url": "https://i2.ytimg.com/vi/1SNaTzrjfW0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -2779,7 +2803,7 @@
       "title": "J’ai plus du 1/3 de mon portefeuille qui est déjà exposé au trade sur l'IA",
       "url": "https://www.youtube.com/watch?v=r6yExJZbMUU",
       "published_at": "2026-11-15T22:27:54+00:00",
-      "updated_at": "2026-11-30T15:28:30+00:00",
+      "updated_at": "2026-12-16T16:03:35+00:00",
       "description": "Avec plus du tiers de mon portefeuille qui est déjà exposé au trade sur l'IA, je ne compte pas grossir davantage mon exposition.\n\nMême après la récente chute du Nasdaq, je ne vois pas d'entreprises sous-évaluées par le marché dans le secteur de la tech.",
       "image_url": "https://i3.ytimg.com/vi/r6yExJZbMUU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
