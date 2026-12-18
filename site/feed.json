@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-18T09:41:29.480526+00:00",
+  "generated_at": "2026-12-18T16:17:02.380670+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
       "item_count": 167
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
       "item_count": 37
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
       "item_count": 24
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
-      "item_count": 68
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
+      "item_count": 69
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
-      "item_count": 55
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
+      "item_count": 56
     },
     {
       "id": "traders-360",
@@ -81,11 +81,35 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T09:41:29.480526+00:00",
+      "last_success_at": "2026-12-18T16:17:02.380670+00:00",
       "item_count": 58
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1691548349681556",
+      "title": "The Curator is back for a limited time!",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02f1kRHjEaBkqUJbNKGoL61JFcPQEB6gjNksychoTTFXn9wjSMpQEA32e3v8rLiEDYl",
+      "published_at": "2026-12-18T14:40:23+00:00",
+      "updated_at": "2026-12-18T14:40:23+00:00",
+      "description": "The Curator is back for a limited time!\nThe Curator is available in-game through December 31st. #LOTRO",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/935259084_1046699534416725_875307126859343169_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C7i3_zxr5QYQ7kNvwE1VcVV&_nc_oc=Ado3AWsTyp3VNANQfqZ-FJabqQ3AnQZQ8RUrDfKwKwy59_STXNIu-Vr_y4HEY34KJ0w&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=w9WHD-uIT1ccDsqLaghr1A&_nc_ss=7f389&oh=00_AQV62YzT9ZJDMTKLVATqbeEWDs2TyUG92fDZ71XTV9OA4Q&oe=6B2B30E0",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100064655653099:1625669566264883",
+      "title": "🤝 𝗗𝗲𝘂𝘅 𝗽𝗮𝗿𝘁𝗲𝗻𝗮𝗶𝗿𝗲𝘀, 𝘂𝗻𝗲 𝗺𝗲̂𝗺𝗲 𝘃𝗶𝘀𝗶𝗼𝗻 𝗽𝗼𝘂𝗿 𝗹𝗲 𝗱𝗲́𝘃𝗲𝗹𝗼𝗽𝗽𝗲𝗺𝗲𝗻𝘁 𝗲́𝗰𝗼𝗻𝗼𝗺𝗶𝗾𝘂𝗲 𝗱𝗲 𝗟𝗮𝘃𝗮𝗹𝘁𝗿𝗶𝗲!",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02oAjknFMP7ahDeM1GgCSoDZhRGPM2UvpYyhM85gr1KNFtGYZW94ApRXP5DMfg9GPPl",
+      "published_at": "2026-12-18T11:18:01+00:00",
+      "updated_at": "2026-12-18T11:18:01+00:00",
+      "description": "🤝 𝗗𝗲𝘂𝘅 𝗽𝗮𝗿𝘁𝗲𝗻𝗮𝗶𝗿𝗲𝘀, 𝘂𝗻𝗲 𝗺𝗲̂𝗺𝗲 𝘃𝗶𝘀𝗶𝗼𝗻 𝗽𝗼𝘂𝗿 𝗹𝗲 𝗱𝗲́𝘃𝗲𝗹𝗼𝗽𝗽𝗲𝗺𝗲𝗻𝘁 𝗲́𝗰𝗼𝗻𝗼𝗺𝗶𝗾𝘂𝗲 𝗱𝗲 𝗟𝗮𝘃𝗮𝗹𝘁𝗿𝗶𝗲!\n\nLa Ville de Lavaltrie et le Regroupement des gens d'affaires de Lavaltrie ont officialisé leur partenariat pour les cinq prochaines années, en signant l’",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/934326332_1848866743034322_7853769961777129719_n.png?stp=dst-jpg_tt6&cstp=mx2048x1669&ctp=s640x640&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6w4pFmMKjrQQ7kNvwGNEN-p&_nc_oc=AdoXgoTnO0oKHNGSFWgEYGbojDiVnfnvfsMJTH-kqZIvhwj_D94gGIxfuPCltaQGS6M&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=YBSm3FtKS3_GMG0ua3lrvQ&_nc_ss=7f389&oh=00_AQWNsQROxBkmlSf-9Mol0qhdz4OZZmAN4UoNHLX32Tkskg&oe=6B2B2214",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:U363R-TWyiE",
       "title": "Ça ou Ça : un conseiller fan ou du rendement ?",
@@ -213,7 +237,7 @@
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwHcgDLp&_nc_oc=AdqAo1GW8pjTsAjiikVljJj8J5Ky9Aroz3DUO3TW4dQ-RBKDImgLocWyUMPLy5VEFI4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=5tgIqpgGLSHdn0MxR5c7FA&_nc_ss=7f389&oh=00_AQUL5H8bq0Quqg2_gAYbLg7HDu3O_ymxRFsNvSgVT-pw9g&oe=6B2AB9E4",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwEwNIG8&_nc_oc=AdpBLMwnezTBZ4cIRDSpQ_4IQk-JXOMS9MBNJu2xox-GthSIFN2tLWyVw4b6HT-qw0U&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=8AbJu6fvHVCmuXvpiL07ag&_nc_ss=7f389&oh=00_AQW1aaY93ou3O6lrkUAHTvKkYH6FzMUn4FJMNAwV5taaSQ&oe=6B2B2A64",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -273,7 +297,7 @@
       "published_at": "2026-12-16T19:01:11+00:00",
       "updated_at": "2026-12-16T19:01:11+00:00",
       "description": "⚔️ Two beliefs. One realm of memory.\n\n🌖 The Order of the Moonless Night believes the Unformed is a place of redemption, where lost spirits can face their pasts and find peace. You’ll join them in their mission.\n\n👹 But the Cult of Odran beli",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=rbqhWzemzPEQ7kNvwEYUyXY&_nc_oc=AdpzaOuDDNcgN3HwaVvteqy9LsUNzaP_zT_1uy3y1pIi8OTYcx-IGJLForrQN6Ud5xc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=F5NzBksfrywXcDUyDpujLA&_nc_ss=7f389&oh=00_AQW-x2pp9U9LQ7lh-NafVwd1WTlfFgM0-KKeqayfTNVrWQ&oe=6B2AC377",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/952520955_1697743331761453_430521720211045252_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=rbqhWzemzPEQ7kNvwHLEBhE&_nc_oc=Adp5WEBcGdiw7K4_LmmQpnpchbwY4u5a3-wfBSco4vNDtDvrLas2nRPhVgLhoWhCKTE&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=ufqPAuiLQzJ-XInJet4vVg&_nc_ss=7f389&oh=00_AQVAbNV4nIROnmYyLbwc3IHQl3dn02IHBQDRlrbvlNgc1Q&oe=6B2B33F7",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
