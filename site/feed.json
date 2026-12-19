@@ -2,15 +2,15 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-19T00:33:11.291032+00:00",
+  "generated_at": "2026-12-19T06:17:21.786518+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-19T00:33:11.291032+00:00",
       "item_count": 53
     },
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
+      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
       "item_count": 169
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
+      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
       "item_count": 42
     },
     {
@@ -39,8 +39,8 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-19T00:33:11.291032+00:00",
       "item_count": 37
     },
@@ -49,9 +49,9 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
       "item_count": 25
     },
     {
@@ -59,9 +59,9 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
       "item_count": 70
     },
     {
@@ -69,9 +69,9 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
       "item_count": 57
     },
     {
@@ -79,9 +79,9 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
       "item_count": 58
     }
   ],
@@ -101,7 +101,7 @@
     {
       "id": "facebook:100064792208382:1691813969654994",
       "title": "Geek Girly Talk is a LOTRO content creator who delves into Tolkien's festive side and Yuletide in a new video! https://w",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid0VdSsRcttnTG98dRbXjihHrqcKuAFDGtZGsPbvbgT2jktU1Xzxt6FbjSLdNP7Ybdzl",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02ZUtacHpidreE9enRBjngiJrw9vxSonXbna7cJ3VkxergJXxrTyibqJRJoz2qqU5El",
       "published_at": "2026-12-18T19:30:49+00:00",
       "updated_at": "2026-12-18T19:30:49+00:00",
       "description": "Geek Girly Talk is a LOTRO content creator who delves into Tolkien's festive side and Yuletide in a new video! https://www.youtube.com/watch?v=zONBICoGeQs #LOTRO",
@@ -117,7 +117,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=UZukLmQQY_YQ7kNvwHL2m6u&_nc_oc=AdqVoHF2fHwnSrUlxxtm8pEhr9Ps668EZ6OQ7yThG3AFfdZF7XJUQQa244Z2xMBnIKo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=psUVKPSo6dqOyggknA9-hg&_nc_ss=7f389&oh=00_AQXN131i_4U9Yn-iHuD7EfWTnVW12vezsqjy2zwuEXBA9w&oe=6B2B871C",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=UZukLmQQY_YQ7kNvwEDFs2L&_nc_oc=Ado_qsu8luFt4Aqzmt3i2N0W11wmarve6GUYHCvMAL_SHI6qpclOlZsuepVgIPHkxmI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=qUU0yTF9Hv5XLd_J687SFA&_nc_ss=7f389&oh=00_AQXhZMCKygsPFsI1JD3aSRHlZJ73TGitDReFiCOR4UwmXw&oe=6B2BF79C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -125,11 +125,11 @@
     {
       "id": "facebook:100064655653099:1618180330347140",
       "title": "𝐇𝐨𝐫𝐚𝐢𝐫𝐞 𝐝𝐮 𝐭𝐞𝐦𝐩𝐬 𝐝𝐞𝐬 𝐅𝐞̂𝐭𝐞𝐬 🎅",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02D3CJ4h2VVJfRaNbQRez84vhtW3epqWE2grxHUhcetW3LWqertCMrvdUs2UPUsLw2l",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid09VZ79XQ8e9dDEgg9Jp52egEJa6WMTRDAzbTuc6S57i6QuahRqCkVKseMWw2mAL5vl",
       "published_at": "2026-12-18T16:55:01+00:00",
       "updated_at": "2026-12-18T16:55:01+00:00",
       "description": "𝐇𝐨𝐫𝐚𝐢𝐫𝐞 𝐝𝐮 𝐭𝐞𝐦𝐩𝐬 𝐝𝐞𝐬 𝐅𝐞̂𝐭𝐞𝐬 🎅\n\nÀ l’occasion de la période des Fêtes, les bureaux administratifs seront fermés du jeudi 24 décembre 2026 au vendredi 1er janvier 2027 inclusivement. L’équipe sera de retour le lundi 4 janvier 2027, selon l’hor",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/938038186_2694957894352458_5791487872432658011_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lpXhMQHSL3sQ7kNvwFd8y5D&_nc_oc=Adq8t0bHJJPQpFg8FXcUPagVKV88_MlLycdUw2pKaf1sp_exzQvYgd3dkToSPXSpnuI&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=nvB2Db-n9PYsUFcfgucz0g&_nc_ss=7f389&oh=00_AQUS5Tj19rpwh4S_IOee-MWzygQ_cVQuB7oWY54Kar8y-g&oe=6B2B62C7",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/938038186_2694957894352458_5791487872432658011_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lpXhMQHSL3sQ7kNvwELIMpg&_nc_oc=AdqS0ohZiaNzANQPjDNyP-kyqAv5F8Pb6pK-JQ8xynjg2in7dEHKix5qIybS2lZBA0Q&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=4r7XcsdSO4Ka1IF90B8Ulw&_nc_ss=7f389&oh=00_AQWGl_aPI3nyjYey6Sy-q_Xh-bEJlf8CCh-vrXpoRKIXpw&oe=6B2C0B87",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -139,7 +139,7 @@
       "title": "La routine de trading de Jo Corm vs celle de Marc",
       "url": "https://www.youtube.com/watch?v=n_ldei7Pmso",
       "published_at": "2026-12-18T16:43:27+00:00",
-      "updated_at": "2026-12-18T19:45:16+00:00",
+      "updated_at": "2026-12-19T06:16:38+00:00",
       "description": "La routine de trading de Jo Corm vs celle de Marc",
       "image_url": "https://i3.ytimg.com/vi/n_ldei7Pmso/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -293,11 +293,11 @@
     {
       "id": "facebook:100063889127390:1719406800198941",
       "title": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid036HnWd7A4n6p5Gt6BGAg7LFMCLQNwuGviiyMyzKisKSth7fsArPD1goGTu3asBUvEl",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid022k9KhwXhw1KVGCTPgMt8wQegE85dHwDTsTPcFfX5CtZ9NxbeybG1uiSHsPghB5iDl",
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwFvc_14&_nc_oc=Adr6I1JRilWk1_mBycPql7mbVkNzOiMa2jwWYKPI8SwChDdSWSmXupwtsazUX0CggfQ&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=BOn-u7MMmQlLVSZNve01Lg&_nc_ss=7f389&oh=00_AQWd87Sxy_VGU-VHK-OEuwUvSfwFHXOXNPAKFCSWigLh6g&oe=6B2B62A4",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwE-rV33&_nc_oc=AdopQmYQibHAqx87NoI44-vQYfz_STDdIfF1TMAeJ7X5M2SrvqUX6Rlx0acOls13_ZU&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=WFAVm7ArdlEMJ2tQVlLNZA&_nc_ss=7f389&oh=00_AQXgpVf27t2nQzsRTbX5kq6O5WqXpRdgwMX8bzhGc71cwQ&oe=6B2C0B64",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
