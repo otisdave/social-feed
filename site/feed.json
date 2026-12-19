@@ -2,16 +2,16 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-19T06:17:21.786518+00:00",
+  "generated_at": "2026-12-19T12:32:50.472508+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 169
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 42
     },
     {
@@ -39,9 +39,9 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 37
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 25
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 70
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 57
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T06:17:21.786518+00:00",
+      "last_success_at": "2026-12-19T12:32:50.472508+00:00",
       "item_count": 58
     }
   ],
@@ -91,7 +91,7 @@
       "title": "Mcdo ou Tim, en tournée?",
       "url": "https://www.youtube.com/watch?v=BXo_-bByPk4",
       "published_at": "2026-12-18T20:39:52+00:00",
-      "updated_at": "2026-12-18T20:57:46+00:00",
+      "updated_at": "2026-12-19T06:27:02+00:00",
       "description": "Mcdo ou Tim, en tournée?",
       "image_url": "https://i3.ytimg.com/vi/BXo_-bByPk4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -117,7 +117,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=UZukLmQQY_YQ7kNvwEDFs2L&_nc_oc=Ado_qsu8luFt4Aqzmt3i2N0W11wmarve6GUYHCvMAL_SHI6qpclOlZsuepVgIPHkxmI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=qUU0yTF9Hv5XLd_J687SFA&_nc_ss=7f389&oh=00_AQXhZMCKygsPFsI1JD3aSRHlZJ73TGitDReFiCOR4UwmXw&oe=6B2BF79C",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=UZukLmQQY_YQ7kNvwHF7mWv&_nc_oc=AdrpT763vAVHGzPRNgVohWv_D5Jnb4yNWJyk5YiE5NLynI8F0aZES5MGMmwnKFGDTOQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=NyKT2sRDt-HhcC3EMu3_CA&_nc_ss=7f389&oh=00_AQUF0Pt4F_q5vnVwMxSq55Dh2T9cTGyFx71BDqtiGrx9_Q&oe=6B2C681C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -129,7 +129,7 @@
       "published_at": "2026-12-18T16:55:01+00:00",
       "updated_at": "2026-12-18T16:55:01+00:00",
       "description": "𝐇𝐨𝐫𝐚𝐢𝐫𝐞 𝐝𝐮 𝐭𝐞𝐦𝐩𝐬 𝐝𝐞𝐬 𝐅𝐞̂𝐭𝐞𝐬 🎅\n\nÀ l’occasion de la période des Fêtes, les bureaux administratifs seront fermés du jeudi 24 décembre 2026 au vendredi 1er janvier 2027 inclusivement. L’équipe sera de retour le lundi 4 janvier 2027, selon l’hor",
-      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/938038186_2694957894352458_5791487872432658011_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lpXhMQHSL3sQ7kNvwELIMpg&_nc_oc=AdqS0ohZiaNzANQPjDNyP-kyqAv5F8Pb6pK-JQ8xynjg2in7dEHKix5qIybS2lZBA0Q&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=4r7XcsdSO4Ka1IF90B8Ulw&_nc_ss=7f389&oh=00_AQWGl_aPI3nyjYey6Sy-q_Xh-bEJlf8CCh-vrXpoRKIXpw&oe=6B2C0B87",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/938038186_2694957894352458_5791487872432658011_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lpXhMQHSL3sQ7kNvwEHYDB7&_nc_oc=AdoEQQcTFZeL5QjocIlhzs8pSzw394FV0hpsNulTMFUcRaV9YViLVyQUxZ0LUnyAaYE&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=4hLQPcaVUeP0zEX0vVRmqQ&_nc_ss=7f389&oh=00_AQWxl12LknkZSOf-FZ4w-HJTRb_uH8srFjAB45BbLOzmjw&oe=6B2C43C7",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -297,7 +297,7 @@
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwE-rV33&_nc_oc=AdopQmYQibHAqx87NoI44-vQYfz_STDdIfF1TMAeJ7X5M2SrvqUX6Rlx0acOls13_ZU&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=WFAVm7ArdlEMJ2tQVlLNZA&_nc_ss=7f389&oh=00_AQXgpVf27t2nQzsRTbX5kq6O5WqXpRdgwMX8bzhGc71cwQ&oe=6B2C0B64",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwF9hzci&_nc_oc=AdoGr16b7rgz4c9lrcRbyYwXm_mq0sFe4NhWhzy7fm5rKzobjTtM1sXGhMQJL7ihDaI&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=LL0p7HqasbC2Ez31TqiiuA&_nc_ss=7f389&oh=00_AQUJP05JlIGOEF9MJGfCAV86d5w6Rat6RwGNvmpgJ9mNnA&oe=6B2C43A4",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -523,7 +523,7 @@
       "title": "J'ai du plaisir à trouver des façons de gagner de l'argent et à le multiplier en bourse #podcast",
       "url": "https://www.youtube.com/watch?v=OVGdwUVe5FU",
       "published_at": "2026-12-14T23:02:43+00:00",
-      "updated_at": "2026-12-15T06:51:20+00:00",
+      "updated_at": "2026-12-17T21:32:41+00:00",
       "description": "Pour moi, l'argent, c'est un jeu. Quand je regarde mon portefeuille boursier, je vois des chiffres sur un écran, un peu comme des points dans un jeu vidéo.\n\nCertains travaillent pour se payer des choses qui leur procurent du plaisir. Dans mon cas, c'est le processus d'accumulation de richesse qui me procure du plaisir.",
       "image_url": "https://i4.ytimg.com/vi/OVGdwUVe5FU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
