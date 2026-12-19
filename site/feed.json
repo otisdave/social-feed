@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-18T20:37:54.955777+00:00",
+  "generated_at": "2026-12-19T00:33:11.291032+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
+      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
-      "item_count": 168
+      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
+      "item_count": 169
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
+      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-18T20:37:54.955777+00:00",
+      "last_success_at": "2026-12-19T00:33:11.291032+00:00",
       "item_count": 37
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-18T20:37:54.955777+00:00",
       "item_count": 25
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-18T20:37:54.955777+00:00",
       "item_count": 70
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-18T20:37:54.955777+00:00",
       "item_count": 57
     },
@@ -79,13 +79,25 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-18T20:37:54.955777+00:00",
       "item_count": 58
     }
   ],
   "items": [
+    {
+      "id": "youtube:BXo_-bByPk4",
+      "title": "Mcdo ou Tim, en tournée?",
+      "url": "https://www.youtube.com/watch?v=BXo_-bByPk4",
+      "published_at": "2026-12-18T20:39:52+00:00",
+      "updated_at": "2026-12-18T20:57:46+00:00",
+      "description": "Mcdo ou Tim, en tournée?",
+      "image_url": "https://i3.ytimg.com/vi/BXo_-bByPk4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1691813969654994",
       "title": "Geek Girly Talk is a LOTRO content creator who delves into Tolkien's festive side and Yuletide in a new video! https://w",
@@ -559,7 +571,7 @@
       "title": "unknown",
       "url": "https://www.youtube.com/watch?v=mtfOITJDIp4",
       "published_at": "2026-12-14T16:48:23+00:00",
-      "updated_at": "2026-12-15T07:06:48+00:00",
+      "updated_at": "2026-12-17T21:33:11+00:00",
       "description": "",
       "image_url": "https://i2.ytimg.com/vi/mtfOITJDIp4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -571,7 +583,7 @@
       "title": "Une sonde s'approche à 15 m d'un débris spatial 🚀 (première mondiale)",
       "url": "https://www.youtube.com/watch?v=sPTFt0wIOeU",
       "published_at": "2026-12-14T16:46:57+00:00",
-      "updated_at": "2026-12-15T07:02:03+00:00",
+      "updated_at": "2026-12-17T21:33:09+00:00",
       "description": "En 2024, la sonde japonaise ADRAS-J d'Astroscale s'est approchée à 15 mètres d'un étage de fusée H-2A abandonné en orbite depuis 2009, à 27 000 km/h. C'est une première mondiale. En 2027-2028, ADRAS-J2 devra l'attraper et le faire brûler dans l'atmosphère. Plus de 40 000 objets sont suivis en orbite, et les trois quarts sont des déchets.\n#Shorts #espace #debrisspatiaux #astroscale #ADRASJ #science",
       "image_url": "https://i4.ytimg.com/vi/sPTFt0wIOeU/hqdefault.jpg",
       "source_id": "hugo-lisoir",
@@ -2767,7 +2779,7 @@
       "title": "Les neoclouds comme CoreWeave pourraient être les premiers dominos à tomber dans le trade sur l’IA",
       "url": "https://www.youtube.com/watch?v=yK9bDhwRWTk",
       "published_at": "2026-11-16T22:59:57+00:00",
-      "updated_at": "2026-11-20T19:24:16+00:00",
+      "updated_at": "2026-12-17T16:41:45+00:00",
       "description": "Toujours emprunter davantage pour continuer à grossir, ça peut durer combien de temps?\n\nC'est ce qui m'inquiète avec les neoclouds comme CoreWeave et Nebius. \n\nQuand la croissance dépend continuellement de nouvelles dettes, je considère que le modèle devient insoutenable à long terme.\n\nLa demande pour l'IA peut continuer d'augmenter, mais il faut aussi avoir les moyens de financer cette croissance.",
       "image_url": "https://i2.ytimg.com/vi/yK9bDhwRWTk/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
