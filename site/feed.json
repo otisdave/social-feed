@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-19T21:23:34.177608+00:00",
+  "generated_at": "2026-12-20T01:01:42.616081+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
-      "item_count": 170
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "item_count": 171
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 37
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 25
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 71
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 58
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-19T21:23:34.177608+00:00",
+      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 58
     }
   ],
   "items": [
+    {
+      "id": "youtube:MAyVtlnZoX0",
+      "title": "Cheval l’investisseur n’est pas tant bullish pour 2027",
+      "url": "https://www.youtube.com/watch?v=MAyVtlnZoX0",
+      "published_at": "2026-12-19T23:42:34+00:00",
+      "updated_at": "2026-12-20T00:00:34+00:00",
+      "description": "Cheval l’investisseur n’est pas tant bullish pour 2027",
+      "image_url": "https://i2.ytimg.com/vi/MAyVtlnZoX0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1693038232865901",
       "title": "LOTRO content creator SleepyDawgTV looks at the new Patron's Coffer of Courtly Splendour, available in the LOTRO Store t",
@@ -153,7 +165,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=UZukLmQQY_YQ7kNvwH1xV1x&_nc_oc=AdrRdiKL8LTfCEQn_m5ksgKVD0Q-q6qeTBrPc-t4GBOuOaXtEr_WuhX5EN6EmdkTNvU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=wTLehI0Hnt64DFPmf3ZybQ&_nc_ss=7f389&oh=00_AQWxU-GTZB4431H78CXxpAuSTGUhLZjAngDwrqxklip0qw&oe=6B2CD89C",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=UZukLmQQY_YQ7kNvwGlCacm&_nc_oc=Adq5BSgD52XxYrNgx7sibKgbGF6--46DdI1GgmWcQ_0Hn8jCArnx3mHQPXef0yVIYQo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vbh3sqoAEHUSg4pSkU56dg&_nc_ss=7f389&oh=00_AQVn7xyOxXqOfA-rEROpv5wR7Fn4YIcr_MDC8jBzADc0AA&oe=6B2D10DC",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -333,7 +345,7 @@
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwE8_hM_&_nc_oc=AdoEOlfz9COgKJNIX492aEwiuNnyGYHaYejDUvCQ4r_m_CmC1zZC_YibEdQOnjIVJFc&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=Mj6amj9C1Ng-sDXKXt4IYQ&_nc_ss=7f389&oh=00_AQWQoahMfNFugaWGH2_91_Hct0AArnNKkG3_BENOdLt5pw&oe=6B2CB424",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwGNMszy&_nc_oc=AdrJvxcepbAWBQ8wSzNnx63gUHIJ_DXMpxTigxy58Dpq_S-XhrrOiSUfpTAmfCzWlWM&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=NX-D5PDsppyrbEdNN0_9pw&_nc_ss=7f389&oh=00_AQWF_AMQZrNLzTfQr8nMhxjuYt6s8Kvxeas8X0pWUocNMw&oe=6B2CEC64",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -487,7 +499,7 @@
       "title": "Celi ou placement direct? 🤷‍♂️",
       "url": "https://www.youtube.com/watch?v=CNrBT9MUzMQ",
       "published_at": "2026-12-15T20:41:15+00:00",
-      "updated_at": "2026-12-16T06:31:27+00:00",
+      "updated_at": "2026-12-19T01:13:17+00:00",
       "description": "Celi ou placement direct? 🤷‍♂️",
       "image_url": "https://i4.ytimg.com/vi/CNrBT9MUzMQ/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -511,7 +523,7 @@
       "title": "La NASA découvre un filament géant à la frontière du système solaire ! DNDE",
       "url": "https://www.youtube.com/watch?v=1vOUhZ5_KLM",
       "published_at": "2026-12-15T17:00:10+00:00",
-      "updated_at": "2026-12-15T17:00:10+00:00",
+      "updated_at": "2026-12-19T01:14:02+00:00",
       "description": "Dernières Nouvelles des Étoiles (DNDE) est un format hebdomadaire qui fait le tour de l’actualité spatiale. SpaceX, NASA, ESA, Chine : quels seront les prochains grands défis de l’humanité en matière de conquête et d’exploration de l’espace ?\nAu programme cette semaine : IMAP découvre un filament qui pourrait révéler de gigantesques tourbillons près de l’héliopause, la NASA prépare un étage propulsif supplémentaire pour Orion afin de simplifier les futures missions Artemis, Themis voit son premier vol de nouveau repoussé tandis que MaiaSpace décroche un contrat de 173 millions d’euros dans le cadre du European Launcher Challenge, et Hera réalise une première manœuvre autonome autour des astéroïdes Didymos et Dimorphos.\n\nSources :\nIMAP : de nouvelles structures aux confins de l’héliosphère\nhttps://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/\nArtemis : un étage propulsif supplémentaire pour Orion\nhttps://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/\nThemis : le premier vol pas avant 2026\nhttps://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/\nMaiaSpace : signature du contrat European Launcher Challenge\nhttps://www.esa.int/articles/about-us/directorates/space-transportation/first-contracts-kick-off-european-launcher-challenge\nHera : \nhttps://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai\nImages : NASA, ESA, Northrop Grumman, ArianeGroup, MaiaSpace\nMoteur 3D : Space Engine Pro",
       "image_url": "https://i2.ytimg.com/vi/1vOUhZ5_KLM/hqdefault.jpg",
       "source_id": "hugo-lisoir",
