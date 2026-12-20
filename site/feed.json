@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-20T01:01:42.616081+00:00",
+  "generated_at": "2026-12-20T06:25:57.369235+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
       "item_count": 171
     },
     {
@@ -29,8 +29,8 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-20T01:01:42.616081+00:00",
       "item_count": 42
     },
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
       "item_count": 37
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
       "item_count": 25
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
       "item_count": 71
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
       "item_count": 58
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
       "item_count": 58
     }
   ],
@@ -91,7 +91,7 @@
       "title": "Cheval l’investisseur n’est pas tant bullish pour 2027",
       "url": "https://www.youtube.com/watch?v=MAyVtlnZoX0",
       "published_at": "2026-12-19T23:42:34+00:00",
-      "updated_at": "2026-12-20T00:00:34+00:00",
+      "updated_at": "2026-12-20T01:55:57+00:00",
       "description": "Cheval l’investisseur n’est pas tant bullish pour 2027",
       "image_url": "https://i2.ytimg.com/vi/MAyVtlnZoX0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -165,7 +165,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=UZukLmQQY_YQ7kNvwGlCacm&_nc_oc=Adq5BSgD52XxYrNgx7sibKgbGF6--46DdI1GgmWcQ_0Hn8jCArnx3mHQPXef0yVIYQo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vbh3sqoAEHUSg4pSkU56dg&_nc_ss=7f389&oh=00_AQVn7xyOxXqOfA-rEROpv5wR7Fn4YIcr_MDC8jBzADc0AA&oe=6B2D10DC",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwEd1usc&_nc_oc=AdrvhqRKj0UtU6vdXml_KwiyeYJyujs8OvbpOBSFi51taKdqqKOH2NJ-BBT5RYzHiUg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=yNrpd1133K8CXuvxEK28lg&_nc_ss=7f389&oh=00_AQV_NKPupGQzc3kAgi7dNfFOna4aEW1DuNlj0NeBXjdXJA&oe=6B2D491C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -341,11 +341,11 @@
     {
       "id": "facebook:100063889127390:1719406800198941",
       "title": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid022k9KhwXhw1KVGCTPgMt8wQegE85dHwDTsTPcFfX5CtZ9NxbeybG1uiSHsPghB5iDl",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0367dWKxtKxY5w71UKm9YwX5mMuve3aXNx38CS7wQJH6UwwcQgMb4nQntXhHshJ6rhl",
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwGNMszy&_nc_oc=AdrJvxcepbAWBQ8wSzNnx63gUHIJ_DXMpxTigxy58Dpq_S-XhrrOiSUfpTAmfCzWlWM&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=NX-D5PDsppyrbEdNN0_9pw&_nc_ss=7f389&oh=00_AQWF_AMQZrNLzTfQr8nMhxjuYt6s8Kvxeas8X0pWUocNMw&oe=6B2CEC64",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwHut4QI&_nc_oc=AdoAOhf_eDr-XlaGjWZNYz6azOkrIJMkfU-R2DCKY6B8p65UDrJQ9OnNV8yuYMQURWs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=K7CdjfCkz4W1QMek5epPeA&_nc_ss=7f389&oh=00_AQUqJOnCEVj_2c5ccErynfyVrC2H6q0n5odVTcEtFF-FmA&oe=6B2D5CE4",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -535,7 +535,7 @@
       "title": "Ceux qui connaissent pas la bourse sont les premiers à donner des conseils",
       "url": "https://www.youtube.com/watch?v=ly_hmtaT-7A",
       "published_at": "2026-12-15T15:42:07+00:00",
-      "updated_at": "2026-12-16T06:46:46+00:00",
+      "updated_at": "2026-12-19T01:12:52+00:00",
       "description": "Ceux qui connaissent pas la bourse sont les premiers à donner des conseils",
       "image_url": "https://i1.ytimg.com/vi/ly_hmtaT-7A/hqdefault.jpg",
       "source_id": "investi-qc",
