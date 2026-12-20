@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-20T06:25:57.369235+00:00",
+  "generated_at": "2026-12-20T13:24:41.286561+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
       "item_count": 171
     },
     {
@@ -29,9 +29,9 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-20T01:01:42.616081+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
       "item_count": 37
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
       "item_count": 25
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
-      "item_count": 71
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
+      "item_count": 72
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
       "item_count": 58
     },
     {
@@ -81,17 +81,29 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T06:25:57.369235+00:00",
+      "last_success_at": "2026-12-20T13:24:41.286561+00:00",
       "item_count": 58
     }
   ],
   "items": [
     {
+      "id": "facebook:100064792208382:1693779692791755",
+      "title": "Good luck all walkers today! The second annual March to Mordor is a player-run and livestreamed event taking place today",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02awRGLPdP2ycKLxQkQtu2kkwTuybgFE3DpgNrBZYnEiQvSaNarynZF3o3vQ57GFMRl",
+      "published_at": "2026-12-20T12:20:15+00:00",
+      "updated_at": "2026-12-20T12:20:15+00:00",
+      "description": "Good luck all walkers today! The second annual March to Mordor is a player-run and livestreamed event taking place today on Peregrin. Read more in the LOTRO subreddit: https://www.reddit.com/r/lotro/comments/1yjsmmo/the_return_of_our_annual",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/937624973_1741967077908980_1596319227157173151_n.png?stp=dst-jpg_tt6&cstp=mx1284x1805&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sT9rAuM5jaMQ7kNvwFrguUI&_nc_oc=AdrbObRd5jIxmyvlOV2sZ4ShRpkzuKbf_eRmBgbgX9IkRHCQkm8xpdmvYHCaBoHyvX4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=AEA2KYQqaYwMCixrkA06iQ&_nc_ss=7f389&oh=00_AQV19O-FHE3RkBJJJ18TvZUYR5nja4IKpTotMNhWke1ytw&oe=6B2DA048",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
       "id": "youtube:MAyVtlnZoX0",
       "title": "Cheval l’investisseur n’est pas tant bullish pour 2027",
       "url": "https://www.youtube.com/watch?v=MAyVtlnZoX0",
       "published_at": "2026-12-19T23:42:34+00:00",
-      "updated_at": "2026-12-20T01:55:57+00:00",
+      "updated_at": "2026-12-20T07:16:54+00:00",
       "description": "Cheval l’investisseur n’est pas tant bullish pour 2027",
       "image_url": "https://i2.ytimg.com/vi/MAyVtlnZoX0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +127,7 @@
       "title": "Generac (GNRC) a un beau potentiel avec les centres de données",
       "url": "https://www.youtube.com/watch?v=bVV_-LDnj1A",
       "published_at": "2026-12-19T18:41:09+00:00",
-      "updated_at": "2026-12-19T20:25:43+00:00",
+      "updated_at": "2026-12-20T07:06:00+00:00",
       "description": "Generac (GNRC) a un beau potentiel avec les centres de données",
       "image_url": "https://i3.ytimg.com/vi/bVV_-LDnj1A/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -165,7 +177,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwEd1usc&_nc_oc=AdrvhqRKj0UtU6vdXml_KwiyeYJyujs8OvbpOBSFi51taKdqqKOH2NJ-BBT5RYzHiUg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=yNrpd1133K8CXuvxEK28lg&_nc_ss=7f389&oh=00_AQV_NKPupGQzc3kAgi7dNfFOna4aEW1DuNlj0NeBXjdXJA&oe=6B2D491C",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwEiQrpW&_nc_oc=AdotW8mU_RmVKRva_HjrLG3cpeo6K88HtsbABeF9-aioKnTTewvQD-4C5K7BgkC3-bA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=zBrPCNoyrBo3i_Gd5K4Zzw&_nc_ss=7f389&oh=00_AQV_OLxHLjyxRH4B1JWV472JZkpUzQoXA0gwzeUn1cNhSQ&oe=6B2DB99C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -345,7 +357,7 @@
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwHut4QI&_nc_oc=AdoAOhf_eDr-XlaGjWZNYz6azOkrIJMkfU-R2DCKY6B8p65UDrJQ9OnNV8yuYMQURWs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=K7CdjfCkz4W1QMek5epPeA&_nc_ss=7f389&oh=00_AQUqJOnCEVj_2c5ccErynfyVrC2H6q0n5odVTcEtFF-FmA&oe=6B2D5CE4",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwHm1yPB&_nc_oc=AdqtG3PLBImWVV9xTr94DtHktTovEqP7vmIZ9aSQdF67ZD75vqq3nT3-8cZwc46TI_o&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=S6RYQpMOvSyphcbhzHbHFw&_nc_ss=7f389&oh=00_AQWU24Hg0c0biRoPmYDNIs1828mu1tg4J6AGbjalw8YWkQ&oe=6B2D9524",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
