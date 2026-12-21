@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-20T22:27:37.235469+00:00",
+  "generated_at": "2026-12-21T02:11:39.664162+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
-      "item_count": 172
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "item_count": 173
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
       "item_count": 42
     },
     {
@@ -41,8 +41,8 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
-      "item_count": 37
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "item_count": 38
     },
     {
       "id": "guild-wars",
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
       "item_count": 25
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
       "item_count": 72
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
       "item_count": 59
     },
     {
@@ -81,11 +81,35 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-20T22:27:37.235469+00:00",
+      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
       "item_count": 58
     }
   ],
   "items": [
+    {
+      "id": "youtube:hf3_Q2FD0LY",
+      "title": "Bloom Energy (BE) offre de l’électricité sur demande aux centres de données, et sur le site.",
+      "url": "https://www.youtube.com/watch?v=hf3_Q2FD0LY",
+      "published_at": "2026-12-20T23:42:28+00:00",
+      "updated_at": "2026-12-21T00:36:59+00:00",
+      "description": "Bloom Energy (BE) offre de l’électricité sur demande aux centres de données, et sur le site.",
+      "image_url": "https://i1.ytimg.com/vi/hf3_Q2FD0LY/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:Ro6FVDqxpIw",
+      "title": "Vous aurez droit à 7,500$ en nouveaux droits de cotisation à votre CELI dès janvier 2027",
+      "url": "https://www.youtube.com/watch?v=Ro6FVDqxpIw",
+      "published_at": "2026-12-20T22:55:20+00:00",
+      "updated_at": "2026-12-21T01:47:11+00:00",
+      "description": "Dès le 1er janvier 2027, vous aurez droit à 7,500$ en nouveaux droits de cotisation à votre CELI.\n\nUne personne qui avait 18 ans en 2009 et qui n'a jamais cotisé à son CELI pourrait y investir 116,500$\ndès janvier 2027.\n\nImaginez le potentiel de croissance d'un portefeuille de 116,500$ sur plusieurs décennies, sans avoir à payer un seul dollar d'impôt sur les gains en capital, les dividendes ou les intérêts.",
+      "image_url": "https://i3.ytimg.com/vi/Ro6FVDqxpIw/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064655653099:1618214813677025",
       "title": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐞𝐬 𝐬𝐚𝐩𝐢𝐧𝐬 𝐧𝐚𝐭𝐮𝐫𝐞𝐥𝐬 🚛🎄",
@@ -93,7 +117,7 @@
       "published_at": "2026-12-20T18:00:01+00:00",
       "updated_at": "2026-12-20T18:00:01+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐞𝐬 𝐬𝐚𝐩𝐢𝐧𝐬 𝐧𝐚𝐭𝐮𝐫𝐞𝐥𝐬 🚛🎄\n\nCette année encore, la collecte des sapins naturels se fera 𝘀𝘂𝗿 𝗿𝗲́𝘀𝗲𝗿𝘃𝗮𝘁𝗶𝗼𝗻 𝘀𝗲𝘂𝗹𝗲𝗺𝗲𝗻𝘁.\n\n📆 La date limite pour réserver sa collecte est le 𝟳 𝗷𝗮𝗻𝘃𝗶𝗲𝗿 𝟮𝟬𝟮𝟳.\nIl suffit de remplir le formulaire prévu à cet effet",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/962846499_1115452051510516_4441095201326178922_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k-mTG7IyOkIQ7kNvwHpx2td&_nc_oc=AdqNjwDInuP3GEqGZt-4ht-qqlTBCgCx6w3fSfC3cwqfpObdFyoUeh5FMK-ZHFc--yg&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=EuiIxVbR9huLQjajzJXF2Q&_nc_ss=7f389&oh=00_AQXtq3Nu2r3v3nNLR7z02ubAoBMed7wo5W7WfESKGBm8XA&oe=6B2E15D2",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/962846499_1115452051510516_4441095201326178922_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k-mTG7IyOkIQ7kNvwFr5qep&_nc_oc=Ado31LBKe8SavG6peF1oqvCtqiRlASnpbR2rEn1k2uDWERAeDkmh4UPEA7O1rivqHqA&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=KiD_Jk71ijl3XjwMZbzI1Q&_nc_ss=7f389&oh=00_AQXG1mvrQKaQDnFxj4NDV_Rf-cgCL-Lz8b7WzbCQ2I6URQ&oe=6B2E4E12",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -117,7 +141,7 @@
       "published_at": "2026-12-20T12:20:15+00:00",
       "updated_at": "2026-12-20T12:20:15+00:00",
       "description": "Good luck all walkers today! The second annual March to Mordor is a player-run and livestreamed event taking place today on Peregrin. Read more in the LOTRO subreddit: https://www.reddit.com/r/lotro/comments/1yjsmmo/the_return_of_our_annual",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/937624973_1741967077908980_1596319227157173151_n.png?stp=dst-jpg_tt6&cstp=mx1284x1805&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sT9rAuM5jaMQ7kNvwHQPehP&_nc_oc=AdoKMMtQDc7tFAq5NWr26FYEIHT63-kOc7IsoEK63sS7HC91XgBi1YzcnJNnRwsjAOg&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=NNSZiPA415ssd0roXAWHaw&_nc_ss=7f389&oh=00_AQWjTK_RdbpYfj8Wo3soEUjMlP4nf8qjarwzGr8xhK6Avw&oe=6B2E10C8",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/937624973_1741967077908980_1596319227157173151_n.png?stp=dst-jpg_tt6&cstp=mx1284x1805&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sT9rAuM5jaMQ7kNvwH-o8qb&_nc_oc=Adox6FY7Fg8TXiKZKeskpXKwWhdWZIm99-masjAoSxw0INf_g99Ur8TzI1Pq8TScYlk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0vhXum4h7e40SvHwyLroaw&_nc_ss=7f389&oh=00_AQWTeiITMcC_D-70Za1deYlYhEpaOqQPOhGlUwOtIDFhuQ&oe=6B2E4908",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -201,7 +225,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwGOLAtC&_nc_oc=AdqM1c9z_BuLwODibA6u2oO7QCVz9FU83gq41NO_H3SghgHaNYkfmKcnC0jFMi81mDI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=fkwSFcXkqJl3xdr50FVumw&_nc_ss=7f389&oh=00_AQV49khMpkGf62hQBVoKmeX24PqP-xct7DfOFNlLHOLzCg&oe=6B2E2A1C",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwG9DcPP&_nc_oc=Adpj95IBqROWcbnnqOq58AnxmY6homy65TgLwHD9SSpXsU6e2rEYP41IyObhujOJHW4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Rn6ogyYIAAvUSViLI4ktng&_nc_ss=7f389&oh=00_AQU5JmJwOtq5pypq5W0shPxl1bqSjbYQL34rIAH4goT4_g&oe=6B2E625C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -381,7 +405,7 @@
       "published_at": "2026-12-17T15:20:55+00:00",
       "updated_at": "2026-12-17T15:20:55+00:00",
       "description": "Nvidia rebondit ce matin et entraîne le reste du marché dans sa remontée.\n\nLe secrétaire au Commerce, Howard Lutnick, témoigne aujourd’hui devant le Congrès concernant le scandale de contrebande de puces d’IA vers la Chine.\n\nIl a confirmé q",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kS8US7qk3hYQ7kNvwHAq8De&_nc_oc=AdqCXTuP1MbCjdeGyP43g9HVWyVqJRFRatMaCyln1JCjCt62XvvoiCTWr6vGi5KEBP8&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=6bruT-63Q8oAv51EPZwpUg&_nc_ss=7f389&oh=00_AQWyNVHBPWhme1yU3Zude9W6n57aJSPBm8qq_7f_9YDsKQ&oe=6B2E3DE4",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/936313319_1222841980068714_166955832075499337_n.png?stp=dst-jpg_tt6&cstp=mx1136x1408&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uoHIBEVh7SYQ7kNvwG8Bcc_&_nc_oc=AdogD4Pyg4acgeDgMZNa_TOHpuuJGElNkO4dbuBWhRePBeSrKFMlx42dkNs3gPFyLfo&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=CuMolQZAMQe090Hn8icXKA&_nc_ss=7f389&oh=00_AQU1QO-E6qF7qqFwlthHZG13Ow1acVkBMTMqqYc5-S5geA&oe=6B2E7624",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -391,7 +415,7 @@
       "title": "Le pire investissement c’est ton char",
       "url": "https://www.youtube.com/watch?v=aezI2wC3hgA",
       "published_at": "2026-12-17T00:44:40+00:00",
-      "updated_at": "2026-12-17T08:49:23+00:00",
+      "updated_at": "2026-12-19T21:04:47+00:00",
       "description": "Le pire investissement c’est ton char. T’en penses quoi?",
       "image_url": "https://i2.ytimg.com/vi/aezI2wC3hgA/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -415,7 +439,7 @@
       "title": "S’acheter une maison avec des jokes",
       "url": "https://www.youtube.com/watch?v=xIoSNU5nZCI",
       "published_at": "2026-12-16T20:40:02+00:00",
-      "updated_at": "2026-12-17T09:06:57+00:00",
+      "updated_at": "2026-12-19T21:13:54+00:00",
       "description": "S’acheter une maison avec des jokes",
       "image_url": "https://i1.ytimg.com/vi/xIoSNU5nZCI/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -463,7 +487,7 @@
       "title": "Jo Corm fait-il des moves impulsifs en bourse?",
       "url": "https://www.youtube.com/watch?v=c-hfJw1g6ME",
       "published_at": "2026-12-16T15:40:53+00:00",
-      "updated_at": "2026-12-17T09:18:05+00:00",
+      "updated_at": "2026-12-19T21:12:20+00:00",
       "description": "Jo Corm fait-il des moves impulsifs en bourse?",
       "image_url": "https://i4.ytimg.com/vi/c-hfJw1g6ME/hqdefault.jpg",
       "source_id": "investi-qc",
