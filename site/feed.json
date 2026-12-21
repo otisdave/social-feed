@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-21T08:59:31.143262+00:00",
+  "generated_at": "2026-12-21T19:02:46.882499+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
-      "item_count": 173
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
+      "item_count": 174
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
       "item_count": 38
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
       "item_count": 25
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
-      "item_count": 72
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
+      "item_count": 73
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
       "item_count": 59
     },
     {
@@ -81,11 +81,35 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
+      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
       "item_count": 59
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1695268372642887",
+      "title": "Looking for more info on Yuletide Hobbit Gifts and other festive rewards? Deco du Milieu has you covered: https://dcodum",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02jDwjYbjwYJASWwQBW3N6q9iyt7nGYk5uZyT7t4nW321NRWKEr3Fo8QooWDqyGsnjl",
+      "published_at": "2026-12-21T17:30:29+00:00",
+      "updated_at": "2026-12-21T17:30:29+00:00",
+      "description": "Looking for more info on Yuletide Hobbit Gifts and other festive rewards? Deco du Milieu has you covered: https://dcodumilieu.com/yule-festival-is-back-2026/ #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:qTcWOTDHFik",
+      "title": "Aritzia (ATZ.to) a connu un beau rebond après la diffusion de l’épisode 68 avec Cheval",
+      "url": "https://www.youtube.com/watch?v=qTcWOTDHFik",
+      "published_at": "2026-12-21T16:44:54+00:00",
+      "updated_at": "2026-12-21T17:26:22+00:00",
+      "description": "Aritzia (ATZ.to) a connu un beau rebond après la diffusion de l’épisode 68 avec Cheval l’investisseur, grâce à sa blonde",
+      "image_url": "https://i2.ytimg.com/vi/qTcWOTDHFik/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100063889127390:1723199113153043",
       "title": "Les sandales Crocs ont surperformé Microsoft depuis le début de l’année.",
@@ -93,7 +117,7 @@
       "published_at": "2026-12-20T23:55:33+00:00",
       "updated_at": "2026-12-20T23:55:33+00:00",
       "description": "Les sandales Crocs ont surperformé Microsoft depuis le début de l’année.\n\nGamestop a offert un meilleur rendement que Nvidia.\n\nLes cinémas AMC ont battu la performance de Palantir.\n\nQuel autre titre improbable a surperformé votre portefeuil",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/971092855_3707963752704979_6448599698391216103_n.png?stp=dst-jpg_tt6&cstp=mx960x1280&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rXNczfrvp58Q7kNvwGt4Gdf&_nc_oc=AdqP86kZfz3tWlIITBfKHV6Vq2xWXDqDxuMr8xWtswLuf9GMCyMKbYLEEQHS7EtqEgQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=rn-9H7mlyP96q_4izVF51w&_nc_ss=7f389&oh=00_AQUzKisnUsIBzXP9tBO4P2HDZdvFbXhfCYT4O70AoqTQFA&oe=6B2EAACF",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/971092855_3707963752704979_6448599698391216103_n.png?stp=dst-jpg_tt6&cstp=mx960x1280&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rXNczfrvp58Q7kNvwETbBPR&_nc_oc=Adq7eVzVDRr6FIBRdjw0Tq9z6Lq29xMnaguQlAq-DSLqJyvipQ3ccv3M4uaHPULuT90&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=0ipY1xNLoV87C2fGcLK-aQ&_nc_ss=7f389&oh=00_AQXReLYQpSkNulue7K0aOOr5sRQiDQlYnBEyuWBZQ4MxeQ&oe=6B2F538F",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -129,7 +153,7 @@
       "published_at": "2026-12-20T18:00:01+00:00",
       "updated_at": "2026-12-20T18:00:01+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐞𝐬 𝐬𝐚𝐩𝐢𝐧𝐬 𝐧𝐚𝐭𝐮𝐫𝐞𝐥𝐬 🚛🎄\n\nCette année encore, la collecte des sapins naturels se fera 𝘀𝘂𝗿 𝗿𝗲́𝘀𝗲𝗿𝘃𝗮𝘁𝗶𝗼𝗻 𝘀𝗲𝘂𝗹𝗲𝗺𝗲𝗻𝘁.\n\n📆 La date limite pour réserver sa collecte est le 𝟳 𝗷𝗮𝗻𝘃𝗶𝗲𝗿 𝟮𝟬𝟮𝟳.\nIl suffit de remplir le formulaire prévu à cet effet",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/962846499_1115452051510516_4441095201326178922_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k-mTG7IyOkIQ7kNvwFlSxZM&_nc_oc=AdrR222r8-yiJ5wKlu436lNWKVLjWCMcCjbQvjBNiLpO3ZaOLHqceT_AbyIMsSzNflw&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=WybnnkVHokBUiJvHPhj71w&_nc_ss=7f389&oh=00_AQVWbkJd5EVyoS53RieeWPpx3ovwNI0714ZeO9xR80a0lQ&oe=6B2EBE92",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/962846499_1115452051510516_4441095201326178922_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k-mTG7IyOkIQ7kNvwHREIrS&_nc_oc=Adoo9HncV4-aEGgpmKkbz_tV3ylA7YWmL1uoioDBMBZK-KGplstWnf8mczp7p6-XsUk&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=EN7TyavEh60VqS7PuMOc-Q&_nc_ss=7f389&oh=00_AQXIHhy1AttaMkqun6_q9UssO27t0pYbEQpK8-B2MHl-cw&oe=6B2F2F12",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -237,7 +261,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwEGJ2vQ&_nc_oc=Adp068BLRKC5Q6QrlnBzivYkE2w9SY_xYGXHwW5AY-a35vsTzNpzC5HceXmYI5-T698&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=rc7TFN8k188HGTIQoPsKIQ&_nc_ss=7f389&oh=00_AQXKUEQIOdk_429LEzQExeBVZwqVOOAPMbdJKO6ckVQy7w&oe=6B2ED2DC",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwHjYTs5&_nc_oc=AdposGZQ2uX1VqnVCmRiccPkTCDijVzZ9cvZWamh963Mumv0xEU83u7sYhU1MdsyBdM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=qbZ0zljEsTWyP9nE0oHAvg&_nc_ss=7f389&oh=00_AQX74cVCCJlkPmdQ2oL2FKyL9ZpxPcXpqjTlvXltouWU0A&oe=6B2F435C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -340,11 +364,11 @@
     },
     {
       "id": "youtube:OoBc4vMBZt0",
-      "title": "Est-il trop tard pour sauver notre année? | Investi (Ép. 78)",
+      "title": "Où se cachent les opportunités quand tout tombe? | Investi (Ép. 78)",
       "url": "https://www.youtube.com/watch?v=OoBc4vMBZt0",
       "published_at": "2026-12-17T20:00:31+00:00",
-      "updated_at": "2026-12-18T03:05:33+00:00",
-      "description": "Est-il trop tard pour sauver notre année en bourse?\n\nOn revient sur la correction boursière et vous présente de nouveaux segments pour analyser, comparer et évaluer des entreprises en bourse.\n\nAu menu :\n- Le rallye du père Noël aura-t-il lieu?\n- Marc se paye un abonnement à Rollins pour chasser les souris de son nouveau bureau\n- La pénurie de mémoire : un cycle comme les autres ou une occasion générationnelle?\n- Fournisseurs cachés : Fabrinet et FormFactor profitent de la croissance de l’IA.\n- DoorDash et Instacart : quand la livraison devient une business de publicité.\n- À quel prix Marc acheterait du Apple?\n- Derek vend ses actions de Shopify pour acheter du Micron\n- Cloudflare : le Visa d'Internet\n\nÉpisode enregistré le matin du mercredi 16 décembre.\n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nCELI : Pour ouvrir et cotiser à un Compte d'épargne libre d'impôt : https://www.bnc.ca/particuliers/epargne-placements/celi.html\n\nPour venir assister à l'épisode du 30 décembre : https://goodstockenbourse.com/products/episode-du-jour-de-l-an\n\n*Le contenu d’Investi est présenté à des fins éducatives et de divertissement et ne constitue pas un conseil financier.*",
+      "updated_at": "2026-12-21T14:15:37+00:00",
+      "description": "Est-il trop tard pour sauver notre année en bourse?\n\nOn revient sur la correction boursière et vous présente de nouveaux segments pour analyser, comparer et évaluer des entreprises en bourse.\n\nAu menu :\n- Le rallye du père Noël aura-t-il lieu?\n- Marc se paye un abonnement à Rollins pour chasser les souris de son nouveau bureau\n- La pénurie de mémoire : un cycle comme les autres ou une occasion générationnelle?\n- Fournisseurs cachés : Fabrinet et FormFactor profitent de la croissance de l’IA.\n- DoorDash et Instacart : quand la livraison devient une business de publicité.\n- À quel prix Marc acheterait du Apple?\n- Derek vend ses actions de Shopify pour acheter du Micron\n- Cloudflare : le Visa d'Internet\n\nÉpisode enregistré le matin du mercredi 16 décembre.\n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nCELI : Pour ouvrir et cotiser à un Compte d'épargne libre d'impôt : https://www.bnc.ca/particuliers/epargne-placements/celi.html\n\nPour venir assister à l'épisode du 30 décembre : https://goodstockenbourse.com/products/episode-du-jour-de-l-an\n\n*Le contenu d’Investi est présenté à des fins éducatives et de divertissement et ne constitue pas un conseil financier.\n\nCHAPITRES :\n00:00 L’IA menace-t-elle les exterminateurs?\n04:35 Rollins : résilience face à l’IA?\n23:35 Micron : la mémoire face à l’IA\n30:43 Les héros cachés de l’IA\n46:16 Apple : quel est le juste prix?\n56:02 Pourquoi vendre Shopify?\n1:04:39 Micron et le New Cloud",
       "image_url": "https://i4.ytimg.com/vi/OoBc4vMBZt0/hqdefault.jpg",
       "source_id": "investi-qc",
       "source_name": "Investi QC",
