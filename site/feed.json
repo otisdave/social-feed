@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-21T02:11:39.664162+00:00",
+  "generated_at": "2026-12-21T08:59:31.143262+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
       "item_count": 173
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
       "item_count": 38
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
       "item_count": 25
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
       "item_count": 72
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
       "item_count": 59
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T02:11:39.664162+00:00",
-      "item_count": 58
+      "last_success_at": "2026-12-21T08:59:31.143262+00:00",
+      "item_count": 59
     }
   ],
   "items": [
+    {
+      "id": "facebook:100063889127390:1723199113153043",
+      "title": "Les sandales Crocs ont surperformé Microsoft depuis le début de l’année.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0QT7xTDw58AvgqRPbmt5mDs25ahY5W7tbhNo7NdRtjC8Lsw4DspDS5A2HunVwRvYjl",
+      "published_at": "2026-12-20T23:55:33+00:00",
+      "updated_at": "2026-12-20T23:55:33+00:00",
+      "description": "Les sandales Crocs ont surperformé Microsoft depuis le début de l’année.\n\nGamestop a offert un meilleur rendement que Nvidia.\n\nLes cinémas AMC ont battu la performance de Palantir.\n\nQuel autre titre improbable a surperformé votre portefeuil",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/971092855_3707963752704979_6448599698391216103_n.png?stp=dst-jpg_tt6&cstp=mx960x1280&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rXNczfrvp58Q7kNvwGt4Gdf&_nc_oc=AdqP86kZfz3tWlIITBfKHV6Vq2xWXDqDxuMr8xWtswLuf9GMCyMKbYLEEQHS7EtqEgQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=rn-9H7mlyP96q_4izVF51w&_nc_ss=7f389&oh=00_AQUzKisnUsIBzXP9tBO4P2HDZdvFbXhfCYT4O70AoqTQFA&oe=6B2EAACF",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:hf3_Q2FD0LY",
       "title": "Bloom Energy (BE) offre de l’électricité sur demande aux centres de données, et sur le site.",
@@ -113,11 +125,11 @@
     {
       "id": "facebook:100064655653099:1618214813677025",
       "title": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐞𝐬 𝐬𝐚𝐩𝐢𝐧𝐬 𝐧𝐚𝐭𝐮𝐫𝐞𝐥𝐬 🚛🎄",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02MNZUfQQHyGujooox3YMsDwhHVe1ffzou6C8ih1qSp1gwhWwRcHFVW8HQBxzZQ5zDl",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0HpvHkEmw7z4ru9raVLywP4EX6DN4Knrrun246kkKGZAekNwC7sXGeUcV5v1Pk9v4l",
       "published_at": "2026-12-20T18:00:01+00:00",
       "updated_at": "2026-12-20T18:00:01+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐞𝐬 𝐬𝐚𝐩𝐢𝐧𝐬 𝐧𝐚𝐭𝐮𝐫𝐞𝐥𝐬 🚛🎄\n\nCette année encore, la collecte des sapins naturels se fera 𝘀𝘂𝗿 𝗿𝗲́𝘀𝗲𝗿𝘃𝗮𝘁𝗶𝗼𝗻 𝘀𝗲𝘂𝗹𝗲𝗺𝗲𝗻𝘁.\n\n📆 La date limite pour réserver sa collecte est le 𝟳 𝗷𝗮𝗻𝘃𝗶𝗲𝗿 𝟮𝟬𝟮𝟳.\nIl suffit de remplir le formulaire prévu à cet effet",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/962846499_1115452051510516_4441095201326178922_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k-mTG7IyOkIQ7kNvwFr5qep&_nc_oc=Ado31LBKe8SavG6peF1oqvCtqiRlASnpbR2rEn1k2uDWERAeDkmh4UPEA7O1rivqHqA&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=KiD_Jk71ijl3XjwMZbzI1Q&_nc_ss=7f389&oh=00_AQXG1mvrQKaQDnFxj4NDV_Rf-cgCL-Lz8b7WzbCQ2I6URQ&oe=6B2E4E12",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/962846499_1115452051510516_4441095201326178922_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k-mTG7IyOkIQ7kNvwFlSxZM&_nc_oc=AdrR222r8-yiJ5wKlu436lNWKVLjWCMcCjbQvjBNiLpO3ZaOLHqceT_AbyIMsSzNflw&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=WybnnkVHokBUiJvHPhj71w&_nc_ss=7f389&oh=00_AQVWbkJd5EVyoS53RieeWPpx3ovwNI0714ZeO9xR80a0lQ&oe=6B2EBE92",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -141,7 +153,7 @@
       "published_at": "2026-12-20T12:20:15+00:00",
       "updated_at": "2026-12-20T12:20:15+00:00",
       "description": "Good luck all walkers today! The second annual March to Mordor is a player-run and livestreamed event taking place today on Peregrin. Read more in the LOTRO subreddit: https://www.reddit.com/r/lotro/comments/1yjsmmo/the_return_of_our_annual",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/937624973_1741967077908980_1596319227157173151_n.png?stp=dst-jpg_tt6&cstp=mx1284x1805&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sT9rAuM5jaMQ7kNvwH-o8qb&_nc_oc=Adox6FY7Fg8TXiKZKeskpXKwWhdWZIm99-masjAoSxw0INf_g99Ur8TzI1Pq8TScYlk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0vhXum4h7e40SvHwyLroaw&_nc_ss=7f389&oh=00_AQWTeiITMcC_D-70Za1deYlYhEpaOqQPOhGlUwOtIDFhuQ&oe=6B2E4908",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/937624973_1741967077908980_1596319227157173151_n.png?stp=dst-jpg_tt6&cstp=mx1284x1805&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sT9rAuM5jaMQ7kNvwHGSvIM&_nc_oc=Ado0-QDCMkOFLjG3XYJx3Ywd0An-IoWZRT5QHRgBvedoww4flVx7JNyqWhhyAxajAzQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=olpcm5m7Ff4CwE2WBQ4K5w&_nc_ss=7f389&oh=00_AQVRfLyyPTKhY225_Snhxw1j7VoocsKonyhPUO0IUhDmlg&oe=6B2EB988",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -225,7 +237,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwG9DcPP&_nc_oc=Adpj95IBqROWcbnnqOq58AnxmY6homy65TgLwHD9SSpXsU6e2rEYP41IyObhujOJHW4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Rn6ogyYIAAvUSViLI4ktng&_nc_ss=7f389&oh=00_AQU5JmJwOtq5pypq5W0shPxl1bqSjbYQL34rIAH4goT4_g&oe=6B2E625C",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwEGJ2vQ&_nc_oc=Adp068BLRKC5Q6QrlnBzivYkE2w9SY_xYGXHwW5AY-a35vsTzNpzC5HceXmYI5-T698&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=rc7TFN8k188HGTIQoPsKIQ&_nc_ss=7f389&oh=00_AQXKUEQIOdk_429LEzQExeBVZwqVOOAPMbdJKO6ckVQy7w&oe=6B2ED2DC",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
