@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-22T08:58:49.430585+00:00",
+  "generated_at": "2026-12-22T16:51:02.833113+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
-      "item_count": 175
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
+      "item_count": 176
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
       "item_count": 39
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
       "item_count": 25
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
       "item_count": 74
     },
     {
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
-      "item_count": 60
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
+      "item_count": 61
     },
     {
       "id": "traders-360",
@@ -81,11 +81,35 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
+      "last_success_at": "2026-12-22T16:51:02.833113+00:00",
       "item_count": 60
     }
   ],
   "items": [
+    {
+      "id": "youtube:mfKnXsAjcbI",
+      "title": "Rallye ou Tobogan d’ici la fin de l’année? Le rallye du père Noël (Santa Claus Rally) est un",
+      "url": "https://www.youtube.com/watch?v=mfKnXsAjcbI",
+      "published_at": "2026-12-22T15:42:21+00:00",
+      "updated_at": "2026-12-22T15:47:07+00:00",
+      "description": "Rallye ou Tobogan d’ici la fin de l’année? Le rallye du père Noël (Santa Claus Rally) est un phénomène boursier historique où le S&P 500 tend à progresser durant les cinq dernières séances boursières de décembre et les deux premières de janvier. Ce phénomène s’est produit 7 fois au cours des 10 dernières années, mais le père Noël a manqué à l’appel lors des 3 dernières années : 2023, 2024 et 2025. Aura-t-on droit au retour du rallye cette année? Si oui, ce serait du 24 décembre 2026 au 5 janvier 2027.",
+      "image_url": "https://i2.ytimg.com/vi/mfKnXsAjcbI/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1618201487011691",
+      "title": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02KRRJwumyrebyTR961d7zVB6fe1HAXToDc1KZT6yJBiyYCBerCVV1oQ3fy3br1VtDl",
+      "published_at": "2026-12-22T11:00:05+00:00",
+      "updated_at": "2026-12-22T11:00:05+00:00",
+      "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛\n\nN'oubliez que cette semaine, la collecte des matières organiques se fera le mercredi 𝟐𝟑 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲. 📅\n\n𝐄𝐧 𝐫𝐚𝐩𝐩𝐞𝐥 : pour toute la période hivernale, la collecte du compost (bac brun) et des sacs ",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwE46YEZ&_nc_oc=Adrv5Mm64i-9CPUYm7g7smCaLtNKO7bwOIDUph04hX-ib2v2kCJtogCC220CmiZoq6o&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=HEurNjgOLC0AwHnnCylw8g&_nc_ss=7f389&oh=00_AQWyty5twoYaku6lqLaKbD-jVjCMj4eM1sVFvNmGx5oNeA&oe=6B307E39",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
     {
       "id": "facebook:100063889127390:1724423463030608",
       "title": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.",
@@ -93,7 +117,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ap5Xmt4DNSsQ7kNvwEwKlOV&_nc_oc=AdqP0ECGgxh05VBxztOiyOWlfZE8m_D5h7N9OTB_rZO6TUpwJp2KiZeTRGmTok8M8nA&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=lOhryP2lrLvpvj-uEucyQQ&_nc_ss=7f389&oh=00_AQXINz1e5Ld9bathF2UprmLTylgruqn92o_jbY5QMzDxWA&oe=6B3012E3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ap5Xmt4DNSsQ7kNvwEJ6vIT&_nc_oc=AdqxaC4h0pwxr7yhW8_d9AwkBil7dcE2szh4PD8Taq8tN9dKMTRFVeXEZkYDH-zSbEU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=oyZbzHIJgN0bWJS6iofeCw&_nc_ss=7f389&oh=00_AQVIx_Unf-7KjKzY6GLm6-RshKkEYm7kCNOmeNmBSLn8Rg&oe=6B308363",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -137,7 +161,7 @@
     {
       "id": "facebook:100064792208382:1695484149287976",
       "title": "The LOTRO game worlds will be unavailable on Monday, December 21st from 5:30 PM - 7:30 PM Eastern (-5 GMT) for maintenan",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid02CwJNZvUAYyu2o3a6aQAaxDF7n2SLUM8wYvaKCCUd68jUUq6H6SatcmYrQFXGpdoQl",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid09PfBekqohuye6QJnYiqm2Vq36J5W3tPpjguyyGEC6v32TqxSEmPtZ1EpYC7qB3GRl",
       "published_at": "2026-12-21T22:14:47+00:00",
       "updated_at": "2026-12-21T22:14:47+00:00",
       "description": "The LOTRO game worlds will be unavailable on Monday, December 21st from 5:30 PM - 7:30 PM Eastern (-5 GMT) for maintenance. Thank you for your patience, and we'll see you back in the game soon!",
@@ -163,7 +187,7 @@
       "title": "Aritzia (ATZ.to) a connu un beau rebond après la diffusion de l’épisode 68 avec Cheval",
       "url": "https://www.youtube.com/watch?v=qTcWOTDHFik",
       "published_at": "2026-12-21T16:44:54+00:00",
-      "updated_at": "2026-12-21T19:25:30+00:00",
+      "updated_at": "2026-12-22T09:21:08+00:00",
       "description": "Aritzia (ATZ.to) a connu un beau rebond après la diffusion de l’épisode 68 avec Cheval l’investisseur, grâce à sa blonde",
       "image_url": "https://i2.ytimg.com/vi/qTcWOTDHFik/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -223,7 +247,7 @@
       "title": "Penguin Solutions (PENG) offre un service d’assemblage d’équipement pour les centres de données",
       "url": "https://www.youtube.com/watch?v=SFeyomb3Qlo",
       "published_at": "2026-12-20T16:41:45+00:00",
-      "updated_at": "2026-12-22T08:54:07+00:00",
+      "updated_at": "2026-12-22T13:36:11+00:00",
       "description": "Penguin Solutions (PENG) offre un service d’assemblage d’équipement pour les centres de données",
       "image_url": "https://i4.ytimg.com/vi/SFeyomb3Qlo/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -321,7 +345,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwE68qQp&_nc_oc=AdryrRUy_d7fIX4wVkVxjFpjLr6pZ22x4LGgz2D-VTJhKs0KIn6XrmNPhVC-u0Y4ka8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=YrpYmqLGbhoantLm6p1_fA&_nc_ss=7f389&oh=00_AQV4xGNz9_YIjBYVupZsOQbZwKtM5d0cyD1HXuYO653VNA&oe=6B30245C",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwHpOq_U&_nc_oc=Ado2aFvNPCwnWG5y2Hu0u7QSdlymvT9pxU0iAWE0B2h30_ObP9Md_Ho80RIrrn1fwTc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=e8686volLuZzOIYp6qW_Qg&_nc_ss=7f389&oh=00_AQV1G20GKCw_rt7uWjL-6_dm_D81nrnnzKHK_HzHKiBeqQ&oe=6B3094DC",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
