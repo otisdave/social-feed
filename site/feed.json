@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-22T01:29:19.498145+00:00",
+  "generated_at": "2026-12-22T08:58:49.430585+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 175
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 42
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 39
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 25
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 74
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 60
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "last_success_at": "2026-12-22T08:58:49.430585+00:00",
       "item_count": 60
     }
   ],
@@ -93,7 +93,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ap5Xmt4DNSsQ7kNvwE6bgr7&_nc_oc=AdpPpZgftcdfNYuxd9Z99Yhems4T_P5qi9-P91J_xxb-hBhCx3SiUdpBgcHv1NkIWu4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=39mUV8qoxXjsHxiS4P0gnw&_nc_ss=7f389&oh=00_AQXxF_Wq0ORFNRbpBQSbw-UYyl6MTYw2TKa3-j-o6MAGnw&oe=6B2FA263",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ap5Xmt4DNSsQ7kNvwEwKlOV&_nc_oc=AdqP0ECGgxh05VBxztOiyOWlfZE8m_D5h7N9OTB_rZO6TUpwJp2KiZeTRGmTok8M8nA&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=lOhryP2lrLvpvj-uEucyQQ&_nc_ss=7f389&oh=00_AQXINz1e5Ld9bathF2UprmLTylgruqn92o_jbY5QMzDxWA&oe=6B3012E3",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -103,7 +103,7 @@
       "title": "On découvre l’atelier de l’IA avec notre ami lutin",
       "url": "https://www.youtube.com/watch?v=FXgC34mUwVM",
       "published_at": "2026-12-21T23:43:00+00:00",
-      "updated_at": "2026-12-22T01:02:48+00:00",
+      "updated_at": "2026-12-22T06:47:11+00:00",
       "description": "On découvre l’atelier de l’IA avec notre ami lutin",
       "image_url": "https://i3.ytimg.com/vi/FXgC34mUwVM/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -127,7 +127,7 @@
       "title": "Savez-vous combien vous dépensez sur une période d’un an?",
       "url": "https://www.youtube.com/watch?v=eW5kxy2S5G8",
       "published_at": "2026-12-21T23:16:30+00:00",
-      "updated_at": "2026-12-21T23:17:04+00:00",
+      "updated_at": "2026-12-22T08:41:27+00:00",
       "description": "Une dépense de 20$ ici, une autre de 40$ là, ça peut sembler insignifiant. Mais sur une période de 12 mois, les montants s'accumulent rapidement.\n\nAu moins une fois par année, prenez le temps de comptabiliser vos dépenses par catégorie :\nrestaurants, vêtements, abonnements, divertissement, etc.\n\nVous pourriez être surpris de constater combien vous dépensez réellement et identifier des occasions d'économiser sans nécessairement réduire votre qualité de vie.",
       "image_url": "https://i2.ytimg.com/vi/eW5kxy2S5G8/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -187,7 +187,7 @@
       "title": "Bloom Energy (BE) offre de l’électricité sur demande aux centres de données, et sur le site.",
       "url": "https://www.youtube.com/watch?v=hf3_Q2FD0LY",
       "published_at": "2026-12-20T23:42:28+00:00",
-      "updated_at": "2026-12-21T00:36:59+00:00",
+      "updated_at": "2026-12-22T07:47:01+00:00",
       "description": "Bloom Energy (BE) offre de l’électricité sur demande aux centres de données, et sur le site.",
       "image_url": "https://i1.ytimg.com/vi/hf3_Q2FD0LY/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -199,7 +199,7 @@
       "title": "Vous aurez droit à 7,500$ en nouveaux droits de cotisation à votre CELI dès janvier 2027",
       "url": "https://www.youtube.com/watch?v=Ro6FVDqxpIw",
       "published_at": "2026-12-20T22:55:20+00:00",
-      "updated_at": "2026-12-21T01:47:11+00:00",
+      "updated_at": "2026-12-22T07:08:42+00:00",
       "description": "Dès le 1er janvier 2027, vous aurez droit à 7,500$ en nouveaux droits de cotisation à votre CELI.\n\nUne personne qui avait 18 ans en 2009 et qui n'a jamais cotisé à son CELI pourrait y investir 116,500$\ndès janvier 2027.\n\nImaginez le potentiel de croissance d'un portefeuille de 116,500$ sur plusieurs décennies, sans avoir à payer un seul dollar d'impôt sur les gains en capital, les dividendes ou les intérêts.",
       "image_url": "https://i3.ytimg.com/vi/Ro6FVDqxpIw/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -223,7 +223,7 @@
       "title": "Penguin Solutions (PENG) offre un service d’assemblage d’équipement pour les centres de données",
       "url": "https://www.youtube.com/watch?v=SFeyomb3Qlo",
       "published_at": "2026-12-20T16:41:45+00:00",
-      "updated_at": "2026-12-20T19:35:46+00:00",
+      "updated_at": "2026-12-22T08:54:07+00:00",
       "description": "Penguin Solutions (PENG) offre un service d’assemblage d’équipement pour les centres de données",
       "image_url": "https://i4.ytimg.com/vi/SFeyomb3Qlo/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -321,7 +321,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwHttNuH&_nc_oc=Adq-6EB4j3F3uyKI7dsMRrxRWpFJQ6GNO49wqlljBzNvi6P60zBvvB6xlxFLB4nXBEY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=FhMC1MoxDDqDwKOoh6rI-Q&_nc_ss=7f389&oh=00_AQWdThM9grM6cvpz3yQK4QBGEQoqplFekZD8hx-UT7YYIg&oe=6B2FB3DC",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwE68qQp&_nc_oc=AdryrRUy_d7fIX4wVkVxjFpjLr6pZ22x4LGgz2D-VTJhKs0KIn6XrmNPhVC-u0Y4ka8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=YrpYmqLGbhoantLm6p1_fA&_nc_ss=7f389&oh=00_AQV4xGNz9_YIjBYVupZsOQbZwKtM5d0cyD1HXuYO653VNA&oe=6B30245C",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -379,7 +379,7 @@
       "title": "Ça ou Ça : un conseiller fan ou du rendement ?",
       "url": "https://www.youtube.com/watch?v=U363R-TWyiE",
       "published_at": "2026-12-18T01:42:41+00:00",
-      "updated_at": "2026-12-18T07:54:46+00:00",
+      "updated_at": "2026-12-20T21:23:46+00:00",
       "description": "Ça ou Ça : un conseiller fan ou du rendement ?",
       "image_url": "https://i2.ytimg.com/vi/U363R-TWyiE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -451,7 +451,7 @@
       "title": "Cette anomalie dans la rotation de la Terre intrigue les scientifiques",
       "url": "https://www.youtube.com/watch?v=dR_Q50P64FU",
       "published_at": "2026-12-17T17:00:01+00:00",
-      "updated_at": "2026-12-17T18:39:21+00:00",
+      "updated_at": "2026-12-20T21:23:06+00:00",
       "description": "Il y a un milliard d’années, les journées sur Terre ne duraient que 19 heures et une année comptait environ 460 jours. Mais les scientifiques ont découvert quelque chose d’encore plus étrange dans l’histoire de notre planète.\n\nPendant près d’un milliard d’années, le ralentissement de la rotation terrestre aurait été interrompu. Une mystérieuse période durant laquelle les forces exercées par la Lune et le Soleil auraient pu s’équilibrer.\n\nComment expliquer ce phénomène ? Pourquoi la Lune s’éloigne-t-elle de la Terre ? Quel rôle les marées atmosphériques et océaniques ont-elles joué dans l’évolution de notre planète ? Et si la durée de nos journées avait profondément influencé l’apparition de la vie complexe ?\n\nDes mystérieux stromatolites aux profondeurs du lac Huron, en passant par les réflecteurs laissés sur la Lune par les astronautes d’Apollo 11, partons explorer l’une des périodes les plus fascinantes de l’histoire de la Terre, le « Boring Billion ».",
       "image_url": "https://i1.ytimg.com/vi/dR_Q50P64FU/hqdefault.jpg",
       "source_id": "hugo-lisoir",
