@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-21T19:02:46.882499+00:00",
+  "generated_at": "2026-12-22T01:29:19.498145+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
-      "item_count": 174
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "item_count": 175
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
       "item_count": 42
     },
     {
@@ -41,8 +41,8 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
-      "item_count": 38
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "item_count": 39
     },
     {
       "id": "guild-wars",
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
       "item_count": 25
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
-      "item_count": 73
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "item_count": 74
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
-      "item_count": 59
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "item_count": 60
     },
     {
       "id": "traders-360",
@@ -81,11 +81,71 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-21T19:02:46.882499+00:00",
-      "item_count": 59
+      "last_success_at": "2026-12-22T01:29:19.498145+00:00",
+      "item_count": 60
     }
   ],
   "items": [
+    {
+      "id": "facebook:100063889127390:1724423463030608",
+      "title": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0q3QTKJQoUHBsFtFr7tceauxmyiN9uhfGdu7xVcuvYmnagSny97zwTt8QEmEmia2Ul",
+      "published_at": "2026-12-22T00:26:38+00:00",
+      "updated_at": "2026-12-22T00:26:38+00:00",
+      "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ap5Xmt4DNSsQ7kNvwE6bgr7&_nc_oc=AdpPpZgftcdfNYuxd9Z99Yhems4T_P5qi9-P91J_xxb-hBhCx3SiUdpBgcHv1NkIWu4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=39mUV8qoxXjsHxiS4P0gnw&_nc_ss=7f389&oh=00_AQXxF_Wq0ORFNRbpBQSbw-UYyl6MTYw2TKa3-j-o6MAGnw&oe=6B2FA263",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:FXgC34mUwVM",
+      "title": "On découvre l’atelier de l’IA avec notre ami lutin",
+      "url": "https://www.youtube.com/watch?v=FXgC34mUwVM",
+      "published_at": "2026-12-21T23:43:00+00:00",
+      "updated_at": "2026-12-22T01:02:48+00:00",
+      "description": "On découvre l’atelier de l’IA avec notre ami lutin",
+      "image_url": "https://i3.ytimg.com/vi/FXgC34mUwVM/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1629533325878507",
+      "title": "🎅❤️𝗨𝗻𝗲 𝗴𝘂𝗶𝗴𝗻𝗼𝗹𝗲́𝗲 𝗮̀ 𝗹𝗮 𝗵𝗮𝘂𝘁𝗲𝘂𝗿 𝗱𝗲 𝗻𝗼𝘁𝗿𝗲 𝗰𝗼𝗺𝗺𝘂𝗻𝗮𝘂𝘁𝗲́!",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0ZYAmJXvXGzBgWuVeko9UsqgwdxNQ7PixAnRGzjFRUB9ziJG3hTEbkePEGVAfPZ6Pl",
+      "published_at": "2026-12-21T23:40:02+00:00",
+      "updated_at": "2026-12-21T23:40:02+00:00",
+      "description": "🎅❤️𝗨𝗻𝗲 𝗴𝘂𝗶𝗴𝗻𝗼𝗹𝗲́𝗲 𝗮̀ 𝗹𝗮 𝗵𝗮𝘂𝘁𝗲𝘂𝗿 𝗱𝗲 𝗻𝗼𝘁𝗿𝗲 𝗰𝗼𝗺𝗺𝘂𝗻𝗮𝘂𝘁𝗲́!\n\nEncore une fois cette année, la communauté lavaltroise a fait preuve d’une grande générosité dans le cadre de la 𝗚𝘂𝗶𝗴𝗻𝗼𝗹𝗲́𝗲 𝗱𝗲 𝗟𝗮𝘃𝗮𝗹𝘁𝗿𝗶𝗲.\n\nGrâce à votre mobilisation, 𝗽𝗹𝘂𝘀 𝗱𝗲 𝟲𝟬 𝟬𝟬𝟬 $ 𝗼",
+      "image_url": null,
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:eW5kxy2S5G8",
+      "title": "Savez-vous combien vous dépensez sur une période d’un an?",
+      "url": "https://www.youtube.com/watch?v=eW5kxy2S5G8",
+      "published_at": "2026-12-21T23:16:30+00:00",
+      "updated_at": "2026-12-21T23:17:04+00:00",
+      "description": "Une dépense de 20$ ici, une autre de 40$ là, ça peut sembler insignifiant. Mais sur une période de 12 mois, les montants s'accumulent rapidement.\n\nAu moins une fois par année, prenez le temps de comptabiliser vos dépenses par catégorie :\nrestaurants, vêtements, abonnements, divertissement, etc.\n\nVous pourriez être surpris de constater combien vous dépensez réellement et identifier des occasions d'économiser sans nécessairement réduire votre qualité de vie.",
+      "image_url": "https://i2.ytimg.com/vi/eW5kxy2S5G8/hqdefault.jpg",
+      "source_id": "alex-demers-finance360",
+      "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1695484149287976",
+      "title": "The LOTRO game worlds will be unavailable on Monday, December 21st from 5:30 PM - 7:30 PM Eastern (-5 GMT) for maintenan",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02CwJNZvUAYyu2o3a6aQAaxDF7n2SLUM8wYvaKCCUd68jUUq6H6SatcmYrQFXGpdoQl",
+      "published_at": "2026-12-21T22:14:47+00:00",
+      "updated_at": "2026-12-21T22:14:47+00:00",
+      "description": "The LOTRO game worlds will be unavailable on Monday, December 21st from 5:30 PM - 7:30 PM Eastern (-5 GMT) for maintenance. Thank you for your patience, and we'll see you back in the game soon!",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
     {
       "id": "facebook:100064792208382:1695268372642887",
       "title": "Looking for more info on Yuletide Hobbit Gifts and other festive rewards? Deco du Milieu has you covered: https://dcodum",
@@ -103,7 +163,7 @@
       "title": "Aritzia (ATZ.to) a connu un beau rebond après la diffusion de l’épisode 68 avec Cheval",
       "url": "https://www.youtube.com/watch?v=qTcWOTDHFik",
       "published_at": "2026-12-21T16:44:54+00:00",
-      "updated_at": "2026-12-21T17:26:22+00:00",
+      "updated_at": "2026-12-21T19:25:30+00:00",
       "description": "Aritzia (ATZ.to) a connu un beau rebond après la diffusion de l’épisode 68 avec Cheval l’investisseur, grâce à sa blonde",
       "image_url": "https://i2.ytimg.com/vi/qTcWOTDHFik/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -261,7 +321,7 @@
       "published_at": "2026-12-18T19:01:08+00:00",
       "updated_at": "2026-12-18T19:01:08+00:00",
       "description": "Wintersday starts tomorrow! ❄️ Towns are glimmering, vendors are serving seasonal treats, and goodwill is spreading across Tyria. Grab your snowballs and get ready.\n\nGet all the details: https://www.guildwars.com/en/events/wintersday\n#MMORP",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwHjYTs5&_nc_oc=AdposGZQ2uX1VqnVCmRiccPkTCDijVzZ9cvZWamh963Mumv0xEU83u7sYhU1MdsyBdM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=qbZ0zljEsTWyP9nE0oHAvg&_nc_ss=7f389&oh=00_AQX74cVCCJlkPmdQ2oL2FKyL9ZpxPcXpqjTlvXltouWU0A&oe=6B2F435C",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/968681954_1205033852210148_1098885943239705503_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7UtDC3PR060Q7kNvwHttNuH&_nc_oc=Adq-6EB4j3F3uyKI7dsMRrxRWpFJQ6GNO49wqlljBzNvi6P60zBvvB6xlxFLB4nXBEY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=FhMC1MoxDDqDwKOoh6rI-Q&_nc_ss=7f389&oh=00_AQWdThM9grM6cvpz3yQK4QBGEQoqplFekZD8hx-UT7YYIg&oe=6B2FB3DC",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
