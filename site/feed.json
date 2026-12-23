@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-23T17:23:01.279291+00:00",
+  "generated_at": "2026-12-23T23:01:35.523700+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
-      "item_count": 178
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "item_count": 179
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
       "item_count": 40
     },
     {
@@ -49,29 +49,29 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
-      "item_count": 25
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "item_count": 26
     },
     {
       "id": "lotro",
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
-      "item_count": 75
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "item_count": 76
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
       "item_count": 61
     },
     {
@@ -79,13 +79,49 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
-      "item_count": 60
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "facebook:100069958479615:1483527073989228",
+      "title": "Your party. Your rules. Your henchmen. 🛡️",
+      "url": "https://www.facebook.com/reel/1032438866052328/",
+      "published_at": "2026-12-23T22:04:41+00:00",
+      "updated_at": "2026-12-23T22:04:41+00:00",
+      "description": "Your party. Your rules. Your henchmen. 🛡️\n\nWhich henchman do you never leave town without? And which one do you NEVER trust? 👇\n\n#GuildWarsReforged #GuildWars",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e5N5HWhyCTQQ7kNvwHEmMiU&_nc_oc=Adon-R7kh0RvKASjneJD_OeLCx-5rjYwBAPzhA-3-CkTreOYYCs5jnhGSoULMMtlHr4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=z7FbDM5RZv24KhMafLjFBQ&_nc_ss=7f389&oh=00_AQUqsPpnoV06wcjJQQCVpBy7basxr4QG8uiLKxBhTpyIwA&oe=6B323201",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:ZGBeFMMyNlk",
+      "title": "Stantec (STN) a un carnet de commandes record, selon ses dires",
+      "url": "https://www.youtube.com/watch?v=ZGBeFMMyNlk",
+      "published_at": "2026-12-23T20:40:56+00:00",
+      "updated_at": "2026-12-23T20:59:56+00:00",
+      "description": "Stantec (STN) a un carnet de commandes record, selon ses dires. Elle est en hausse de 30% depuis le passage de Cheval l’investisseur à l’émission en octobre dernier.",
+      "image_url": "https://i3.ytimg.com/vi/ZGBeFMMyNlk/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064792208382:1697890625713995",
+      "title": "Yuletide brings amazing sales to The Lord of the Rings Online! See the full list of holiday discounts on LOTRO.com: http",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02PYbEADvcfjWYtHo8Jsc4QubeCeEDnnEYfRb9T1PG8n7nxCNfbTBfSdMz1hkHxB99l",
+      "published_at": "2026-12-23T18:50:20+00:00",
+      "updated_at": "2026-12-23T18:50:20+00:00",
+      "description": "Yuletide brings amazing sales to The Lord of the Rings Online! See the full list of holiday discounts on LOTRO.com: https://www.lotro.com/news/lotro-sales-121726-en #LOTRO",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981984219_1920081946073135_2863638344184851206_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DE4KGXlZNFwQ7kNvwGEqK90&_nc_oc=AdoMIL8NC8abgUri3CGUpj6GjjhRRUjdlaEXyFautUle4jPpDPqUY-Zw0tbVMVonv5E&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=uv12T0dlTjUWCzApu8t7tA&_nc_ss=7f389&oh=00_AQW38KtoBuBMMDXbpsh60iR6C9JWv6JkMXqq9xPsvTU0fw&oe=6B321CDE",
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
     {
       "id": "youtube:zS2RW_W5Agw",
       "title": "Norvegian Cruise (NCLH) est-elle une histoire de rebond?",
@@ -97,6 +133,18 @@
       "source_id": "investi-qc",
       "source_name": "Investi QC",
       "platform": "youtube"
+    },
+    {
+      "id": "facebook:100063889127390:1725755852897369",
+      "title": "Costco va transformer les tarifs douaniers de Trump en rabais sur le papier de toilette.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0BDbPqpDPuLaynGHYqCvVm5yFU2KXTJLam9SdD2fKgrMeGQCRHr3ExZdfzK5rkk2gl",
+      "published_at": "2026-12-23T00:33:05+00:00",
+      "updated_at": "2026-12-23T00:33:05+00:00",
+      "description": "Costco va transformer les tarifs douaniers de Trump en rabais sur le papier de toilette.\n\nAprès avoir récupéré près de 490 millions en remboursements de tarifs douaniers, Costco a décidé d’en faire profiter ses membres en réduisant les prix",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/976525380_3481863208682565_6504092405007801424_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JsP7COD8-IQQ7kNvwG358R0&_nc_oc=AdrFeMwI5yXAHtM9KL-bnPshsYi4bJI_WnmdKQVn5rTSN1KsqHom75X9U2CdVfm6ZAE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=qLA0vw0zb6-hgcqMbsTZNA&_nc_ss=7f389&oh=00_AQVK7pUePnF_5SxjMS8sb54oU1A8aznBcAYyHBUTLFbjTQ&oe=6B323BE0",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
     },
     {
       "id": "youtube:5N9ZQEHQKHY",
@@ -161,11 +209,11 @@
     {
       "id": "facebook:100064655653099:1618201487011691",
       "title": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0Fsn82k9d1Vq3PyafVpQznFhLNKAEieiQTtUPwiqLgeBYiBZT2kmTv6qY49UnZ9Sil",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02KFGJemWF3Fu9U8ePP4kYzzi8dw2B929Az9522f5wBmKBeav4kUMaHgNKVh7AhGNCl",
       "published_at": "2026-12-22T11:00:05+00:00",
       "updated_at": "2026-12-22T11:00:05+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛\n\nN'oubliez que cette semaine, la collecte des matières organiques se fera le mercredi 𝟐𝟑 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲. 📅\n\n𝐄𝐧 𝐫𝐚𝐩𝐩𝐞𝐥 : pour toute la période hivernale, la collecte du compost (bac brun) et des sacs ",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwH-htV8&_nc_oc=AdpJETnp1bbc9A87AIJXxoWh4RWm3mlhVLloGznJwwd1lbO86zZfu1WqSz40JrgERnA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=w8aj9PkFI8UYf_J0xgvTdA&_nc_ss=7f389&oh=00_AQXnJECe41XgBfFqZypcFO5DGJLIX4OaPm0vi2tlav88jA&oe=6B30EEB9",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwH5ZHMS&_nc_oc=Adpcs7CEOP6L-ooH6pD_SkxvbP4Y1eJ2FU-tT55g7NQ8Mj4vpAMtGgecolT9bRtvIVQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=s83pjg04CG9tXXJeTtN7Mg&_nc_ss=7f389&oh=00_AQXAqP1_cgW2jp_Ws8S3ZDN_NwEh0uMGGuSHScuCf009RA&oe=6B324039",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
