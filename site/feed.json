@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-23T02:26:32.506608+00:00",
+  "generated_at": "2026-12-23T10:11:34.511195+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
+      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
+      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
       "item_count": 178
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
+      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T02:26:32.506608+00:00",
+      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
       "item_count": 40
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-23T02:26:32.506608+00:00",
       "item_count": 25
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-23T02:26:32.506608+00:00",
       "item_count": 75
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-23T02:26:32.506608+00:00",
       "item_count": 61
     },
@@ -79,8 +79,8 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-23T02:26:32.506608+00:00",
       "item_count": 60
     }
@@ -91,7 +91,7 @@
       "title": "Norvegian Cruise (NCLH) est-elle une histoire de rebond?",
       "url": "https://www.youtube.com/watch?v=zS2RW_W5Agw",
       "published_at": "2026-12-23T00:43:43+00:00",
-      "updated_at": "2026-12-23T01:50:43+00:00",
+      "updated_at": "2026-12-23T07:09:34+00:00",
       "description": "Norvegian Cruise (NCLH) est-elle une histoire de rebond?",
       "image_url": "https://i3.ytimg.com/vi/zS2RW_W5Agw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +115,7 @@
       "title": "Vertiv refroidit les racks de serveurs",
       "url": "https://www.youtube.com/watch?v=YnlOOkHtdYE",
       "published_at": "2026-12-22T20:42:03+00:00",
-      "updated_at": "2026-12-22T21:04:13+00:00",
+      "updated_at": "2026-12-23T07:44:49+00:00",
       "description": "Vertiv refroidit les racks de serveurs",
       "image_url": "https://i2.ytimg.com/vi/YnlOOkHtdYE/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -151,7 +151,7 @@
       "title": "Rallye ou Tobogan d’ici la fin de l’année? Le rallye du père Noël (Santa Claus Rally) est un",
       "url": "https://www.youtube.com/watch?v=mfKnXsAjcbI",
       "published_at": "2026-12-22T15:42:21+00:00",
-      "updated_at": "2026-12-22T15:47:07+00:00",
+      "updated_at": "2026-12-23T06:59:44+00:00",
       "description": "Rallye ou Tobogan d’ici la fin de l’année? Le rallye du père Noël (Santa Claus Rally) est un phénomène boursier historique où le S&P 500 tend à progresser durant les cinq dernières séances boursières de décembre et les deux premières de janvier. Ce phénomène s’est produit 7 fois au cours des 10 dernières années, mais le père Noël a manqué à l’appel lors des 3 dernières années : 2023, 2024 et 2025. Aura-t-on droit au retour du rallye cette année? Si oui, ce serait du 24 décembre 2026 au 5 janvier 2027.",
       "image_url": "https://i2.ytimg.com/vi/mfKnXsAjcbI/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -271,7 +271,7 @@
       "title": "Bloom Energy (BE) offre de l’électricité sur demande aux centres de données, et sur le site.",
       "url": "https://www.youtube.com/watch?v=hf3_Q2FD0LY",
       "published_at": "2026-12-20T23:42:28+00:00",
-      "updated_at": "2026-12-22T07:47:01+00:00",
+      "updated_at": "2026-12-23T04:58:33+00:00",
       "description": "Bloom Energy (BE) offre de l’électricité sur demande aux centres de données, et sur le site.",
       "image_url": "https://i1.ytimg.com/vi/hf3_Q2FD0LY/hqdefault.jpg",
       "source_id": "investi-qc",
