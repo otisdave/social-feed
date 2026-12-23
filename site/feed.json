@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-23T10:11:34.511195+00:00",
+  "generated_at": "2026-12-23T17:23:01.279291+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
+      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
       "item_count": 53
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
+      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
       "item_count": 178
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
+      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T10:11:34.511195+00:00",
+      "last_success_at": "2026-12-23T17:23:01.279291+00:00",
       "item_count": 40
     },
     {
