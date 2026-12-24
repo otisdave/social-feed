@@ -2,16 +2,16 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-24T03:19:31.200333+00:00",
+  "generated_at": "2026-12-24T11:33:04.215887+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 53
     },
     {
@@ -19,9 +19,9 @@
       "name": "Investi QC",
       "platform": "youtube",
       "url": "https://www.youtube.com/@investi-qc",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 179
     },
     {
@@ -29,9 +29,9 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 26
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 77
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 61
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
+      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
       "item_count": 61
     }
   ],
@@ -105,7 +105,7 @@
       "published_at": "2026-12-23T22:04:41+00:00",
       "updated_at": "2026-12-23T22:04:41+00:00",
       "description": "Your party. Your rules. Your henchmen. 🛡️\n\nWhich henchman do you never leave town without? And which one do you NEVER trust? 👇\n\n#GuildWarsReforged #GuildWars",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e5N5HWhyCTQQ7kNvwFt_pP3&_nc_oc=Adq6mozQQBnSkQi3bWhvQM9EQSEfBXXKmy_E870Cz9d5jtwNNaBUx5QwuR3vtsg_mPk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=JHeO2bh25Dg0UC4wq3ijug&_nc_ss=7f389&oh=00_AQXPTcpthXVeqDDLpm4BcytT10P9T_l6pFUzmxaIWO6VLA&oe=6B326A41",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e5N5HWhyCTQQ7kNvwGdNxSw&_nc_oc=Adrist3LotGsuCf4y9bh73qtIWIeIfvmA2a4mGl1wycrpWya5mgCa-wNAn-JBMiwOsw&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=OZFD37fyKyZuQDKJ8liwdw&_nc_ss=7f389&oh=00_AQXnSsVhTYsHKs_u2t46VqW22cKoGex9MMAaQBMRRtULbg&oe=6B32DAC1",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -115,7 +115,7 @@
       "title": "Stantec (STN) a un carnet de commandes record, selon ses dires",
       "url": "https://www.youtube.com/watch?v=ZGBeFMMyNlk",
       "published_at": "2026-12-23T20:40:56+00:00",
-      "updated_at": "2026-12-23T20:59:56+00:00",
+      "updated_at": "2026-12-24T07:50:42+00:00",
       "description": "Stantec (STN) a un carnet de commandes record, selon ses dires. Elle est en hausse de 30% depuis le passage de Cheval l’investisseur à l’émission en octobre dernier.",
       "image_url": "https://i3.ytimg.com/vi/ZGBeFMMyNlk/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -225,7 +225,7 @@
       "published_at": "2026-12-22T11:00:05+00:00",
       "updated_at": "2026-12-22T11:00:05+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛\n\nN'oubliez que cette semaine, la collecte des matières organiques se fera le mercredi 𝟐𝟑 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲. 📅\n\n𝐄𝐧 𝐫𝐚𝐩𝐩𝐞𝐥 : pour toute la période hivernale, la collecte du compost (bac brun) et des sacs ",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwH4XAGi&_nc_oc=AdrMvuLj2wTQchyeBgd8B_u0fwltlwE_-z8mPrHyy9Az0905c5YX7IoMaap5oZOGzY0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=OjW6DlsBlySbBsJch1CsAA&_nc_ss=7f389&oh=00_AQVdcJ1ir0VvjOPojCqN2MtLxxVhG4r32InozVQuAoEJcg&oe=6B327879",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwEhWRxn&_nc_oc=AdoLwpuUms8CxnFvzuHWeIsUY_RfmGSuixTcVoLYI5TVzvLYf1buv9fcJqGDYYm_kjI&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=8lxMJhzKB9u2efaHutAvaQ&_nc_ss=7f389&oh=00_AQUApy1u8cTR_T5ZEhs6WcTcEgrZKulxQ9V3V5IgnC083w&oe=6B32E8F9",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -233,11 +233,11 @@
     {
       "id": "facebook:100063889127390:1724423463030608",
       "title": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid02ttrAVyLdKiGD2o3WULYprjT1ppAp9sdCSbi7kdNv8y3jQymWTzn9t7Bj7uCtiMKKl",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0psFT2A94ei6xXWjGmZnbinGBmQrCcja7EmW2UP4GrnpcmbuHmGkXzbh8cDNEtjYel",
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2NmxwF3fDfQQ7kNvwFkW2eU&_nc_oc=AdqEjyW3dAVFxuHzc35ho388_uGPhAUQTGoz8jyPGV7KNTD_G8yjFiPJXD5hbGH7YkQ&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=TKRlAAGqJVcjCNy0aYi-Lg&_nc_ss=7f389&oh=00_AQW4qBNOa66SBvHG3meWm5KLg9oZBbWl5tvBFvL1EEsfQw&oe=6B30F3E3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2NmxwF3fDfQQ7kNvwFpJv66&_nc_oc=AdrDEk0-V6xFbq_0y2N1bvfpkfx5GH9Levp3ZqYzODn_PcY-wmDXYcvAwOHWg34vWLk&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=LeauKxTUem27utRm08iQQw&_nc_ss=7f389&oh=00_AQU2H2GXvTl-eYS8W1-f0LAVK_SRkKdadJwArbL5GCKzMQ&oe=6B32EE23",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -391,7 +391,7 @@
       "title": "Cheval l’investisseur n’est pas tant bullish pour 2027",
       "url": "https://www.youtube.com/watch?v=MAyVtlnZoX0",
       "published_at": "2026-12-19T23:42:34+00:00",
-      "updated_at": "2026-12-20T07:16:54+00:00",
+      "updated_at": "2026-12-22T22:10:48+00:00",
       "description": "Cheval l’investisseur n’est pas tant bullish pour 2027",
       "image_url": "https://i2.ytimg.com/vi/MAyVtlnZoX0/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -415,7 +415,7 @@
       "title": "Generac (GNRC) a un beau potentiel avec les centres de données",
       "url": "https://www.youtube.com/watch?v=bVV_-LDnj1A",
       "published_at": "2026-12-19T18:41:09+00:00",
-      "updated_at": "2026-12-20T07:06:00+00:00",
+      "updated_at": "2026-12-22T22:13:24+00:00",
       "description": "Generac (GNRC) a un beau potentiel avec les centres de données",
       "image_url": "https://i3.ytimg.com/vi/bVV_-LDnj1A/hqdefault.jpg",
       "source_id": "investi-qc",
