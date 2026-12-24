@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-24T11:33:04.215887+00:00",
+  "generated_at": "2026-12-24T18:48:32.251834+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
-      "item_count": 179
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
+      "item_count": 180
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 26
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
-      "item_count": 77
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
+      "item_count": 78
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 61
     },
     {
@@ -81,11 +81,35 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T11:33:04.215887+00:00",
+      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1698959225607135",
+      "title": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0319D3Wtq3LLVS2UDL6swXyY887VSDQbiiwrRpuZFqzFkZTY1h5WiqbwWNu82GVZf1l",
+      "published_at": "2026-12-24T18:01:38+00:00",
+      "updated_at": "2026-12-24T18:01:38+00:00",
+      "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nLearn more about this coffer on https://ow.ly/OJPY510hinM: https://ow.ly/p8vS510hinI Now through February 24th! #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:vZrG-4YWx4s",
+      "title": "Lettre du Père Noël aux Investis 🎄❤️",
+      "url": "https://www.youtube.com/watch?v=vZrG-4YWx4s",
+      "published_at": "2026-12-24T15:41:16+00:00",
+      "updated_at": "2026-12-24T15:44:49+00:00",
+      "description": "Lettre du Père Noël aux Investis 🎄❤️",
+      "image_url": "https://i3.ytimg.com/vi/vZrG-4YWx4s/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1698077419028649",
       "title": "Happy Yuletide! Our Yuletide festival continues in-game through January 4th, and you can find our guide on LOTRO.com: ht",
@@ -105,7 +129,7 @@
       "published_at": "2026-12-23T22:04:41+00:00",
       "updated_at": "2026-12-23T22:04:41+00:00",
       "description": "Your party. Your rules. Your henchmen. 🛡️\n\nWhich henchman do you never leave town without? And which one do you NEVER trust? 👇\n\n#GuildWarsReforged #GuildWars",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e5N5HWhyCTQQ7kNvwGdNxSw&_nc_oc=Adrist3LotGsuCf4y9bh73qtIWIeIfvmA2a4mGl1wycrpWya5mgCa-wNAn-JBMiwOsw&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=OZFD37fyKyZuQDKJ8liwdw&_nc_ss=7f389&oh=00_AQXnSsVhTYsHKs_u2t46VqW22cKoGex9MMAaQBMRRtULbg&oe=6B32DAC1",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e5N5HWhyCTQQ7kNvwFbslfJ&_nc_oc=Adpi-dqIoXaWWYzzVDSeKPOpPgWJXtjrb1dU-WTfOLKliYubltYRGZ3-o9DNrtF4M48&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=kEIhugC788u9-zizSN56Mw&_nc_ss=7f389&oh=00_AQUIKTOv6SSVG3G4aPBJxgeBu2y6sH7_lRjrA22eZaCtjA&oe=6B334B41",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -225,7 +249,7 @@
       "published_at": "2026-12-22T11:00:05+00:00",
       "updated_at": "2026-12-22T11:00:05+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛\n\nN'oubliez que cette semaine, la collecte des matières organiques se fera le mercredi 𝟐𝟑 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲. 📅\n\n𝐄𝐧 𝐫𝐚𝐩𝐩𝐞𝐥 : pour toute la période hivernale, la collecte du compost (bac brun) et des sacs ",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwEhWRxn&_nc_oc=AdoLwpuUms8CxnFvzuHWeIsUY_RfmGSuixTcVoLYI5TVzvLYf1buv9fcJqGDYYm_kjI&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=8lxMJhzKB9u2efaHutAvaQ&_nc_ss=7f389&oh=00_AQUApy1u8cTR_T5ZEhs6WcTcEgrZKulxQ9V3V5IgnC083w&oe=6B32E8F9",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwGfp6iz&_nc_oc=AdrQ1D3GFgFljDA8sUBnO_M92UbwVRTOWV7jx8u8yQXlOss4Me3fe88xEcNF-Vspi1M&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=Qj-_YU3oVG1gzg58M7dG5w&_nc_ss=7f389&oh=00_AQVYqZYERJFTRTRUeljO1PsxiM_jsf0mCFxknTGG8XmPPQ&oe=6B332139",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -237,7 +261,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2NmxwF3fDfQQ7kNvwFpJv66&_nc_oc=AdrDEk0-V6xFbq_0y2N1bvfpkfx5GH9Levp3ZqYzODn_PcY-wmDXYcvAwOHWg34vWLk&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=LeauKxTUem27utRm08iQQw&_nc_ss=7f389&oh=00_AQU2H2GXvTl-eYS8W1-f0LAVK_SRkKdadJwArbL5GCKzMQ&oe=6B32EE23",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2NmxwF3fDfQQ7kNvwF6wBze&_nc_oc=Adp-n-y0_wdAkYM8Tt2h1iTDfHDlV0kpx3NgFvQVZg_Dr-oaz6AapKByUKU_x5KkwxE&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=W3C1pNmk-fzSwDBt7GrCzQ&_nc_ss=7f389&oh=00_AQUR87ctJeM6EwoiA1-CnSHhs1CZqbxGUtjDWXwiR5yKBA&oe=6B332663",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
