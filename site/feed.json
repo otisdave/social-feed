@@ -2,15 +2,15 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-23T23:01:35.523700+00:00",
+  "generated_at": "2026-12-24T03:19:31.200333+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-23T23:01:35.523700+00:00",
       "item_count": 53
     },
@@ -19,8 +19,8 @@
       "name": "Investi QC",
       "platform": "youtube",
       "url": "https://www.youtube.com/@investi-qc",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-23T23:01:35.523700+00:00",
       "item_count": 179
     },
@@ -29,8 +29,8 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-23T23:01:35.523700+00:00",
       "item_count": 43
     },
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
       "item_count": 26
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
-      "item_count": 76
+      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
+      "item_count": 77
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
       "item_count": 61
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-23T23:01:35.523700+00:00",
+      "last_success_at": "2026-12-24T03:19:31.200333+00:00",
       "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1698077419028649",
+      "title": "Happy Yuletide! Our Yuletide festival continues in-game through January 4th, and you can find our guide on LOTRO.com: ht",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0TUWjYQxRcBXqZzsQXLkhfvFuKe1MJdmwXeeNKxwUzZpRhijD1PNsZodNNN1vNa8sl",
+      "published_at": "2026-12-23T23:50:18+00:00",
+      "updated_at": "2026-12-23T23:50:18+00:00",
+      "description": "Happy Yuletide! Our Yuletide festival continues in-game through January 4th, and you can find our guide on LOTRO.com: https://www.lotro.com/guides/lotro-yuletide-festival-guide-en\n #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
     {
       "id": "facebook:100069958479615:1483527073989228",
       "title": "Your party. Your rules. Your henchmen. 🛡️",
@@ -93,7 +105,7 @@
       "published_at": "2026-12-23T22:04:41+00:00",
       "updated_at": "2026-12-23T22:04:41+00:00",
       "description": "Your party. Your rules. Your henchmen. 🛡️\n\nWhich henchman do you never leave town without? And which one do you NEVER trust? 👇\n\n#GuildWarsReforged #GuildWars",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e5N5HWhyCTQQ7kNvwHEmMiU&_nc_oc=Adon-R7kh0RvKASjneJD_OeLCx-5rjYwBAPzhA-3-CkTreOYYCs5jnhGSoULMMtlHr4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=z7FbDM5RZv24KhMafLjFBQ&_nc_ss=7f389&oh=00_AQUqsPpnoV06wcjJQQCVpBy7basxr4QG8uiLKxBhTpyIwA&oe=6B323201",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e5N5HWhyCTQQ7kNvwFt_pP3&_nc_oc=Adq6mozQQBnSkQi3bWhvQM9EQSEfBXXKmy_E870Cz9d5jtwNNaBUx5QwuR3vtsg_mPk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=JHeO2bh25Dg0UC4wq3ijug&_nc_ss=7f389&oh=00_AQXPTcpthXVeqDDLpm4BcytT10P9T_l6pFUzmxaIWO6VLA&oe=6B326A41",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -141,7 +153,7 @@
       "published_at": "2026-12-23T00:33:05+00:00",
       "updated_at": "2026-12-23T00:33:05+00:00",
       "description": "Costco va transformer les tarifs douaniers de Trump en rabais sur le papier de toilette.\n\nAprès avoir récupéré près de 490 millions en remboursements de tarifs douaniers, Costco a décidé d’en faire profiter ses membres en réduisant les prix",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/976525380_3481863208682565_6504092405007801424_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JsP7COD8-IQQ7kNvwG358R0&_nc_oc=AdrFeMwI5yXAHtM9KL-bnPshsYi4bJI_WnmdKQVn5rTSN1KsqHom75X9U2CdVfm6ZAE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=qLA0vw0zb6-hgcqMbsTZNA&_nc_ss=7f389&oh=00_AQVK7pUePnF_5SxjMS8sb54oU1A8aznBcAYyHBUTLFbjTQ&oe=6B323BE0",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/976525380_3481863208682565_6504092405007801424_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JsP7COD8-IQQ7kNvwEHkZxy&_nc_oc=AdoxNzUKorsipU5bU5LjtaKqTvNNjTzXTXKO2shRBn3v_fxmpT8EgIdlMMCXTTUE-Bs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=w9OcEU6FFslhJA2OvKovcA&_nc_ss=7f389&oh=00_AQXYxiE98z71rKD5MTmT-HbRGBwBgHY-Cs3B-AlWGZ04vQ&oe=6B327420",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -213,7 +225,7 @@
       "published_at": "2026-12-22T11:00:05+00:00",
       "updated_at": "2026-12-22T11:00:05+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛\n\nN'oubliez que cette semaine, la collecte des matières organiques se fera le mercredi 𝟐𝟑 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲. 📅\n\n𝐄𝐧 𝐫𝐚𝐩𝐩𝐞𝐥 : pour toute la période hivernale, la collecte du compost (bac brun) et des sacs ",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwH5ZHMS&_nc_oc=Adpcs7CEOP6L-ooH6pD_SkxvbP4Y1eJ2FU-tT55g7NQ8Mj4vpAMtGgecolT9bRtvIVQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=s83pjg04CG9tXXJeTtN7Mg&_nc_ss=7f389&oh=00_AQXAqP1_cgW2jp_Ws8S3ZDN_NwEh0uMGGuSHScuCf009RA&oe=6B324039",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwH4XAGi&_nc_oc=AdrMvuLj2wTQchyeBgd8B_u0fwltlwE_-z8mPrHyy9Az0905c5YX7IoMaap5oZOGzY0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=OjW6DlsBlySbBsJch1CsAA&_nc_ss=7f389&oh=00_AQVdcJ1ir0VvjOPojCqN2MtLxxVhG4r32InozVQuAoEJcg&oe=6B327879",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
