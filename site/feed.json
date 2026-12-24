@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-24T18:48:32.251834+00:00",
+  "generated_at": "2026-12-24T23:29:30.485872+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
+      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
-      "item_count": 180
+      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
+      "item_count": 181
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
+      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-24T18:48:32.251834+00:00",
+      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
       "item_count": 40
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 26
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 78
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 61
     },
@@ -79,13 +79,25 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-24T18:48:32.251834+00:00",
       "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "youtube:w0UwD4cWk5g",
+      "title": "8 stocks sous le sapin, mais on ne peut en garder qu’un! | Investi (Ép. 79)",
+      "url": "https://www.youtube.com/watch?v=w0UwD4cWk5g",
+      "published_at": "2026-12-24T20:00:27+00:00",
+      "updated_at": "2026-12-24T23:00:06+00:00",
+      "description": "Pour Noël, on remplace l’échange de cadeaux par un échange de stocks!\n\nHuit compagnies proposées par notre communauté se retrouvent sous le sapin : \n\n- Intuitive Surgical (ISRG)\n- Power Corporation (POW)\n- MercadoLibre (MELI)\n- Dollarama (DOL)\n- GE Vernova (GEV)\n- Caterpillar (CAT)\n- Waste Connections (WCN)\n- Nvidia (NVDA)\n\nOn analyse leurs modèles d’affaires, leurs perspectives de croissance, leurs risques et, surtout, le prix qu’on serait prêt à payer pour leurs actions.\n\nLe défi? On ne peut en garder qu’une seule!\n\nDerek et Marc dévoileront leurs choix le 26 décembre. D’ici là, écris en commentaire le stock avec lequel tu repartirais.\n\nJoyeux Noël à tous les Investis! 🎄\n\nÉpisode enregistré mercredi 16 décembre.\n\nMerci à nos partenaires :\n\nBanque Nationale lance le Compte quotidien sans frais. 0$ de frais mensuel ni solde minimum, à vie. Tous les détails au https://nbc.ca/zero\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nREEE : Pour épargner à l'abri de l'impôt pour vos enfants, cotisez au Régime enregistré d'épargne études : https://www.bnc.ca/particuliers/epargne-placements/reee\n\nParty du Jour de l'an :  pour venir assister à l'épisode du 30 décembre : https://goodstockenbourse.com/products/episode-du-jour-de-l-an\n\n*Le contenu d’Investi est présenté à des fins éducatives et de divertissement et ne constitue pas un conseil financier.",
+      "image_url": "https://i4.ytimg.com/vi/w0UwD4cWk5g/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1698959225607135",
       "title": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!",
@@ -2659,7 +2671,7 @@
       "title": "Votre portefeuille est-il vraiment aussi diversifié que vous le pensez? #bourse",
       "url": "https://www.youtube.com/watch?v=xW1G8cIRl5Y",
       "published_at": "2026-11-22T22:47:32+00:00",
-      "updated_at": "2026-11-25T22:04:20+00:00",
+      "updated_at": "2026-12-23T16:40:15+00:00",
       "description": "Je vous propose de faire le portrait de votre portefeuille pour analyser votre répartition géographique et sectorielle.\n\nVous pourriez découvrir que plusieurs de vos investissements sont concentrés dans les mêmes secteurs ou les mêmes pays.\n\n#placements #investissement",
       "image_url": "https://i1.ytimg.com/vi/xW1G8cIRl5Y/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
