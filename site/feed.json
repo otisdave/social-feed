@@ -2,16 +2,16 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-25T06:09:25.817319+00:00",
+  "generated_at": "2026-12-25T13:54:26.699744+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
       "item_count": 53
     },
     {
@@ -19,19 +19,19 @@
       "name": "Investi QC",
       "platform": "youtube",
       "url": "https://www.youtube.com/@investi-qc",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
-      "item_count": 181
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
+      "item_count": 182
     },
     {
       "id": "hugo-lisoir",
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
       "item_count": 43
     },
     {
@@ -39,9 +39,9 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-24T23:29:30.485872+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T06:09:25.817319+00:00",
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
       "item_count": 26
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T06:09:25.817319+00:00",
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
       "item_count": 78
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T06:09:25.817319+00:00",
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
       "item_count": 62
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T06:09:25.817319+00:00",
+      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
       "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "youtube:ND5uJ8FyBXw",
+      "title": "Cheval l’investisseur inspire les prochaines générations",
+      "url": "https://www.youtube.com/watch?v=ND5uJ8FyBXw",
+      "published_at": "2026-12-24T23:43:24+00:00",
+      "updated_at": "2026-12-25T06:51:30+00:00",
+      "description": "Cheval l’investisseur inspire les prochaines générations",
+      "image_url": "https://i3.ytimg.com/vi/ND5uJ8FyBXw/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064655653099:1615697987262041",
       "title": "𝐍𝐨𝐬 𝐦𝐞𝐢𝐥𝐥𝐞𝐮𝐫𝐬 𝐯œ𝐮𝐱 𝐩𝐨𝐮𝐫 𝐥𝐚 𝐧𝐨𝐮𝐯𝐞𝐥𝐥𝐞 𝐚𝐧𝐧𝐞́𝐞 🥂",
@@ -93,7 +105,7 @@
       "published_at": "2026-12-24T21:00:09+00:00",
       "updated_at": "2026-12-24T21:00:09+00:00",
       "description": "𝐍𝐨𝐬 𝐦𝐞𝐢𝐥𝐥𝐞𝐮𝐫𝐬 𝐯œ𝐮𝐱 𝐩𝐨𝐮𝐫 𝐥𝐚 𝐧𝐨𝐮𝐯𝐞𝐥𝐥𝐞 𝐚𝐧𝐧𝐞́𝐞 🥂\n\nChères citoyennes, Chers citoyens,\n\nQue cette période des Fêtes soit l’occasion de ralentir, de profiter pleinement de la présence de ceux qui vous sont chers et de faire le plein de beaux souve",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwEu7BWV&_nc_oc=AdpHD82fZ1S2MbajPhfZ-ZNsWX0oX4dNEDpW-IV-vOgwrtqhc-ZKkNvXHlJSr516l30&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=zaHcq02Lm9BeNAA0Dvk4Ww&_nc_ss=7f389&oh=00_AQVmcSH63RmUXjeX9wz8iWB2WQpPvGu5doej8MKlYrb-ww&oe=6B33E54D",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwEpOYJj&_nc_oc=AdrklMwxtVKTsMZo_O7uo0mFF9YJ_uO-NUy0QhrMOnsX74nS6s48c6qFL3MBnoB46Fc&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=F5suPzmraBqy8WAE0bTaPg&_nc_ss=7f389&oh=00_AQUA39C71Sc2XbJUdTuUBPF-Z5heiIiCe7jrEPQkrO8w9g&oe=6B3455CD",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -113,7 +125,7 @@
     {
       "id": "facebook:100064792208382:1698959225607135",
       "title": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid0319D3Wtq3LLVS2UDL6swXyY887VSDQbiiwrRpuZFqzFkZTY1h5WiqbwWNu82GVZf1l",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0w7cL35dUfLwyBKdK93Tr66buci3JR5DmUQBH7H5Zfojn6kEAdBDmwNgyzDiUfZ1Gl",
       "published_at": "2026-12-24T18:01:38+00:00",
       "updated_at": "2026-12-24T18:01:38+00:00",
       "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nLearn more about this coffer on https://ow.ly/OJPY510hinM: https://ow.ly/p8vS510hinI Now through February 24th! #LOTRO",
@@ -127,7 +139,7 @@
       "title": "Lettre du Père Noël aux Investis 🎄❤️",
       "url": "https://www.youtube.com/watch?v=vZrG-4YWx4s",
       "published_at": "2026-12-24T15:41:16+00:00",
-      "updated_at": "2026-12-24T15:44:49+00:00",
+      "updated_at": "2026-12-25T07:05:41+00:00",
       "description": "Lettre du Père Noël aux Investis 🎄❤️",
       "image_url": "https://i3.ytimg.com/vi/vZrG-4YWx4s/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -153,7 +165,7 @@
       "published_at": "2026-12-23T22:04:41+00:00",
       "updated_at": "2026-12-23T22:04:41+00:00",
       "description": "Your party. Your rules. Your henchmen. 🛡️\n\nWhich henchman do you never leave town without? And which one do you NEVER trust? 👇\n\n#GuildWarsReforged #GuildWars",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=aP5_p0D1rw0Q7kNvwHzt8ys&_nc_oc=AdoEBNjUOFVEzaNcpBvCQzRsHgQznoHyV0qmbRxWimMz-1uHngHlsJlzGffhVud4FYg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=CGOkzqycvLkg7qzez4oaGQ&_nc_ss=7f389&oh=00_AQWuYHktkV_yr_5C2MzB2hK9NAzVpPNpZc8xq3eueIYzYg&oe=6B33F401",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/982267179_2321567205055049_96449679905920856_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=aP5_p0D1rw0Q7kNvwGNtg_F&_nc_oc=AdpcMaRVEgd4wZAvPfO39qqsaUMg7oSs80T_lzIsszZ80XnxtJTVnjaPbo5YVeuQp-A&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=X7u7aEG9fSMUNVsHnU4UjA&_nc_ss=7f389&oh=00_AQU_9o8kU7vJxAr_pkoUBV9zdF6t8QZ_ldr_BXBPujgAxg&oe=6B342C41",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -285,7 +297,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2NmxwF3fDfQQ7kNvwGuDcpX&_nc_oc=AdpBhg5f9rIGse1sElF2eZCQBjjUvjtQ3rjHx8OsijRIfZfCJL_s90edJUX2dxKczIM&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=RybzpcLsywX8Tec8j_7hqQ&_nc_ss=7f389&oh=00_AQV7RwQbDWYfAo0g4Jsn5O036jSzjgKJ-GqyBqZ3m3XBDA&oe=6B33CF23",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2NmxwF3fDfQQ7kNvwHHM-aq&_nc_oc=AdpRj7aibErOKIov0Ku2rN88VpcK5Z9sWc4q9X9cYSlc-fk6PGfXZzuMEG5sNKozcGM&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=Mf7uKU03Ds8VKyo0mke99Q&_nc_ss=7f389&oh=00_AQUo_84dEXj9S8aLxOgZsNLy9vzstbFcfx6YRrmM_XF6Bw&oe=6B343FA3",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -823,7 +835,7 @@
       "title": "Si vous Voulez que 2027 soit Votre Meilleure Année, Écoutez ça",
       "url": "https://www.youtube.com/watch?v=doHdQcfRmV0",
       "published_at": "2026-12-15T23:00:11+00:00",
-      "updated_at": "2026-12-18T01:19:30+00:00",
+      "updated_at": "2026-12-25T10:43:38+00:00",
       "description": "Pour en apprendre plus sur le modèle de régime d’épargne d’urgence décrit par l’Institut, lisez le livre blanc sur le sujet (en anglais): https://⁠FWL-Emergency-Savings-Accounts-August-2025.pdf⁠\n\nPour en apprendre plus sur l’Institut national de la paie, visitez le ⁠https://paie.ca/⁠\n\nÉp. 361\nIl vous reste quelques jours pour prendre des décisions financières qui pourraient vous faire économiser des milliers de dollars en impôts. Dans cet épisode, je vous explique comment optimiser votre CELI et votre CELIAPP, transformer vos pertes boursières en économies d'impôt et faire l'autopsie de vos finances personnelles. Si vous voulez que 2027 soit votre meilleure année financièrement, voici ce que vous devriez faire avant le 1er janvier.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:28 CÉLI\n02:57 Commanditaire\n03:56 Perte en capital\n06:18 CÉLIAPP\n08:48 Valeur nette et dépenses\n12:06 Conclusion",
       "image_url": "https://i1.ytimg.com/vi/doHdQcfRmV0/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
