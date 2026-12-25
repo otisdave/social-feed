@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-25T13:54:26.699744+00:00",
+  "generated_at": "2026-12-25T19:53:06.940986+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
       "item_count": 53
     },
     {
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
-      "item_count": 182
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
+      "item_count": 183
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
       "item_count": 40
     },
     {
@@ -51,8 +51,8 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
-      "item_count": 26
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
+      "item_count": 27
     },
     {
       "id": "lotro",
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
       "item_count": 78
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
       "item_count": 62
     },
     {
@@ -81,11 +81,35 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-25T13:54:26.699744+00:00",
+      "last_success_at": "2026-12-25T19:53:06.940986+00:00",
       "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "facebook:100069958479615:1485533017121967",
+      "title": "Happy holidays, from our guild hall to yours. ❄️",
+      "url": "https://www.facebook.com/reel/1959698825770853/",
+      "published_at": "2026-12-25T19:00:31+00:00",
+      "updated_at": "2026-12-25T19:00:31+00:00",
+      "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=a4S6l8UPmBMQ7kNvwG0SRfQ&_nc_oc=AdrgDrmSEQbP44s92yl-d2YjHQCHsbqSo8DRT6foK25QAuE6XWtnZTLx9ol6OaTOT3o&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=w2M3Iefet8-VMbB2GVlydg&_nc_ss=7f389&oh=00_AQXV2k1m5tWWYo7DRr8cjx8S-o0fBNz7ZjJPQUwh02sYhg&oe=6B34A904",
+      "source_id": "guild-wars",
+      "source_name": "Guild Wars",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:kOkvD9A_Wlg",
+      "title": "Parmi le panier de stocks qu’on a analysé, Broadcom (AVGO) connaissait la meilleure saisonnalité au",
+      "url": "https://www.youtube.com/watch?v=kOkvD9A_Wlg",
+      "published_at": "2026-12-25T15:38:56+00:00",
+      "updated_at": "2026-12-25T18:09:47+00:00",
+      "description": "Parmi le panier de stocks qu’on a analysé, Broadcom (AVGO) connaissait la meilleure saisonnalité au 4e trimestre dans les 5 dernières années",
+      "image_url": "https://i4.ytimg.com/vi/kOkvD9A_Wlg/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:ND5uJ8FyBXw",
       "title": "Cheval l’investisseur inspire les prochaines générations",
@@ -223,7 +247,7 @@
       "title": "Être Millionnaire au Québec | Riche ou Ordinaire?",
       "url": "https://www.youtube.com/watch?v=5N9ZQEHQKHY",
       "published_at": "2026-12-22T23:00:38+00:00",
-      "updated_at": "2026-12-22T23:00:39+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes, plus de détails ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 362\nÊtre millionnaire au Québec en 2026 n'a plus du tout la même signification qu'en 1980. Aujourd'hui, de nombreux baby-boomers arrivent à la retraite avec une valeur nette dépassant le million grâce à l'équité sur leur maison et à leurs placements. Cette banalisation du statut de millionnaire témoigne de l'explosion des prix de l'immobilier et de la perte du pouvoir d'achat de notre dollar. Dans cet épisode, je déconstruis le mythe du million et remets en question ce que signifie réellement être riche au Québec.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:23 Valeur de l'argent \n01:43 Retraité avec 1 million\n03:31 Coût de la vie\n04:59 Millionnaires au Canada\n07:15 Vos objectifs financiers\n11:09 Devenir riche en 2027\n12:52 Conclusion",
       "image_url": "https://i2.ytimg.com/vi/5N9ZQEHQKHY/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -281,11 +305,11 @@
     {
       "id": "facebook:100064655653099:1618201487011691",
       "title": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02KFGJemWF3Fu9U8ePP4kYzzi8dw2B929Az9522f5wBmKBeav4kUMaHgNKVh7AhGNCl",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0Fhd7jbstBu7iCg9sCzfJL5pkfHkmSGWuBm8j3YEMzg3x9HbqsN2ooQy2hLySQcBKl",
       "published_at": "2026-12-22T11:00:05+00:00",
       "updated_at": "2026-12-22T11:00:05+00:00",
       "description": "𝐂𝐨𝐥𝐥𝐞𝐜𝐭𝐞 𝐝𝐮 𝐜𝐨𝐦𝐩𝐨𝐬𝐭 𝐞𝐧 𝐩𝐞́𝐫𝐢𝐨𝐝𝐞 𝐡𝐢𝐯𝐞𝐫𝐧𝐚𝐥𝐞 ❄️🚛\n\nN'oubliez que cette semaine, la collecte des matières organiques se fera le mercredi 𝟐𝟑 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲. 📅\n\n𝐄𝐧 𝐫𝐚𝐩𝐩𝐞𝐥 : pour toute la période hivernale, la collecte du compost (bac brun) et des sacs ",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M1EFXWcV4aQQ7kNvwGfp6iz&_nc_oc=AdrQ1D3GFgFljDA8sUBnO_M92UbwVRTOWV7jx8u8yQXlOss4Me3fe88xEcNF-Vspi1M&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=Qj-_YU3oVG1gzg58M7dG5w&_nc_ss=7f389&oh=00_AQVYqZYERJFTRTRUeljO1PsxiM_jsf0mCFxknTGG8XmPPQ&oe=6B332139",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/930457756_1711631950367089_3260962837157156750_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PpcW_J0aQxoQ7kNvwGiZmYg&_nc_oc=AdoFpIQUrpdgdLk8lxZXmRvArpQGOeOWlP7ual0HDWZYutOD0QD6YWylEQ-apZgzPEc&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=CprZcME5wU-OE8Nc3MbYSA&_nc_ss=7f389&oh=00_AQVdjE9FCOvzPLrxUmcI6gWwUH5k535OaXAi7KSlw_sScA&oe=6B34AAF9",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -297,7 +321,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2NmxwF3fDfQQ7kNvwHHM-aq&_nc_oc=AdpRj7aibErOKIov0Ku2rN88VpcK5Z9sWc4q9X9cYSlc-fk6PGfXZzuMEG5sNKozcGM&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=Mf7uKU03Ds8VKyo0mke99Q&_nc_ss=7f389&oh=00_AQUo_84dEXj9S8aLxOgZsNLy9vzstbFcfx6YRrmM_XF6Bw&oe=6B343FA3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fACeMrICpQwQ7kNvwE-ekLM&_nc_oc=Ado-XoEiOkU1At-_Fbhm6onqwS6o3dzIHd6ai8h9ISXMjufQ-_SSrSYwzf9JXur0_d8&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=3FWZmMCrvNX_HYsx5pOZXg&_nc_ss=7f389&oh=00_AQXcpH4LpxqCmBZyHJjPoPn48YFybcodw3XSlqNpxUxRYw&oe=6B34B023",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -331,7 +355,7 @@
       "title": "Savez-vous combien vous dépensez sur une période d’un an?",
       "url": "https://www.youtube.com/watch?v=eW5kxy2S5G8",
       "published_at": "2026-12-21T23:16:30+00:00",
-      "updated_at": "2026-12-22T08:41:27+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Une dépense de 20$ ici, une autre de 40$ là, ça peut sembler insignifiant. Mais sur une période de 12 mois, les montants s'accumulent rapidement.\n\nAu moins une fois par année, prenez le temps de comptabiliser vos dépenses par catégorie :\nrestaurants, vêtements, abonnements, divertissement, etc.\n\nVous pourriez être surpris de constater combien vous dépensez réellement et identifier des occasions d'économiser sans nécessairement réduire votre qualité de vie.",
       "image_url": "https://i2.ytimg.com/vi/eW5kxy2S5G8/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -403,7 +427,7 @@
       "title": "Vous aurez droit à 7,500$ en nouveaux droits de cotisation à votre CELI dès janvier 2027",
       "url": "https://www.youtube.com/watch?v=Ro6FVDqxpIw",
       "published_at": "2026-12-20T22:55:20+00:00",
-      "updated_at": "2026-12-22T07:08:42+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Dès le 1er janvier 2027, vous aurez droit à 7,500$ en nouveaux droits de cotisation à votre CELI.\n\nUne personne qui avait 18 ans en 2009 et qui n'a jamais cotisé à son CELI pourrait y investir 116,500$\ndès janvier 2027.\n\nImaginez le potentiel de croissance d'un portefeuille de 116,500$ sur plusieurs décennies, sans avoir à payer un seul dollar d'impôt sur les gains en capital, les dividendes ou les intérêts.",
       "image_url": "https://i3.ytimg.com/vi/Ro6FVDqxpIw/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -835,7 +859,7 @@
       "title": "Si vous Voulez que 2027 soit Votre Meilleure Année, Écoutez ça",
       "url": "https://www.youtube.com/watch?v=doHdQcfRmV0",
       "published_at": "2026-12-15T23:00:11+00:00",
-      "updated_at": "2026-12-25T10:43:38+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Pour en apprendre plus sur le modèle de régime d’épargne d’urgence décrit par l’Institut, lisez le livre blanc sur le sujet (en anglais): https://⁠FWL-Emergency-Savings-Accounts-August-2025.pdf⁠\n\nPour en apprendre plus sur l’Institut national de la paie, visitez le ⁠https://paie.ca/⁠\n\nÉp. 361\nIl vous reste quelques jours pour prendre des décisions financières qui pourraient vous faire économiser des milliers de dollars en impôts. Dans cet épisode, je vous explique comment optimiser votre CELI et votre CELIAPP, transformer vos pertes boursières en économies d'impôt et faire l'autopsie de vos finances personnelles. Si vous voulez que 2027 soit votre meilleure année financièrement, voici ce que vous devriez faire avant le 1er janvier.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:28 CÉLI\n02:57 Commanditaire\n03:56 Perte en capital\n06:18 CÉLIAPP\n08:48 Valeur nette et dépenses\n12:06 Conclusion",
       "image_url": "https://i1.ytimg.com/vi/doHdQcfRmV0/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -931,7 +955,7 @@
       "title": "J'ai du plaisir à trouver des façons de gagner de l'argent et à le multiplier en bourse #podcast",
       "url": "https://www.youtube.com/watch?v=OVGdwUVe5FU",
       "published_at": "2026-12-14T23:02:43+00:00",
-      "updated_at": "2026-12-17T21:32:41+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Pour moi, l'argent, c'est un jeu. Quand je regarde mon portefeuille boursier, je vois des chiffres sur un écran, un peu comme des points dans un jeu vidéo.\n\nCertains travaillent pour se payer des choses qui leur procurent du plaisir. Dans mon cas, c'est le processus d'accumulation de richesse qui me procure du plaisir.",
       "image_url": "https://i4.ytimg.com/vi/OVGdwUVe5FU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -1039,7 +1063,7 @@
       "title": "Mon objectif a toujours été d'atteindre une valeur nette de 10 millions à l'âge de 45 ans",
       "url": "https://www.youtube.com/watch?v=Ef4HqFGjfVc",
       "published_at": "2026-12-14T00:00:47+00:00",
-      "updated_at": "2026-12-16T22:09:04+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Depuis des années, je prends la majorité de mes décisions en fonction de cet objectif. \n\nMais le décès de ma mère, quelques jours avant son 60e anniversaire, m'amène à remettre en question mon style de vie axé sur l'accumulation de richesse.\n\nJe n'ai pas perdu mon ambition mais je commence à réfléchir au prix que je suis prêt à payer pour atteindre mes objectifs financiers.",
       "image_url": "https://i2.ytimg.com/vi/Ef4HqFGjfVc/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -1375,7 +1399,7 @@
       "title": "Si Je Devais Repartir de Zéro | Investisseur Québécois (37 ans)",
       "url": "https://www.youtube.com/watch?v=bB8DsfuvHQQ",
       "published_at": "2026-12-08T23:00:32+00:00",
-      "updated_at": "2026-12-09T14:04:37+00:00",
+      "updated_at": "2026-12-25T16:53:20+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes, plus de détails ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 360\nSi je perdais tout mon argent demain matin, comment est-ce que je m'y prendrais pour reconstruire mon patrimoine? Pour ce 360e épisode du podcast, je vous partage les 4 choses que je ferais pour m'enrichir en partant de zéro. Je vous parle également de mon obsession pour l'argent et des événements qui m'ont amené à remettre en question certaines de mes priorités après 13 ans à accumuler de la richesse. Un épisode beaucoup plus personnel qu'à l'habitude.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n\n00:00 Intro\n00:15 Épisode 360\n03:28 Revenus maximum\n05:54 Surplus budgétaire\n07:40 Acheter des actions\n10:18 Être patient\n12:06 Liberté financière?",
       "image_url": "https://i3.ytimg.com/vi/bB8DsfuvHQQ/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -1459,7 +1483,7 @@
       "title": "Gagner plus d'argent ne veut pas nécessairement dire que vous vous enrichissez",
       "url": "https://www.youtube.com/watch?v=PkuQFgNbVGs",
       "published_at": "2026-12-07T23:42:54+00:00",
-      "updated_at": "2026-12-11T01:40:35+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Si vos dépenses augmentent au même rythme que vos revenus, votre situation financière ne s'améliore pas.\n\nCe qui compte vraiment c'est l'argent qu'il vous reste à la fin du mois parce que c'est ce surplus-là que vous pouvez investir.",
       "image_url": "https://i1.ytimg.com/vi/PkuQFgNbVGs/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -1519,7 +1543,7 @@
       "title": "Arrêtez de perdre votre temps à chercher le meilleur taux d'intérêt sur les CPG",
       "url": "https://www.youtube.com/watch?v=QvIkb0XWGwA",
       "published_at": "2026-12-06T23:20:17+00:00",
-      "updated_at": "2026-12-10T10:24:50+00:00",
+      "updated_at": "2026-12-25T16:53:20+00:00",
       "description": "Vous auriez probablement beaucoup plus à gagner en consacrant ce temps à développer vos compétences et à augmenter vos revenus pour pouvoir investir davantage.\n\nAu début de votre parcours d'investisseur, ce sont principalement vos cotisations qui font croître votre portefeuille.\n\nConcentrez vos efforts là où ils auront le plus d'impact sur votre enrichissement.",
       "image_url": "https://i2.ytimg.com/vi/QvIkb0XWGwA/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -1963,7 +1987,7 @@
       "title": "13 ans de Leçons Financières en 15 min | Investisseur Québécois",
       "url": "https://www.youtube.com/watch?v=7RybC4PuOnU",
       "published_at": "2026-12-01T23:00:23+00:00",
-      "updated_at": "2026-12-11T09:47:47+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes + un abonnement gratuit à mon infolettre. Inscrivez-vous ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 359\nVous pourriez vous retrouver à 55-60 ans et être encore dépendant de votre prochaine paie. Après 13 ans d'investissement en bourse, je vous partage quelques leçons sur l'argent qui risquent de remettre en question votre définition de la réussite financière. Un épisode à écouter avant de prendre votre prochaine grosse décision financière.\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n\n00:00 Intro\n00:22 L'inflation du train de vie\n03:46 Devenir propriétaire?\n07:32 Rendement à tout prix\n10:34 Rabais de 50%\n10:53 Votre patrimoine en 2040\n13:56 Conclusion",
       "image_url": "https://i4.ytimg.com/vi/7RybC4PuOnU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2035,7 +2059,7 @@
       "title": "Mes derniers achats pour mon portefeuille suite à la correction du marché #bourse",
       "url": "https://www.youtube.com/watch?v=oEqCbOv1Er0",
       "published_at": "2026-11-30T23:04:35+00:00",
-      "updated_at": "2026-12-03T22:46:48+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Je document mon parcours comme investisseur autonome, je ne suis pas conseiller financier, ni gestionnaire de portefeuille.\n\nCe ne sont pas des recommandations d'achat ni des suggestions d'investissement. Faites vos propres recherches avant d'investir.",
       "image_url": "https://i4.ytimg.com/vi/oEqCbOv1Er0/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2107,7 +2131,7 @@
       "title": "Quand le pessimisme s'empare du marché, les aubaines se multiplient en bourse #investissement",
       "url": "https://www.youtube.com/watch?v=h5axT4G9K1Q",
       "published_at": "2026-11-29T23:08:34+00:00",
-      "updated_at": "2026-12-02T00:25:31+00:00",
+      "updated_at": "2026-12-25T16:53:20+00:00",
       "description": "Les baisses généralisées sont souvent les meilleurs moments pour dénicher d'excellentes entreprises à rabais.\n\nLa peur des autres investisseurs peut devenir votre opportunité d'investissement à long terme.",
       "image_url": "https://i1.ytimg.com/vi/h5axT4G9K1Q/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2551,7 +2575,7 @@
       "title": "La Bourse Continue de Plonger | J'ai Acheté Trop Tôt?",
       "url": "https://www.youtube.com/watch?v=WhcrBQDLqiA",
       "published_at": "2026-11-24T23:00:30+00:00",
-      "updated_at": "2026-12-07T14:46:16+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "Utilisez le code promo BOURSE50 pour obtenir 50% de rabais sur ma formation pour les investisseurs autonomes, plus de détails ici : https://formation-traders360.mykajabi.com/inscription\n\nÉp. 358\nLe Nasdaq était pas loin d'un bear market et la peur extrême s'est installée chez les investisseurs. Pendant que plusieurs ont paniqué, j'ai décidé d’acheter des actions et de grossir certaines positions. Est-ce que j'ai profité des meilleures aubaines de l'année ou est-ce que je viens d'acheter beaucoup trop tôt?\n\nSuivez-moi sur Facebook, Instagram et Tiktok:\nhttps://www.facebook.com/firmetraders360/\nhttps://www.instagram.com/alextraders360\nhttps://www.tiktok.com/@alexdemers360\n\nAVIS LÉGAL: Les propos de l'animateur ne doivent en aucun cas être interprétés comme une recommandation d’achat d'une action sur les marchés boursiers. Alexandre Demers n'est pas un conseiller financier et toutes les informations partagées dans ce balado ne reflète que son opinion personnelle. Consultez un professionnel accrédité auprès de l'AMF pour obtenir des conseils appropriés à votre situation.\n\n00:00 Intro\n00:25 Inefficience du marché\n02:01 Mr. Market\n04:13 Black Friday\n04:50 Mes achats d'actions\n08:53 Correction boursière\n10:04 Gestion des liquidités\n11:38 Mes investissements\n13:39 Conclusion",
       "image_url": "https://i4.ytimg.com/vi/WhcrBQDLqiA/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2623,7 +2647,7 @@
       "title": "Les investisseurs québécois ont tendance à surinvestir au Canada",
       "url": "https://www.youtube.com/watch?v=9nEtSl2O2jU",
       "published_at": "2026-11-23T23:05:34+00:00",
-      "updated_at": "2026-11-26T22:12:33+00:00",
+      "updated_at": "2026-12-25T16:53:19+00:00",
       "description": "C'est ce qu'on appelle le biais domestique.\n\nPourtant, le marché canadien ne représente qu'une petite fraction de la Bourse mondiale.\n\nEn concentrant son portefeuille ici, on risque de passer à côté de nombreuses occasions",
       "image_url": "https://i2.ytimg.com/vi/9nEtSl2O2jU/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
@@ -2695,7 +2719,7 @@
       "title": "Votre portefeuille est-il vraiment aussi diversifié que vous le pensez? #bourse",
       "url": "https://www.youtube.com/watch?v=xW1G8cIRl5Y",
       "published_at": "2026-11-22T22:47:32+00:00",
-      "updated_at": "2026-12-23T16:40:15+00:00",
+      "updated_at": "2026-12-25T16:53:20+00:00",
       "description": "Je vous propose de faire le portrait de votre portefeuille pour analyser votre répartition géographique et sectorielle.\n\nVous pourriez découvrir que plusieurs de vos investissements sont concentrés dans les mêmes secteurs ou les mêmes pays.\n\n#placements #investissement",
       "image_url": "https://i1.ytimg.com/vi/xW1G8cIRl5Y/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
