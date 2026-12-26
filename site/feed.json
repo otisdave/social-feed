@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-26T13:13:23.160343+00:00",
+  "generated_at": "2026-12-26T18:09:22.715089+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,8 +11,8 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
-      "item_count": 53
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "item_count": 68
     },
     {
       "id": "investi-qc",
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
-      "item_count": 183
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "item_count": 184
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
       "item_count": 27
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
-      "item_count": 78
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "item_count": 79
     },
     {
       "id": "ville-de-lavaltrie",
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
       "item_count": 62
     },
     {
@@ -81,11 +81,35 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
+      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
       "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1701253015377756",
+      "title": "2026 Patron's Coffer Revue!",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0XCyC13Q8zTJPv6tsadQ3Qb1a9oFhnSFogXsAg9uHbvJiqGepN9sGMgNpkUTJSLhTl",
+      "published_at": "2026-12-26T16:55:20+00:00",
+      "updated_at": "2026-12-26T16:55:20+00:00",
+      "description": "2026 Patron's Coffer Revue!\nMiss out on a coffer from the past year? Now’s your second chance! The Patron’s Coffer of the Noldor, Promised Allies, and the Gilded Caravan are back!\nNow through January 4th, 2027!",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:xY8rhg3kfq4",
+      "title": "Gilead Sciences (GILD) est en hausse de plus de 30% en 2026 et a effectivement sauvé le pool de",
+      "url": "https://www.youtube.com/watch?v=xY8rhg3kfq4",
+      "published_at": "2026-12-26T15:38:59+00:00",
+      "updated_at": "2026-12-26T18:05:21+00:00",
+      "description": "Gilead Sciences (GILD) est en hausse de plus de 30% en 2026 et a effectivement sauvé le pool de Cheval l’investisseur",
+      "image_url": "https://i1.ytimg.com/vi/xY8rhg3kfq4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100069958479615:1485533017121967",
       "title": "Happy holidays, from our guild hall to yours. ❄️",
@@ -93,7 +117,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwF0429_&_nc_oc=Adqypvw5C3F6YCQTOm6mR5bXNQzup_B8McRDdTYyXEU-x1lp411fzdy46uxo4WpXsWk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=_Nt01LOPVRu_5zRsLxXSoQ&_nc_ss=7f389&oh=00_AQXcvzvafSIEG7hoML6LoDJnUq22plYxcvZSeR5cnZ1Tcg&oe=6B358A04",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwHsUCif&_nc_oc=Adp8Rbc3bes2mpStkFRugswvnidjm5VTElp-p3xBKo_FBxl4R-F81Ax6fYFRUZiNavk&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=Zyk1FSTRT5VIhz3BVbyBAA&_nc_ss=7f389&oh=00_AQU_LkpDgoIhsiQJ90v_YwOr5KLvnpuVfy4i-Gh_SPOS3Q&oe=6B35C244",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -125,11 +149,11 @@
     {
       "id": "facebook:100064655653099:1615697987262041",
       "title": "𝐍𝐨𝐬 𝐦𝐞𝐢𝐥𝐥𝐞𝐮𝐫𝐬 𝐯œ𝐮𝐱 𝐩𝐨𝐮𝐫 𝐥𝐚 𝐧𝐨𝐮𝐯𝐞𝐥𝐥𝐞 𝐚𝐧𝐧𝐞́𝐞 🥂",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02xYPajUpUw6beUbCAvboXsxSkMKnWzhQ5tWxv74BoTc9sy6uEtTPZmh2XVn86QxJ2l",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0tzkPpKC862Cowp4FLxFgkxUsMnV6aKGrCq7AzT1v39MZciq7Z55yYJy83wKAthfZl",
       "published_at": "2026-12-24T21:00:09+00:00",
       "updated_at": "2026-12-24T21:00:09+00:00",
       "description": "𝐍𝐨𝐬 𝐦𝐞𝐢𝐥𝐥𝐞𝐮𝐫𝐬 𝐯œ𝐮𝐱 𝐩𝐨𝐮𝐫 𝐥𝐚 𝐧𝐨𝐮𝐯𝐞𝐥𝐥𝐞 𝐚𝐧𝐧𝐞́𝐞 🥂\n\nChères citoyennes, Chers citoyens,\n\nQue cette période des Fêtes soit l’occasion de ralentir, de profiter pleinement de la présence de ceux qui vous sont chers et de faire le plein de beaux souve",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwGTcw3W&_nc_oc=AdoLlDaAOCJFSDT7OkU4c4hbUKxiWgPdvYTArDx2jyCkL6dSKPiTtthtkv_9QbVXxhw&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=bNM1Dxc3kS3L-ThNL0lvZQ&_nc_ss=7f389&oh=00_AQXcMKKIGGMkk67uDjlg9S8nAhyDtr1NbsKxAcXJ7gOhMA&oe=6B35A74D",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwEqYqq_&_nc_oc=AdoGG_Cyr1o9BZEg97JDQwg7JmXdECg32VxXqE5sxv7Gmqjtg-j1c5gjdp42ItX4M-c&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=ZLjMyMy_Db0z6joKVEUvXw&_nc_ss=7f389&oh=00_AQU1pDIOq0oLmFzO_PV_k6eDmG4shIb6z7pnFKZw2iiPzA&oe=6B35DF8D",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -321,7 +345,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fACeMrICpQwQ7kNvwGt4txH&_nc_oc=Adqy5F1CYdVa15HPsOkEBSvi8EP3JZRS5W2Xzlk-Ox7pj_Lbyg7jxYPv77VofTnXgoA&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=RiU8MiJs_l0lqGzu_pyKbw&_nc_ss=7f389&oh=00_AQUmn6VQakbOGGXSbMLvk8Uh2ES0eL1VdrdsU9kk_jLulw&oe=6B359123",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fACeMrICpQwQ7kNvwGfN3Kc&_nc_oc=AdrueqKDtU1_I5GF6QPzJ8MkKLSecOJlIpuHU_kA6VUWrOMSS8GP3Wh09m9DMX-5ZPQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=1bQ5_u1jArDM3GxJGzAUwg&_nc_ss=7f389&oh=00_AQXKNnomsAdq5BraYYToQJS-HdbLStcn6JfZ7BPPuSjk8Q&oe=6B35C963",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -6531,6 +6555,42 @@
       "platform": "youtube"
     },
     {
+      "id": "youtube:xH9px1ip310",
+      "title": "House 17 : l'ordinateur qui imprimait les faux relevés de Madoff",
+      "url": "https://www.youtube.com/watch?v=xH9px1ip310",
+      "published_at": "2026-09-30T12:00:14+00:00",
+      "updated_at": "2026-11-25T00:16:52+00:00",
+      "description": "Un ordinateur à part imprimait des milliers de pages de faux relevés. Ceux qui retiraient étaient payés avec les dépôts des autres. 100 000 dollars placés début 1991 affichaient près de 500 000 fin 2004 : sur le papier.\n#Shorts #Madoff #arnaque #finance\n\nVidéo complète : https://youtu.be/F41b9V0rhIo",
+      "image_url": "https://i1.ytimg.com/vi/xH9px1ip310/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:pn32dQfVGeQ",
+      "title": "Où était vraiment l'argent de Madoff ? Sur un seul compte bancaire",
+      "url": "https://www.youtube.com/watch?v=pn32dQfVGeQ",
+      "published_at": "2026-09-30T09:30:28+00:00",
+      "updated_at": "2026-11-24T19:46:09+00:00",
+      "description": "L'argent des clients arrivait sur un seul compte à la Chase Manhattan Bank, le « compte 703 » : 150 milliards de dollars y sont passés entre 1986 et 2008, sans acheter une seule action. Les relevés étaient inventés après coup.\n#Shorts #Madoff #Ponzi #arnaque\n\nVidéo complète : https://youtu.be/F41b9V0rhIo",
+      "image_url": "https://i1.ytimg.com/vi/pn32dQfVGeQ/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:o4JnIkw9ViE",
+      "title": "Madoff promettait peu, et c'est pour ça que tout le monde y croyait",
+      "url": "https://www.youtube.com/watch?v=o4JnIkw9ViE",
+      "published_at": "2026-09-30T07:00:35+00:00",
+      "updated_at": "2026-11-19T16:28:35+00:00",
+      "description": "Ponzi promettait 50 % en quelques semaines. Madoff, 10 à 12 % par an, avec presque jamais un mois de baisse : 7 mois sur 174 d'après les chiffres publiés par son plus gros fonds. Un client qui ne retire jamais, c'est un client qu'on n'a jamais besoin de payer.\n#Shorts #Madoff #investissement #arnaque\n\nVidéo complète : https://youtu.be/F41b9V0rhIo",
+      "image_url": "https://i4.ytimg.com/vi/o4JnIkw9ViE/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:YUP2h1EZnnk",
       "title": "Comment Devenir Millionnaire avec la Bourse | Investisseur Québécois",
       "url": "https://www.youtube.com/watch?v=YUP2h1EZnnk",
@@ -6540,6 +6600,18 @@
       "image_url": "https://i2.ytimg.com/vi/YUP2h1EZnnk/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
       "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:QqoT3gnkBhQ",
+      "title": "La question qui trie n'importe quelle idée de business en cinq secondes",
+      "url": "https://www.youtube.com/watch?v=QqoT3gnkBhQ",
+      "published_at": "2026-09-29T17:00:27+00:00",
+      "updated_at": "2026-11-29T09:51:35+00:00",
+      "description": "Reprenez les douze : la mousse repousse, la pelouse repousse, le linge se salit. Aucun n'est brillant, tous sont constants. La seule question à poser : est-ce que ça me paie une fois, ou chaque mois ? Vendre une crêpe, c'est une fois. Louer la crêperie, c'est chaque mois.\n#Shorts #business #mindset #argent\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i2.ytimg.com/vi/QqoT3gnkBhQ/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
       "platform": "youtube"
     },
     {
@@ -6555,6 +6627,54 @@
       "platform": "youtube"
     },
     {
+      "id": "youtube:liWDl2HOSV0",
+      "title": "Laverie automatique : le seul business de la liste qui tourne 24 h sur 24 sans vous",
+      "url": "https://www.youtube.com/watch?v=liWDl2HOSV0",
+      "published_at": "2026-09-29T14:30:07+00:00",
+      "updated_at": "2026-11-30T16:56:34+00:00",
+      "description": "Numéro 1 : la laverie automatique. 3 800 laveries en 2023, 4 200 en 2025 (Observatoire de la franchise). Selon les enseignes, 15 000 à 50 000 € pour démarrer, et une laverie fonctionne sans personnel, parfois 24 h sur 24.\n#Shorts #laverie #business #revenuspassifs\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i1.ytimg.com/vi/liWDl2HOSV0/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:tLoP9O-8jZ8",
+      "title": "Distributeurs automatiques : 600 000 appareils en France, et une machine qui travaille le dimanche",
+      "url": "https://www.youtube.com/watch?v=tLoP9O-8jZ8",
+      "published_at": "2026-09-29T12:00:18+00:00",
+      "updated_at": "2026-11-24T23:19:27+00:00",
+      "description": "Numéro 6 : les distributeurs automatiques. 600 000 appareils en France, 2,7 milliards d'euros de chiffre d'affaires par an (NAVSA). Le vrai travail, c'est l'emplacement ; une fois la porte ouverte, la machine encaisse la nuit et les jours fériés.\n#Shorts #distributeur #business #revenuspassifs\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i1.ytimg.com/vi/tLoP9O-8jZ8/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:l1oUSqzmfKE",
+      "title": "Micro-entrepreneurs : seuls 28 % sont encore actifs cinq ans après (INSEE)",
+      "url": "https://www.youtube.com/watch?v=l1oUSqzmfKE",
+      "published_at": "2026-09-29T09:30:27+00:00",
+      "updated_at": "2026-11-19T16:26:33+00:00",
+      "description": "Le chiffre que les vidéos « revenus passifs » oublient : sur les micro-entrepreneurs immatriculés en 2018, seuls 28 % étaient encore actifs cinq ans après. Et ceux qui restent gagnent en moyenne 20 000 € de chiffre d'affaires par an (INSEE Première n° 2069).\n#Shorts #INSEE #microentrepreneur #argent\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i1.ytimg.com/vi/l1oUSqzmfKE/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:pzgW-sqbxe4",
+      "title": "Nettoyage de bureaux : 22 milliards d'euros par an, et un revenu qui tombe le premier du mois",
+      "url": "https://www.youtube.com/watch?v=pzgW-sqbxe4",
+      "published_at": "2026-09-29T07:00:29+00:00",
+      "updated_at": "2026-11-30T13:29:32+00:00",
+      "description": "Numéro 7 : le nettoyage de bureaux. Plus de 15 000 entreprises, plus de 600 000 emplois, 22 milliards d'euros de chiffre d'affaires (fédération des entreprises de propreté). Un contrat par an, renouvelé tacitement.\n#Shorts #nettoyage #business #entreprise\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i1.ytimg.com/vi/pzgW-sqbxe4/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:FPFddWz-kuk",
       "title": "Je surveille le prix des actions de Home Depot (HD) qui continue de baisser #bourse",
       "url": "https://www.youtube.com/watch?v=FPFddWz-kuk",
@@ -6567,6 +6687,66 @@
       "platform": "youtube"
     },
     {
+      "id": "youtube:ibsiEHYu9Gs",
+      "title": "Réparation d'électroménager : l'État a changé la règle du jeu",
+      "url": "https://www.youtube.com/watch?v=ibsiEHYu9Gs",
+      "published_at": "2026-09-28T17:00:31+00:00",
+      "updated_at": "2026-11-24T20:26:28+00:00",
+      "description": "Numéro 8 : la réparation d'électroménager. Grâce au bonus réparation, 50 € sont retirés de la facture pour un lave-linge, 60 pour un téléviseur, 40 pour un aspirateur : 261 objets concernés, chez les réparateurs labellisés QualiRépar.\n#Shorts #bonusréparation #électroménager #business\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i2.ytimg.com/vi/ibsiEHYu9Gs/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:1Xp3WP7oOWw",
+      "title": "Punaises de lit : 11 % des foyers infestés, et un client qui ne discute pas le prix",
+      "url": "https://www.youtube.com/watch?v=1Xp3WP7oOWw",
+      "published_at": "2026-09-28T14:30:26+00:00",
+      "updated_at": "2026-11-30T07:05:51+00:00",
+      "description": "Numéro 9 : les punaises de lit. Entre 2017 et 2022, 11 % des foyers français ont été infestés (Anses) ; s'en débarrasser coûte en moyenne 866 € par foyer. Répugnant, certifié… et sans concurrence.\n#Shorts #punaisesdelit #business #argent\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i2.ytimg.com/vi/1Xp3WP7oOWw/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:JJVtwWhirmI",
+      "title": "Entretien de piscines : 3,7 millions de bassins en France, et un client qui revient chaque semaine",
+      "url": "https://www.youtube.com/watch?v=JJVtwWhirmI",
+      "published_at": "2026-09-28T12:00:32+00:00",
+      "updated_at": "2026-11-30T10:25:22+00:00",
+      "description": "Numéro 10 : l'entretien de piscines. Près de 3,7 millions de piscines privées en France, une pour 38 habitants (fédération des professionnels de la piscine). Une piscine qu'on n'entretient pas devient verte en quelques jours.\n#Shorts #piscine #business #revenuspassifs\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i3.ytimg.com/vi/JJVtwWhirmI/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:rYgxsRhMYMg",
+      "title": "Entretien de jardins : votre client ne paie que la moitié, l'État finance le reste",
+      "url": "https://www.youtube.com/watch?v=rYgxsRhMYMg",
+      "published_at": "2026-09-28T09:30:11+00:00",
+      "updated_at": "2026-12-01T10:27:51+00:00",
+      "description": "Numéro 11 : l'entretien de jardins. Les petits travaux de jardinage sont des services à la personne : le client récupère 50 % en crédit d'impôt, même s'il ne paie pas d'impôt (source : service-public.gouv.fr, fiche F12).\n#Shorts #jardinage #créditdimpôt #business\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i3.ytimg.com/vi/rYgxsRhMYMg/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:BFiKYa7GIGE",
+      "title": "Nettoyage haute pression : le business que personne ne veut raconter à un dîner",
+      "url": "https://www.youtube.com/watch?v=BFiKYa7GIGE",
+      "published_at": "2026-09-28T07:00:33+00:00",
+      "updated_at": "2026-11-30T16:00:43+00:00",
+      "description": "Numéro 12 : le nettoyage haute pression. Les professionnels facturent une terrasse entre 3,50 et 10 € le mètre carré. Le matériel tient dans un coffre de voiture. Et la mousse repousse chaque printemps : le client vous rappelle.\n#Shorts #business #revenuspassifs #entrepreneuriat\n\nVidéo complète : https://youtu.be/ge1DzBd1mwE",
+      "image_url": "https://i3.ytimg.com/vi/BFiKYa7GIGE/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:7Pt0DKYeZq8",
       "title": "Je suis déjà actionnaire de McDonald’s avec un prix d'achat moyen de 250$ #mcd",
       "url": "https://www.youtube.com/watch?v=7Pt0DKYeZq8",
@@ -6576,6 +6756,30 @@
       "image_url": "https://i4.ytimg.com/vi/7Pt0DKYeZq8/hqdefault.jpg",
       "source_id": "alex-demers-finance360",
       "source_name": "Alex Demers — Finance 360",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:Ljr6SUEbql4",
+      "title": "La méthode du Loup de Wall Street est sur WhatsApp : l'AMF alerte, un Français sur six a déjà été vi",
+      "url": "https://www.youtube.com/watch?v=Ljr6SUEbql4",
+      "published_at": "2026-09-26T17:00:17+00:00",
+      "updated_at": "2026-11-29T17:52:36+00:00",
+      "description": "Des groupes WhatsApp promettent qu'une action, souvent américaine et peu échangée, va exploser. Les organisateurs possèdent déjà les titres : quand vous achetez, ils revendent. C'est le pump and dump de Stratton Oakmont, trente ans plus tard. Une seule question : qui vend, quand vous achetez ? Et vérifiez les listes noires de l'AMF.\n#Shorts #AMF #arnaque #WhatsApp\n\nVidéo complète : https://youtu.be/24MqjynhcjU",
+      "image_url": "https://i1.ytimg.com/vi/Ljr6SUEbql4/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:igU4x6GFOW8",
+      "title": "Il a annoncé avoir « terminé » de rembourser ses victimes : elles ont récupéré à peine 1 dollar sur",
+      "url": "https://www.youtube.com/watch?v=igU4x6GFOW8",
+      "published_at": "2026-09-26T14:30:27+00:00",
+      "updated_at": "2026-11-19T16:33:50+00:00",
+      "description": "110,4 millions de dollars ordonnés pour 1 513 clients. En 2018, 12,8 millions versés, surtout grâce aux biens saisis. Ses conférences lui rapportent au moins 9 millions. Puis le 28 avril 2026, vingt ans jour pour jour après sa sortie de prison, il annonce avoir « terminé » : la loi américaine éteint l'obligation de payer au bout de vingt ans.\n#Shorts #JordanBelfort #restitution #victimes\n\nVidéo complète : https://youtu.be/24MqjynhcjU",
+      "image_url": "https://i2.ytimg.com/vi/igU4x6GFOW8/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
       "platform": "youtube"
     },
     {
