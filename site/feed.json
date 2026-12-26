@@ -2,16 +2,16 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-26T05:58:56.543263+00:00",
+  "generated_at": "2026-12-26T13:13:23.160343+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-26T00:05:04.691008+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 53
     },
     {
@@ -19,9 +19,9 @@
       "name": "Investi QC",
       "platform": "youtube",
       "url": "https://www.youtube.com/@investi-qc",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-26T00:05:04.691008+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 183
     },
     {
@@ -29,9 +29,9 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-26T00:05:04.691008+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 43
     },
     {
@@ -39,9 +39,9 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-26T00:05:04.691008+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T05:58:56.543263+00:00",
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 27
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T05:58:56.543263+00:00",
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 78
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T05:58:56.543263+00:00",
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 62
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T05:58:56.543263+00:00",
+      "last_success_at": "2026-12-26T13:13:23.160343+00:00",
       "item_count": 61
     }
   ],
@@ -93,7 +93,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwFLB3iV&_nc_oc=AdqHTXZgAI4nhG2b5V1j5mvcJwAv7QIoSTMowtlZixQmzNQYftiJbeWFEneyP7vW6-g&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=3Ruj6Ypi8B5Hj7VzD0lxHw&_nc_ss=7f389&oh=00_AQXoQnjVZhyMPeXdq6XIkx1aATic7e6nOkxxnAFqoUfLzA&oe=6B351984",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwF0429_&_nc_oc=Adqypvw5C3F6YCQTOm6mR5bXNQzup_B8McRDdTYyXEU-x1lp411fzdy46uxo4WpXsWk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=_Nt01LOPVRu_5zRsLxXSoQ&_nc_ss=7f389&oh=00_AQXcvzvafSIEG7hoML6LoDJnUq22plYxcvZSeR5cnZ1Tcg&oe=6B358A04",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -103,7 +103,7 @@
       "title": "Parmi le panier de stocks qu’on a analysé, Broadcom (AVGO) connaissait la meilleure saisonnalité au",
       "url": "https://www.youtube.com/watch?v=kOkvD9A_Wlg",
       "published_at": "2026-12-25T15:38:56+00:00",
-      "updated_at": "2026-12-25T18:09:47+00:00",
+      "updated_at": "2026-12-26T07:36:50+00:00",
       "description": "Parmi le panier de stocks qu’on a analysé, Broadcom (AVGO) connaissait la meilleure saisonnalité au 4e trimestre dans les 5 dernières années",
       "image_url": "https://i4.ytimg.com/vi/kOkvD9A_Wlg/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -129,7 +129,7 @@
       "published_at": "2026-12-24T21:00:09+00:00",
       "updated_at": "2026-12-24T21:00:09+00:00",
       "description": "𝐍𝐨𝐬 𝐦𝐞𝐢𝐥𝐥𝐞𝐮𝐫𝐬 𝐯œ𝐮𝐱 𝐩𝐨𝐮𝐫 𝐥𝐚 𝐧𝐨𝐮𝐯𝐞𝐥𝐥𝐞 𝐚𝐧𝐧𝐞́𝐞 🥂\n\nChères citoyennes, Chers citoyens,\n\nQue cette période des Fêtes soit l’occasion de ralentir, de profiter pleinement de la présence de ceux qui vous sont chers et de faire le plein de beaux souve",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwED1c3m&_nc_oc=AdonO1x8rdREh7Bdxd9tx-6y9HmTaF8_S3CLNR9qmez22CU4fUm7poIbPSH04gi3vOE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=_yg-aGvWjB84ci86LYTAEw&_nc_ss=7f389&oh=00_AQXLU1b7rhf2d0vlTb3bTQDWWpM1l63Qm8Gn5tk6xnylVQ&oe=6B3536CD",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwGTcw3W&_nc_oc=AdoLlDaAOCJFSDT7OkU4c4hbUKxiWgPdvYTArDx2jyCkL6dSKPiTtthtkv_9QbVXxhw&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=bNM1Dxc3kS3L-ThNL0lvZQ&_nc_ss=7f389&oh=00_AQXcMKKIGGMkk67uDjlg9S8nAhyDtr1NbsKxAcXJ7gOhMA&oe=6B35A74D",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -149,7 +149,7 @@
     {
       "id": "facebook:100064792208382:1698959225607135",
       "title": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid0w7cL35dUfLwyBKdK93Tr66buci3JR5DmUQBH7H5Zfojn6kEAdBDmwNgyzDiUfZ1Gl",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02zy43DkZJWmkjFKCRz8wFP9q7HbknmVgqcaqo8ZwuRPqFSuSF8dcNXfB1hM1ADJLJl",
       "published_at": "2026-12-24T18:01:38+00:00",
       "updated_at": "2026-12-24T18:01:38+00:00",
       "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nLearn more about this coffer on https://ow.ly/OJPY510hinM: https://ow.ly/p8vS510hinI Now through February 24th! #LOTRO",
@@ -321,7 +321,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fACeMrICpQwQ7kNvwEpG5LB&_nc_oc=AdqcPiuj7ke4RiwahztWQVIcxkBQn5hN4FA3lHkPBMnNSCC9W0klX44OdwpBsiDkwBE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=vx4XHLKCqI2pRkPPoc4cLA&_nc_ss=7f389&oh=00_AQXZ0Z2SBzBW5G5Tfdpz7mfTjse3u1ZUXCLtP7gBz56UJw&oe=6B3520A3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fACeMrICpQwQ7kNvwGt4txH&_nc_oc=Adqy5F1CYdVa15HPsOkEBSvi8EP3JZRS5W2Xzlk-Ox7pj_Lbyg7jxYPv77VofTnXgoA&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=RiU8MiJs_l0lqGzu_pyKbw&_nc_ss=7f389&oh=00_AQUmn6VQakbOGGXSbMLvk8Uh2ES0eL1VdrdsU9kk_jLulw&oe=6B359123",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
