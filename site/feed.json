@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-26T18:09:22.715089+00:00",
+  "generated_at": "2026-12-26T21:55:10.832453+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,8 +11,8 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
-      "item_count": 68
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "item_count": 83
     },
     {
       "id": "investi-qc",
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
-      "item_count": 184
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "item_count": 185
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
       "item_count": 27
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
       "item_count": 79
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
       "item_count": 62
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T18:09:22.715089+00:00",
+      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
       "item_count": 61
     }
   ],
   "items": [
+    {
+      "id": "youtube:14T8YOPZPhI",
+      "title": "Quand tu réalise combien le stock picking t’a coûté cette année",
+      "url": "https://www.youtube.com/watch?v=14T8YOPZPhI",
+      "published_at": "2026-12-26T21:40:13+00:00",
+      "updated_at": "2026-12-26T21:41:56+00:00",
+      "description": "Quand tu réalise combien le stock picking t’a coûté cette année",
+      "image_url": "https://i2.ytimg.com/vi/14T8YOPZPhI/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064792208382:1701253015377756",
       "title": "2026 Patron's Coffer Revue!",
@@ -117,7 +129,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwHsUCif&_nc_oc=Adp8Rbc3bes2mpStkFRugswvnidjm5VTElp-p3xBKo_FBxl4R-F81Ax6fYFRUZiNavk&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=Zyk1FSTRT5VIhz3BVbyBAA&_nc_ss=7f389&oh=00_AQU_LkpDgoIhsiQJ90v_YwOr5KLvnpuVfy4i-Gh_SPOS3Q&oe=6B35C244",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwEp9uOh&_nc_oc=AdpC6xe_oTpcftItcGzoW0Ctq8Qqoq0vV9w3W-u7TCmjaibii2neHeFWWTZ1iDDnmQ8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=v24H9QfWFO17DlFKeAVgfA&_nc_ss=7f389&oh=00_AQYKuYpbm3m_d8l7g_gQHUSLV6oagk4-8eS8I0BfET4FdQ&oe=6B35FA84",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -153,7 +165,7 @@
       "published_at": "2026-12-24T21:00:09+00:00",
       "updated_at": "2026-12-24T21:00:09+00:00",
       "description": "𝐍𝐨𝐬 𝐦𝐞𝐢𝐥𝐥𝐞𝐮𝐫𝐬 𝐯œ𝐮𝐱 𝐩𝐨𝐮𝐫 𝐥𝐚 𝐧𝐨𝐮𝐯𝐞𝐥𝐥𝐞 𝐚𝐧𝐧𝐞́𝐞 🥂\n\nChères citoyennes, Chers citoyens,\n\nQue cette période des Fêtes soit l’occasion de ralentir, de profiter pleinement de la présence de ceux qui vous sont chers et de faire le plein de beaux souve",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwEqYqq_&_nc_oc=AdoGG_Cyr1o9BZEg97JDQwg7JmXdECg32VxXqE5sxv7Gmqjtg-j1c5gjdp42ItX4M-c&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=ZLjMyMy_Db0z6joKVEUvXw&_nc_ss=7f389&oh=00_AQU1pDIOq0oLmFzO_PV_k6eDmG4shIb6z7pnFKZw2iiPzA&oe=6B35DF8D",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwHu6CzA&_nc_oc=Ador7OBm3iNm36ozMUX6Z-IOEBg9yQzaK3lH5tzOl7c5eTY3tWLhBc_BjosiNlqJ-0k&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=SLCAXyTTZ9_U_5vwltQcpQ&_nc_ss=7f389&oh=00_AQYBt8J8GRqydUzBXPEbmkBRGeMZynaWCpWYJVYIcmlk4g&oe=6B3617CD",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -345,7 +357,7 @@
       "published_at": "2026-12-22T00:26:38+00:00",
       "updated_at": "2026-12-22T00:26:38+00:00",
       "description": "La taxe québécoise sur l’essence vient de baisser de 7 cents le litre.\n\nEn théorie, c’est une économie de 3,50$ sur un plein de 50 litres.\n\nPar contre, je suis curieux de voir si ça va vraiment se rendre dans les poches des automobilistes q",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fACeMrICpQwQ7kNvwGfN3Kc&_nc_oc=AdrueqKDtU1_I5GF6QPzJ8MkKLSecOJlIpuHU_kA6VUWrOMSS8GP3Wh09m9DMX-5ZPQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=1bQ5_u1jArDM3GxJGzAUwg&_nc_ss=7f389&oh=00_AQXKNnomsAdq5BraYYToQJS-HdbLStcn6JfZ7BPPuSjk8Q&oe=6B35C963",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/935987830_1917464022767270_1092374652295764233_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fACeMrICpQwQ7kNvwEBx2F7&_nc_oc=AdpCFvD6SeAUwp3Dpi7GiV_xmJwQym53HRa4og05eLAdDK8ERbrhKZkgxnryi0BHKhc&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=lZwYRoQa0w5K26hhUg346A&_nc_ss=7f389&oh=00_AQZ3KlqFKEX0Vg50dafX7YKZtQGNn_FKTXINvV6kHMiGPA&oe=6B3601A3",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -6843,6 +6855,54 @@
       "platform": "youtube"
     },
     {
+      "id": "youtube:ownFN1fQUmk",
+      "title": "Retraites : 422 milliards d'euros par an, 1 euro de dépense publique sur 4",
+      "url": "https://www.youtube.com/watch?v=ownFN1fQUmk",
+      "published_at": "2026-09-22T12:00:00+00:00",
+      "updated_at": "2026-11-30T08:01:22+00:00",
+      "description": "Sur votre fiche de paie, la cotisation retraite est prélevée deux fois : sur votre salaire et chez l'employeur. Cet argent n'est pas placé : il ressort presque entièrement le même mois. En 2025 : 422 milliards d'euros de pensions, 14 % de ce que la France produit en un an.\n#Shorts #retraite #cotisations #fichedepaie\n\nVidéo complète : https://youtu.be/7KLVjNqPjek",
+      "image_url": "https://i4.ytimg.com/vi/ownFN1fQUmk/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:foRA0RslpFc",
+      "title": "Retraite : à quel âge partez-vous ? Tout dépend de votre année de naissance",
+      "url": "https://www.youtube.com/watch?v=foRA0RslpFc",
+      "published_at": "2026-09-22T09:30:24+00:00",
+      "updated_at": "2026-11-30T18:46:10+00:00",
+      "description": "Né avant septembre 1961 : 62 ans. Né en 1964 ou début 1965 : le palier gelé. Les 64 ans ne concernent, pour l'instant, que les personnes nées à partir de 1969. Et en moyenne, les Français partent à 63 ans.\n#Shorts #retraite #âgededépart #64ans\n\nVidéo complète : https://youtu.be/7KLVjNqPjek",
+      "image_url": "https://i3.ytimg.com/vi/foRA0RslpFc/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:bPkLJifHnmU",
+      "title": "64 ans : l'âge légal dont tout le monde a parlé ne s'applique encore à personne",
+      "url": "https://www.youtube.com/watch?v=bPkLJifHnmU",
+      "published_at": "2026-09-22T07:00:09+00:00",
+      "updated_at": "2026-11-24T22:01:25+00:00",
+      "description": "Quatorze journées de mobilisation, plus d'un million de manifestants, un texte adopté sans vote des députés. Sauf qu'en septembre 2026, l'âge légal de 64 ans ne s'applique encore à personne : la réforme a été suspendue fin 2025.\n#Shorts #retraite #64ans #réformedesretraites\n\nVidéo complète : https://youtu.be/7KLVjNqPjek",
+      "image_url": "https://i3.ytimg.com/vi/bPkLJifHnmU/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:-iXkOwvgUIQ",
+      "title": "Héritage : 3 choses à faire avant le 31 décembre 2026 pour payer moins",
+      "url": "https://www.youtube.com/watch?v=-iXkOwvgUIQ",
+      "published_at": "2026-09-20T17:00:01+00:00",
+      "updated_at": "2026-11-29T16:35:45+00:00",
+      "description": "Jusqu'au 31 décembre 2026, un parent ou grand-parent peut donner 100 000 € sans droits pour un logement neuf ou des travaux d'économie d'énergie (sous conditions). Faire partir l'horloge des 15 ans, et l'assurance-vie avant 70 ans. Chaque cas a ses exceptions : voyez un notaire.\n#Shorts #donation #héritage #assurancevie\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i2.ytimg.com/vi/-iXkOwvgUIQ/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:OvgbtL5Kl6A",
       "title": "Ils ont fait décoller un SATELLITE alimenté par une batterie ATOMIQUE",
       "url": "https://www.youtube.com/watch?v=OvgbtL5Kl6A",
@@ -6852,6 +6912,138 @@
       "image_url": "https://i4.ytimg.com/vi/OvgbtL5Kl6A/hqdefault.jpg",
       "source_id": "hugo-lisoir",
       "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:pEtzTlJljOU",
+      "title": "Héritage : qui paie vraiment le barème plein ? Pas les plus riches",
+      "url": "https://www.youtube.com/watch?v=pEtzTlJljOU",
+      "published_at": "2026-09-20T14:30:23+00:00",
+      "updated_at": "2026-11-29T21:51:50+00:00",
+      "description": "Au-dessus de 2,5 millions, les niches font baisser le taux moyen de 15 points. Le millième le mieux servi hérite d'environ 13 millions et paie à peine 10 %. Le barème plein, ce sont les classes moyennes supérieures qui le paient, selon le Conseil d'analyse économique.\n#Shorts #héritage #impôts #classesmoyennes\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i1.ytimg.com/vi/pEtzTlJljOU/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:0apKeRUL6Zo",
+      "title": "Pacte Dutreil + nue-propriété : 0,7 % de droits sur 2,5 millions",
+      "url": "https://www.youtube.com/watch?v=0apKeRUL6Zo",
+      "published_at": "2026-09-20T12:00:05+00:00",
+      "updated_at": "2026-11-30T21:07:48+00:00",
+      "description": "La Cour des comptes a calculé ce que donne la combinaison du pacte Dutreil et de la nue-propriété : 2,5 millions de parts d'entreprise transmis à deux enfants pour 0,7 % de droits. Le coût de la nue-propriété n'est pas chiffré par l'administration.\n#Shorts #héritage #pacteDutreil #nuepropriété\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i1.ytimg.com/vi/0apKeRUL6Zo/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:ntp5v3vaaFI",
+      "title": "Sur 100 successions en France, combien paient vraiment des droits ?",
+      "url": "https://www.youtube.com/watch?v=ntp5v3vaaFI",
+      "published_at": "2026-09-20T09:30:01+00:00",
+      "updated_at": "2026-11-19T16:27:54+00:00",
+      "description": "Selon la Cour des comptes, 47 successions déclarées sur 100 paient des droits, et 85 % des héritages font moins de 100 000 €. Le taux moyen en ligne directe se situe entre 5 et 10 %, loin des 45 %.\n#Shorts #héritage #succession #CourDesComptes\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i3.ytimg.com/vi/ntp5v3vaaFI/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:yfAIUOHtTWA",
+      "title": "Héritage : comment 9 millions de plus-values disparaissent au décès",
+      "url": "https://www.youtube.com/watch?v=yfAIUOHtTWA",
+      "published_at": "2026-09-20T07:00:18+00:00",
+      "updated_at": "2026-11-30T18:07:28+00:00",
+      "description": "Des actions achetées 1 million qui en valent 10 portent 9 millions de gains. Au décès, ils sont effacés pour l'impôt sur le revenu : les héritiers repartent de 10 millions. Même chose pour une donation suivie d'une vente.\n#Shorts #plusvalue #héritage #impôts\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i2.ytimg.com/vi/yfAIUOHtTWA/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:WzkvdNpCR1s",
+      "title": "Assurance-vie et héritage : 152 500 € par bénéficiaire hors droits de succession",
+      "url": "https://www.youtube.com/watch?v=WzkvdNpCR1s",
+      "published_at": "2026-09-19T17:00:29+00:00",
+      "updated_at": "2026-11-25T01:51:26+00:00",
+      "description": "L'argent placé sur une assurance-vie avant 70 ans ne passe pas par le barème des successions : 152 500 € par bénéficiaire sans droits, et le nombre de bénéficiaires n'est pas limité. L'avantage n'apparaît même pas dans la liste des niches fiscales.\n#Shorts #assurancevie #héritage #succession\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i4.ytimg.com/vi/WzkvdNpCR1s/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:4wK5covX838",
+      "title": "Nue-propriété : donner les murs, garder les clés, et payer moins de droits",
+      "url": "https://www.youtube.com/watch?v=4wK5covX838",
+      "published_at": "2026-09-19T14:30:34+00:00",
+      "updated_at": "2026-11-29T12:49:35+00:00",
+      "description": "Un parent donne la nue-propriété et garde l'usufruit. Les droits ne portent que sur les murs : 60 % du bien entre 61 et 70 ans. Au décès, la clé rejoint les murs sans un euro de droits.\n#Shorts #nuepropriété #donation #héritage\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i1.ytimg.com/vi/4wK5covX838/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:gKgZS23hHJw",
+      "title": "Pacte Dutreil : une entreprise de 100 millions transmise avec 5,5 % de droits",
+      "url": "https://www.youtube.com/watch?v=gKgZS23hHJw",
+      "published_at": "2026-09-19T12:00:35+00:00",
+      "updated_at": "2026-11-30T06:15:59+00:00",
+      "description": "Avec le pacte Dutreil, l'État ne taxe qu'un quart des parts d'entreprise transmises. Donnée avant 70 ans, la note est encore divisée par deux. Résultat sur une entreprise de 100 millions : 5,5 % de droits.\n#Shorts #pacteDutreil #héritage #entreprise\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i4.ytimg.com/vi/gKgZS23hHJw/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:jlgZnBq5PRg",
+      "title": "Pacte Dutreil : 110 personnes ont capté 65 % de l'avantage, 30 millions chacune",
+      "url": "https://www.youtube.com/watch?v=jlgZnBq5PRg",
+      "published_at": "2026-09-19T09:30:27+00:00",
+      "updated_at": "2026-12-01T01:58:41+00:00",
+      "description": "Pendant quinze ans, l'administration a chiffré le pacte Dutreil à 500 millions par an. La Cour des comptes a refait le calcul : 5,5 milliards pour la seule année 2024. Et 1 % des bénéficiaires, 110 personnes, en ont capté 65 %.\n#Shorts #pacteDutreil #héritage #CourDesComptes\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i3.ytimg.com/vi/jlgZnBq5PRg/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:kQgb-K23RuI",
+      "title": "Héritage : 13 millions d'euros paient 10 %, vous 12,7 % sur 300 000 €",
+      "url": "https://www.youtube.com/watch?v=kQgb-K23RuI",
+      "published_at": "2026-09-19T07:00:18+00:00",
+      "updated_at": "2026-12-01T05:43:04+00:00",
+      "description": "Le millième des héritiers le plus riche paie environ 10 % de droits de succession. Un enfant qui hérite de 300 000 € d'un parent paie 12,7 %. Voici ce que vous payez vraiment : abattement de 100 000 € par parent, puis une seule marche à 20 %.\n#Shorts #héritage #succession #impôts\n\nVidéo complète : https://youtu.be/vxSjp0Ptc7U",
+      "image_url": "https://i4.ytimg.com/vi/kQgb-K23RuI/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:nKVcoel6wSM",
+      "title": "Un plein coûte 22 € de plus qu'en février. Et le litre à 3 €, c'est possible ?",
+      "url": "https://www.youtube.com/watch?v=nKVcoel6wSM",
+      "published_at": "2026-09-17T15:00:22+00:00",
+      "updated_at": "2026-11-25T05:28:21+00:00",
+      "description": "Plein de 50 litres d'essence : 83 € avant la guerre, 105 € le 11 septembre. Au gazole, +32 € par plein, plus de 460 € par an pour 12 000 km.\nPour un gazole à 3 €, il manque 70 centimes : à marges de raffinage constantes, il faudrait un baril à plus de 200 dollars, le double d'aujourd'hui.\n#Shorts #essence #gazole #économie\n\nVidéo complète : https://youtu.be/fezkciFEKBw",
+      "image_url": "https://i3.ytimg.com/vi/nKVcoel6wSM/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:GtIEO8CQd0Q",
+      "title": "Aide carburant de 100 € : la moitié des personnes concernées ne l'ont pas demandée",
+      "url": "https://www.youtube.com/watch?v=GtIEO8CQd0Q",
+      "published_at": "2026-09-17T14:00:34+00:00",
+      "updated_at": "2026-11-29T02:46:13+00:00",
+      "description": "100 € versés une fois aux travailleurs modestes qui roulent beaucoup : au moins 15 km par trajet (ou 8 000 km par an), revenu fiscal de référence de 16 880 € maximum par part.\nDemande sur le site des impôts jusqu'au 30 septembre. Début septembre, 1,5 million de personnes sur 3 millions ne l'avaient pas encore demandée.\n#Shorts #carburant #aide #impôts\n\nVidéo complète : https://youtu.be/fezkciFEKBw",
+      "image_url": "https://i4.ytimg.com/vi/GtIEO8CQd0Q/hqdefault.jpg",
+      "source_id": "eco-en-batons",
+      "source_name": "Éco en bâtons",
       "platform": "youtube"
     }
   ]
