@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-27T01:33:32.701772+00:00",
+  "generated_at": "2026-12-27T08:54:04.032716+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
+      "last_success_at": "2026-12-27T08:54:04.032716+00:00",
       "item_count": 83
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
+      "last_success_at": "2026-12-27T08:54:04.032716+00:00",
       "item_count": 185
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
+      "last_success_at": "2026-12-27T08:54:04.032716+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
+      "last_success_at": "2026-12-27T08:54:04.032716+00:00",
       "item_count": 40
     },
     {
@@ -49,8 +49,8 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 27
     },
@@ -59,8 +59,8 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 79
     },
@@ -69,8 +69,8 @@
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 62
     },
@@ -91,7 +91,7 @@
       "title": "Quand tu réalise combien le stock picking t’a coûté cette année",
       "url": "https://www.youtube.com/watch?v=14T8YOPZPhI",
       "published_at": "2026-12-26T21:40:13+00:00",
-      "updated_at": "2026-12-27T00:23:07+00:00",
+      "updated_at": "2026-12-27T07:15:48+00:00",
       "description": "Quand tu réalise combien le stock picking t’a coûté cette année",
       "image_url": "https://i2.ytimg.com/vi/14T8YOPZPhI/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -115,7 +115,7 @@
       "title": "Gilead Sciences (GILD) est en hausse de plus de 30% en 2026 et a effectivement sauvé le pool de",
       "url": "https://www.youtube.com/watch?v=xY8rhg3kfq4",
       "published_at": "2026-12-26T15:38:59+00:00",
-      "updated_at": "2026-12-26T18:05:21+00:00",
+      "updated_at": "2026-12-27T06:43:24+00:00",
       "description": "Gilead Sciences (GILD) est en hausse de plus de 30% en 2026 et a effectivement sauvé le pool de Cheval l’investisseur",
       "image_url": "https://i1.ytimg.com/vi/xY8rhg3kfq4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -259,7 +259,7 @@
       "title": "Norvegian Cruise (NCLH) est-elle une histoire de rebond?",
       "url": "https://www.youtube.com/watch?v=zS2RW_W5Agw",
       "published_at": "2026-12-23T00:43:43+00:00",
-      "updated_at": "2026-12-23T07:09:34+00:00",
+      "updated_at": "2026-12-25T20:55:42+00:00",
       "description": "Norvegian Cruise (NCLH) est-elle une histoire de rebond?",
       "image_url": "https://i3.ytimg.com/vi/zS2RW_W5Agw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -295,7 +295,7 @@
       "title": "Vertiv refroidit les racks de serveurs",
       "url": "https://www.youtube.com/watch?v=YnlOOkHtdYE",
       "published_at": "2026-12-22T20:42:03+00:00",
-      "updated_at": "2026-12-23T07:44:49+00:00",
+      "updated_at": "2026-12-25T20:54:29+00:00",
       "description": "Vertiv refroidit les racks de serveurs",
       "image_url": "https://i2.ytimg.com/vi/YnlOOkHtdYE/hqdefault.jpg",
       "source_id": "investi-qc",
