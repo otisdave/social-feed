@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-26T21:55:10.832453+00:00",
+  "generated_at": "2026-12-27T01:33:32.701772+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -11,7 +11,7 @@
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 83
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 185
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 43
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 27
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 79
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-26T21:55:10.832453+00:00",
+      "last_success_at": "2026-12-27T01:33:32.701772+00:00",
       "item_count": 62
     },
     {
@@ -79,8 +79,8 @@
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
       "last_success_at": "2026-12-26T21:55:10.832453+00:00",
       "item_count": 61
     }
@@ -91,7 +91,7 @@
       "title": "Quand tu réalise combien le stock picking t’a coûté cette année",
       "url": "https://www.youtube.com/watch?v=14T8YOPZPhI",
       "published_at": "2026-12-26T21:40:13+00:00",
-      "updated_at": "2026-12-26T21:41:56+00:00",
+      "updated_at": "2026-12-27T00:23:07+00:00",
       "description": "Quand tu réalise combien le stock picking t’a coûté cette année",
       "image_url": "https://i2.ytimg.com/vi/14T8YOPZPhI/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -129,7 +129,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwEp9uOh&_nc_oc=AdpC6xe_oTpcftItcGzoW0Ctq8Qqoq0vV9w3W-u7TCmjaibii2neHeFWWTZ1iDDnmQ8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=v24H9QfWFO17DlFKeAVgfA&_nc_ss=7f389&oh=00_AQYKuYpbm3m_d8l7g_gQHUSLV6oagk4-8eS8I0BfET4FdQ&oe=6B35FA84",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=iZxnbNZ-QzcQ7kNvwFY5Ie5&_nc_oc=AdpwJB3gr2QY7bWDA4YJhZU4Nz4clQSn1Pqrc6gs4k39dOUzMSMQE0VccLr9wRmngJ4&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=SRLh2FCAGuDJOV1AjYp4Xg&_nc_ss=7f389&oh=00_AQYI_YfLF4F7eZ7QHB3Rijf4vKAHFQvGlmh9sszjFDrK5g&oe=6B3632C4",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -165,7 +165,7 @@
       "published_at": "2026-12-24T21:00:09+00:00",
       "updated_at": "2026-12-24T21:00:09+00:00",
       "description": "𝐍𝐨𝐬 𝐦𝐞𝐢𝐥𝐥𝐞𝐮𝐫𝐬 𝐯œ𝐮𝐱 𝐩𝐨𝐮𝐫 𝐥𝐚 𝐧𝐨𝐮𝐯𝐞𝐥𝐥𝐞 𝐚𝐧𝐧𝐞́𝐞 🥂\n\nChères citoyennes, Chers citoyens,\n\nQue cette période des Fêtes soit l’occasion de ralentir, de profiter pleinement de la présence de ceux qui vous sont chers et de faire le plein de beaux souve",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwHu6CzA&_nc_oc=Ador7OBm3iNm36ozMUX6Z-IOEBg9yQzaK3lH5tzOl7c5eTY3tWLhBc_BjosiNlqJ-0k&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=SLCAXyTTZ9_U_5vwltQcpQ&_nc_ss=7f389&oh=00_AQYBt8J8GRqydUzBXPEbmkBRGeMZynaWCpWYJVYIcmlk4g&oe=6B3617CD",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/976675971_2192055085012323_4669062142399843246_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C97QFipSWCUQ7kNvwFCYsAW&_nc_oc=AdqJHUlzQpAT6MrBW0XlGOf51TUKNPB_YbdvbbR7jbRZPNEOsdGX9AAv5u-3rlaYzpU&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=lh5Ag2Fj9MK4pimWSM18yw&_nc_ss=7f389&oh=00_AQbp93GsDCNp-qJwqB3lgEk1nvhdBrk66SKFlCnDJ9Xr7A&oe=6B36500D",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
