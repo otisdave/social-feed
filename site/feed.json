@@ -2,15 +2,15 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-29T11:06:58.878064+00:00",
+  "generated_at": "2026-12-29T18:52:55.237989+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "ValueError: YouTube returned no videos; the existing archive was preserved.",
       "last_success_at": "2026-12-29T11:06:58.878064+00:00",
       "item_count": 83
     },
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T11:06:58.878064+00:00",
-      "item_count": 190
+      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "item_count": 192
     },
     {
       "id": "hugo-lisoir",
@@ -31,8 +31,8 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T11:06:58.878064+00:00",
-      "item_count": 43
+      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "item_count": 44
     },
     {
       "id": "alex-demers-finance360",
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T11:06:58.878064+00:00",
+      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T11:06:58.878064+00:00",
+      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
       "item_count": 27
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T11:06:58.878064+00:00",
+      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
       "item_count": 80
     },
     {
@@ -71,8 +71,8 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T11:06:58.878064+00:00",
-      "item_count": 63
+      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "item_count": 64
     },
     {
       "id": "traders-360",
@@ -81,11 +81,59 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T11:06:58.878064+00:00",
+      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
       "item_count": 62
     }
   ],
   "items": [
+    {
+      "id": "youtube:5Gg02GiY8DM",
+      "title": "J’tu le seul à faire ça?",
+      "url": "https://www.youtube.com/watch?v=5Gg02GiY8DM",
+      "published_at": "2026-12-29T18:39:50+00:00",
+      "updated_at": "2026-12-29T18:50:57+00:00",
+      "description": "J’tu le seul à faire ça?",
+      "image_url": "https://i2.ytimg.com/vi/5Gg02GiY8DM/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
+      "id": "youtube:IVPV85Oq-0M",
+      "title": "Jupiter a traversé le système solaire… puis elle a fait demi-tour.",
+      "url": "https://www.youtube.com/watch?v=IVPV85Oq-0M",
+      "published_at": "2026-12-29T17:00:01+00:00",
+      "updated_at": "2026-12-29T17:00:01+00:00",
+      "description": "Et si Jupiter avait autrefois migré jusqu’aux environs de l’orbite actuelle de Mars, avant de repartir vers les régions externes ? C’est le scénario du Grand Tack, un immense aller-retour qui aurait profondément remanié le jeune Système solaire. \n\nSources :\nhttps://arxiv.org/abs/1201.5177\nhttps://arxiv.org/abs/astro-ph/0003421\nhttps://arxiv.org/abs/1409.6340\nhttps://arxiv.org/abs/1807.06647\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7617084/\nhttps://arxiv.org/abs/2406.20075\n\nMusiques : Pedro Macedo Camacho / Star Citizen, Utho Riley et Gérald M. Dorai",
+      "image_url": "https://i2.ytimg.com/vi/IVPV85Oq-0M/hqdefault.jpg",
+      "source_id": "hugo-lisoir",
+      "source_name": "Hugo Lisoir",
+      "platform": "youtube"
+    },
+    {
+      "id": "facebook:100064655653099:1621688536662986",
+      "title": "𝗚𝘂𝗶𝗱𝗲 𝗱𝗲𝘀 𝗼𝗿𝗴𝗮𝗻𝗶𝘀𝗺𝗲𝘀 𝟐𝟎𝟐𝟕-𝟐𝟎𝟐𝟖 🧡",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0T2R36d3zbsCbFqs2cKhU9K7A9n678shDtsHzidp3A4RWasprJfmf1rkkCfGdf9fcl",
+      "published_at": "2026-12-29T16:00:03+00:00",
+      "updated_at": "2026-12-29T16:00:03+00:00",
+      "description": "𝗚𝘂𝗶𝗱𝗲 𝗱𝗲𝘀 𝗼𝗿𝗴𝗮𝗻𝗶𝘀𝗺𝗲𝘀 𝟐𝟎𝟐𝟕-𝟐𝟎𝟐𝟖 🧡\n\nPour la nouvelle année, la Ville est fière de dévoiler la version mise à jour de son Guide des organismes 🎉\n\nVous y trouverez, une fois de plus, une foule d’informations sur les services, activités et initi",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981943557_2628307920972136_7924639971731399956_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aGOEjPURHo8Q7kNvwFLkf50&_nc_oc=Adp5L9-aYrhHtjEF74P2vcUIaTgmCIePmX4YkWBBN--4AtDGE8hQRpS9E3leUlgKfFc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Q6y0HxGEeubTQjD4hvLlOw&_nc_ss=7f389&oh=00_AQaVPTICcr7YZXkFgzJumcbCB0Vq1MYnTnlq0Mg_bou68A&oe=6B39DC33",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:I5BgBb_wsf4",
+      "title": "Un gars qui a fait faillite il y a 2 ans, qui était PDG le premier red flag de Powerfleet",
+      "url": "https://www.youtube.com/watch?v=I5BgBb_wsf4",
+      "published_at": "2026-12-29T15:38:51+00:00",
+      "updated_at": "2026-12-29T17:07:22+00:00",
+      "description": "Un gars qui a fait faillite il y a 2 ans, qui était PDG le premier red flag de Powerfleet",
+      "image_url": "https://i2.ytimg.com/vi/I5BgBb_wsf4/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:XN9YUDS1Nvo",
       "title": "Iren a radié plus de 600 millions de dollars d'équipement Bitcoin, mais 80 % des revenus viennent",
@@ -103,7 +151,7 @@
       "title": "633 millions de ventes d'initiés en 12 mois chez Dutch Bros, dont 330 millions pour le CEO",
       "url": "https://www.youtube.com/watch?v=Q7kzVGL9qls",
       "published_at": "2026-12-28T21:40:05+00:00",
-      "updated_at": "2026-12-29T08:35:16+00:00",
+      "updated_at": "2026-12-29T15:56:56+00:00",
       "description": "633 millions de ventes d'initiés en 12 mois chez Dutch Bros, dont 330 millions pour le CEO",
       "image_url": "https://i2.ytimg.com/vi/Q7kzVGL9qls/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -113,11 +161,11 @@
     {
       "id": "facebook:100063889127390:1732561932216761",
       "title": "Quand je repense à mes actions d’Intel qui étaient rendues à 140$ v’là 6 mois.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0wEbpGzVTSHykmqdMazvqA24K2MHRc1DorDaLiTe6rqXoBe3FafTcmbYoMT4uVYnel",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid03163XTfRHHa77fQ9iaDMmWpoJAm54BEaLTfjscoLDNsGuLRRp6TQdxFJ27USTLa1el",
       "published_at": "2026-12-28T15:00:32+00:00",
       "updated_at": "2026-12-28T15:00:32+00:00",
       "description": "Quand je repense à mes actions d’Intel qui étaient rendues à 140$ v’là 6 mois.\n \nEt vous, quelle action vous a fait passer de « Je suis un génie » à « De toute façon, j’investis à long terme »?",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwFY8K9i&_nc_oc=AdrTWZIwiRyToK1Hhzaqb0UEWMUPZcG8RYtsVbYdFdLWLwK3xjn88H5a3E_eTyjkzXw&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=s9bPa48M8QCCQe-ng3J3Jg&_nc_ss=7f389&oh=00_AQasII-f8gtmSZ62duOvGwqbW9m84LtGJGi56YVDi_z4IA&oe=6B3956DE",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwFhvY2u&_nc_oc=Adr9mgHSAhRgRezLgD6RIbOvtHI3BSyGpP8sxO5vuuW0mupioaKWSvDH7HyLSvkE5n0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=uye5tPwn6o3Ks65b1byvRg&_nc_ss=7f389&oh=00_AQYt12xw0kZVfv62grGMFrh6i4ARjH_yyBoypS49IKvsYA&oe=6B39C75E",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -149,11 +197,11 @@
     {
       "id": "facebook:100064792208382:1702539768582414",
       "title": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid02mxjtVdXFnPHszDeMGRzvdhj9fkfJsD24QqcjEeMhxivkrQ22EqGap5vGvH8HNFHVl",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid0iR6haTttw6yePqDucnY5YNLFvxp9d13L8HJ853gqAayHMGWz3RAjAvUBpBULaYYfl",
       "published_at": "2026-12-27T20:55:24+00:00",
       "updated_at": "2026-12-27T20:55:24+00:00",
       "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nWear your holiday finest in not one, but two sets of bold color, available together in a single pack!\nPlus, extend your wardrobe further with",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IYFMKbSpTj0Q7kNvwFl5rFQ&_nc_oc=AdqunXrG8nzemj-Z5BiAMCZ3yPg1AwA-e1nl2BkOnthc9-i5bq_6szDsqMsT0q6WxEs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=pV5gswBSilNKkbJjFwwd9w&_nc_ss=7f389&oh=00_AQY-YWyU3SVyUr4NjVrHMmbywxHzFgFovEmMRwxSjNXSOA&oe=6B39644B",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IYFMKbSpTj0Q7kNvwETywgY&_nc_oc=AdrnA7gNumLNgtjxKFQbW-C9055QZUtshcqDXEUHa8HHf_mkIsr67cvTNgnwn2beO_4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=H-edtS9_YMqWjPCbZIxXWA&_nc_ss=7f389&oh=00_AQYoMMxB0iiwkNMoAvYCLpYzjc7upQ815ePZU8Puj7Dg5w&oe=6B39D4CB",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -225,7 +273,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwFMLSXn&_nc_oc=Adqvqk407MaRdzSu7geCai3Ezyvj8m7WJPafeb_3Pm8Si67HekuUeATTzRVaqE1P2YU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=M8up_bHDlye60VUtIT0gbw&_nc_ss=7f389&oh=00_AQaVu0ozdrJR1iQCGMv5eI2TBx9bYRtGUUkU8InKzjHWxg&oe=6B397E84",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwGDbDw1&_nc_oc=AdoFd1yOYp8n10UIpPeT4ttV7uYKFpsA0LFbQG8FZqCvXg-iS5QWdon6uZTUBgYgwK0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=I52d7jtaPCKYlbOsCxYmJA&_nc_ss=7f389&oh=00_AQaKV3f-WLYG7SAf6fmCgLKMHgUwSWv4PvBds3QJ767eJw&oe=6B39EF04",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
