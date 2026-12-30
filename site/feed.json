@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-29T18:52:55.237989+00:00",
+  "generated_at": "2026-12-30T00:43:32.239682+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -21,7 +21,7 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 192
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 44
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 27
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 80
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 64
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-29T18:52:55.237989+00:00",
+      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 62
     }
   ],
@@ -91,7 +91,7 @@
       "title": "J’tu le seul à faire ça?",
       "url": "https://www.youtube.com/watch?v=5Gg02GiY8DM",
       "published_at": "2026-12-29T18:39:50+00:00",
-      "updated_at": "2026-12-29T18:50:57+00:00",
+      "updated_at": "2026-12-29T18:54:10+00:00",
       "description": "J’tu le seul à faire ça?",
       "image_url": "https://i2.ytimg.com/vi/5Gg02GiY8DM/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -113,11 +113,11 @@
     {
       "id": "facebook:100064655653099:1621688536662986",
       "title": "𝗚𝘂𝗶𝗱𝗲 𝗱𝗲𝘀 𝗼𝗿𝗴𝗮𝗻𝗶𝘀𝗺𝗲𝘀 𝟐𝟎𝟐𝟕-𝟐𝟎𝟐𝟖 🧡",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0T2R36d3zbsCbFqs2cKhU9K7A9n678shDtsHzidp3A4RWasprJfmf1rkkCfGdf9fcl",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02WPuDieQcdfMAKsHbCw7ubeqqXJ7GtWhm6mSe64uxH6AvJZWYfc5Ab4zsqxhwd6pEl",
       "published_at": "2026-12-29T16:00:03+00:00",
       "updated_at": "2026-12-29T16:00:03+00:00",
       "description": "𝗚𝘂𝗶𝗱𝗲 𝗱𝗲𝘀 𝗼𝗿𝗴𝗮𝗻𝗶𝘀𝗺𝗲𝘀 𝟐𝟎𝟐𝟕-𝟐𝟎𝟐𝟖 🧡\n\nPour la nouvelle année, la Ville est fière de dévoiler la version mise à jour de son Guide des organismes 🎉\n\nVous y trouverez, une fois de plus, une foule d’informations sur les services, activités et initi",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981943557_2628307920972136_7924639971731399956_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aGOEjPURHo8Q7kNvwFLkf50&_nc_oc=Adp5L9-aYrhHtjEF74P2vcUIaTgmCIePmX4YkWBBN--4AtDGE8hQRpS9E3leUlgKfFc&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Q6y0HxGEeubTQjD4hvLlOw&_nc_ss=7f389&oh=00_AQaVPTICcr7YZXkFgzJumcbCB0Vq1MYnTnlq0Mg_bou68A&oe=6B39DC33",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981943557_2628307920972136_7924639971731399956_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aGOEjPURHo8Q7kNvwEXL4Da&_nc_oc=AdqDPX6MAFSg7QVQhwvhidmUwtz_zS0dTzx_OiGRCU3A5MtDe5UEG9fHbp2bYPV176k&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=qPLvFuhdvl-kozMuwVet5g&_nc_ss=7f389&oh=00_AQbpbM4lAMs0JsxVRJPx7dYS8DPFDowEMKofLPaoKqICiA&oe=6B3A1473",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -165,7 +165,7 @@
       "published_at": "2026-12-28T15:00:32+00:00",
       "updated_at": "2026-12-28T15:00:32+00:00",
       "description": "Quand je repense à mes actions d’Intel qui étaient rendues à 140$ v’là 6 mois.\n \nEt vous, quelle action vous a fait passer de « Je suis un génie » à « De toute façon, j’investis à long terme »?",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwFhvY2u&_nc_oc=Adr9mgHSAhRgRezLgD6RIbOvtHI3BSyGpP8sxO5vuuW0mupioaKWSvDH7HyLSvkE5n0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=uye5tPwn6o3Ks65b1byvRg&_nc_ss=7f389&oh=00_AQYt12xw0kZVfv62grGMFrh6i4ARjH_yyBoypS49IKvsYA&oe=6B39C75E",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwF5urIc&_nc_oc=AdoGIoixSoii15BTPFJ_b68N7RlpXYVc8bQzVeRG5P8jI6nPN_L3bA4oVrste95mAuM&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=OSy3W7i_ZFUMx1r1tuQZVQ&_nc_ss=7f389&oh=00_AQa1F5CGC9Kw4togoi97glZJZ1Fs8yIPsZDYUGlo0nFLvw&oe=6B3A37DE",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -201,7 +201,7 @@
       "published_at": "2026-12-27T20:55:24+00:00",
       "updated_at": "2026-12-27T20:55:24+00:00",
       "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nWear your holiday finest in not one, but two sets of bold color, available together in a single pack!\nPlus, extend your wardrobe further with",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IYFMKbSpTj0Q7kNvwETywgY&_nc_oc=AdrnA7gNumLNgtjxKFQbW-C9055QZUtshcqDXEUHa8HHf_mkIsr67cvTNgnwn2beO_4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=H-edtS9_YMqWjPCbZIxXWA&_nc_ss=7f389&oh=00_AQYoMMxB0iiwkNMoAvYCLpYzjc7upQ815ePZU8Puj7Dg5w&oe=6B39D4CB",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IYFMKbSpTj0Q7kNvwGR_tVi&_nc_oc=AdpFvZPRTeDVk0ZyVhdt1t-QvL_uoItKU_Fy1JdrxfOn51ZjIim9eyZK0_AdSSMph4U&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=R63VAW8o1SOaDMSsFRPZJw&_nc_ss=7f389&oh=00_AQZdwYXYD8HiyOW1zu8PyhEy4kG9EptrmYQy7zzxqdVO4g&oe=6B3A0D0B",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -273,7 +273,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwGDbDw1&_nc_oc=AdoFd1yOYp8n10UIpPeT4ttV7uYKFpsA0LFbQG8FZqCvXg-iS5QWdon6uZTUBgYgwK0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=I52d7jtaPCKYlbOsCxYmJA&_nc_ss=7f389&oh=00_AQaKV3f-WLYG7SAf6fmCgLKMHgUwSWv4PvBds3QJ767eJw&oe=6B39EF04",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwEO0nXc&_nc_oc=Adq2m_Gnw4Ltr2ii-2msqRE6aLiHM_mG2nS3JNNXM5dGEcEvyiRAGD5hpTFzTsmnoV4&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=HLmsterrSdmLhmKPA6XSzA&_nc_ss=7f389&oh=00_AQZkRfh0luWSzDC6bBvvkAjydqhxp6N0LBgqnA6hXWbNGA&oe=6B3A2744",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -283,7 +283,7 @@
       "title": "Parmi le panier de stocks qu’on a analysé, Broadcom (AVGO) connaissait la meilleure saisonnalité au",
       "url": "https://www.youtube.com/watch?v=kOkvD9A_Wlg",
       "published_at": "2026-12-25T15:38:56+00:00",
-      "updated_at": "2026-12-26T07:36:50+00:00",
+      "updated_at": "2026-12-28T21:39:09+00:00",
       "description": "Parmi le panier de stocks qu’on a analysé, Broadcom (AVGO) connaissait la meilleure saisonnalité au 4e trimestre dans les 5 dernières années",
       "image_url": "https://i4.ytimg.com/vi/kOkvD9A_Wlg/hqdefault.jpg",
       "source_id": "investi-qc",
