@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-30T07:57:23.834363+00:00",
+  "generated_at": "2026-12-30T16:11:28.960510+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -10,7 +10,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "error": "ValueError: YouTube returned no videos; the existing archive was preserved.",
       "last_success_at": "2026-12-29T11:06:58.878064+00:00",
       "item_count": 83
     },
@@ -19,19 +19,19 @@
       "name": "Investi QC",
       "platform": "youtube",
       "url": "https://www.youtube.com/@investi-qc",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
-      "item_count": 192
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-30T16:11:28.960510+00:00",
+      "item_count": 193
     },
     {
       "id": "hugo-lisoir",
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-30T16:11:28.960510+00:00",
       "item_count": 44
     },
     {
@@ -39,9 +39,9 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-30T16:11:28.960510+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
+      "last_success_at": "2026-12-30T16:11:28.960510+00:00",
       "item_count": 27
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
+      "last_success_at": "2026-12-30T16:11:28.960510+00:00",
       "item_count": 80
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
+      "last_success_at": "2026-12-30T16:11:28.960510+00:00",
       "item_count": 64
     },
     {
@@ -81,17 +81,29 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
+      "last_success_at": "2026-12-30T16:11:28.960510+00:00",
       "item_count": 62
     }
   ],
   "items": [
     {
+      "id": "youtube:Qs2bsVli1d0",
+      "title": "Sur les 5000 mégawatts qu'ils prévoient livrer, ils en ont juste 40 en opération (1)",
+      "url": "https://www.youtube.com/watch?v=Qs2bsVli1d0",
+      "published_at": "2026-12-30T00:40:50+00:00",
+      "updated_at": "2026-12-30T11:04:27+00:00",
+      "description": "Sur les 5000 mégawatts qu'ils prévoient livrer, ils en ont juste 40 en opération (1)",
+      "image_url": "https://i2.ytimg.com/vi/Qs2bsVli1d0/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:5Gg02GiY8DM",
       "title": "J’tu le seul à faire ça?",
       "url": "https://www.youtube.com/watch?v=5Gg02GiY8DM",
       "published_at": "2026-12-29T18:39:50+00:00",
-      "updated_at": "2026-12-29T18:54:10+00:00",
+      "updated_at": "2026-12-30T11:07:53+00:00",
       "description": "J’tu le seul à faire ça?",
       "image_url": "https://i2.ytimg.com/vi/5Gg02GiY8DM/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -117,7 +129,7 @@
       "published_at": "2026-12-29T16:00:03+00:00",
       "updated_at": "2026-12-29T16:00:03+00:00",
       "description": "𝗚𝘂𝗶𝗱𝗲 𝗱𝗲𝘀 𝗼𝗿𝗴𝗮𝗻𝗶𝘀𝗺𝗲𝘀 𝟐𝟎𝟐𝟕-𝟐𝟎𝟐𝟖 🧡\n\nPour la nouvelle année, la Ville est fière de dévoiler la version mise à jour de son Guide des organismes 🎉\n\nVous y trouverez, une fois de plus, une foule d’informations sur les services, activités et initi",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981943557_2628307920972136_7924639971731399956_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aGOEjPURHo8Q7kNvwHncK69&_nc_oc=AdqRXFUtaAkL-4RCuUBve6IlMIjlaV76akOIJoccHK16WXrmnXbjbIB10gi861MV2es&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=ASgmhRgtuqqKtE1UQGNRdA&_nc_ss=7f389&oh=00_AQYx5Jb_ScZheoJzIARDdPT1-6mZp0-rB6x6HL1ZLWXVXg&oe=6B3A84F3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981943557_2628307920972136_7924639971731399956_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aGOEjPURHo8Q7kNvwFBXfF7&_nc_oc=Ado8K710ZU0jig9VZLXe2cCRvNsbZsHykDRo-YGY0jbJQoT3r52HKf2BivGXK1uXLPY&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=5pf2_KPBonTktSMxI8pCkA&_nc_ss=7f389&oh=00_AQbLUKJL4MenGl_WOh1IVIW5-dhUrL854nIRa7Iu6SRO3A&oe=6B3AF573",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -127,7 +139,7 @@
       "title": "Un gars qui a fait faillite il y a 2 ans, qui était PDG le premier red flag de Powerfleet",
       "url": "https://www.youtube.com/watch?v=I5BgBb_wsf4",
       "published_at": "2026-12-29T15:38:51+00:00",
-      "updated_at": "2026-12-29T17:07:22+00:00",
+      "updated_at": "2026-12-30T11:34:22+00:00",
       "description": "Un gars qui a fait faillite il y a 2 ans, qui était PDG le premier red flag de Powerfleet",
       "image_url": "https://i2.ytimg.com/vi/I5BgBb_wsf4/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -161,11 +173,11 @@
     {
       "id": "facebook:100063889127390:1732561932216761",
       "title": "Quand je repense à mes actions d’Intel qui étaient rendues à 140$ v’là 6 mois.",
-      "url": "https://www.facebook.com/firmetraders360/posts/pfbid03163XTfRHHa77fQ9iaDMmWpoJAm54BEaLTfjscoLDNsGuLRRp6TQdxFJ27USTLa1el",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0w4SoyrDick1iaJbAADUvhpUjRToWF2dB1RJjt4isxkjJygazrf4eaT6Qsb2ivoN7l",
       "published_at": "2026-12-28T15:00:32+00:00",
       "updated_at": "2026-12-28T15:00:32+00:00",
       "description": "Quand je repense à mes actions d’Intel qui étaient rendues à 140$ v’là 6 mois.\n \nEt vous, quelle action vous a fait passer de « Je suis un génie » à « De toute façon, j’investis à long terme »?",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwH4oQZM&_nc_oc=Adow9csgfiYzbvdfedSS_k1gWR4ak27Zqf_lMqR7JswD2bXHBjAj3dOxX-jt8NCoTss&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=88ui2XvBzcfkxJU8IwWtzg&_nc_ss=7f389&oh=00_AQbGUruzcYjh2rjFSoTSeXLF1w097HZrz3PJPL9GftQ80A&oe=6B3A701E",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwF21ZYj&_nc_oc=AdpgZauPcu1Neb9hYzCg6RzcWYi05brkB4uV-iZlYqIhwSkWwoI5dpy3oRY0Swdt5EU&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=NqfogKkY8DVabiZDftYl9A&_nc_ss=7f389&oh=00_AQYEa4xCzRV_olBBqKEBod-zjAJhya7ulThXJKKdoKUzIw&oe=6B3B18DE",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -201,7 +213,7 @@
       "published_at": "2026-12-27T20:55:24+00:00",
       "updated_at": "2026-12-27T20:55:24+00:00",
       "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nWear your holiday finest in not one, but two sets of bold color, available together in a single pack!\nPlus, extend your wardrobe further with",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IYFMKbSpTj0Q7kNvwHUHdfW&_nc_oc=Adov0BkTA5f6XDpIQdkfJU8_r_rAxjNK2NBHRW-npclO6qpTbvUp2hyRfbvs1C3BkNs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=xFy40P-aIPbfG_L-FCJegg&_nc_ss=7f389&oh=00_AQZ63tv7O3HwqDddgzD6r7ijI69s-SuQCLWD3oykT8pQVA&oe=6B3A7D8B",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tqXwrxDyI3AQ7kNvwGdEF_a&_nc_oc=AdqP9EkXCVomKjubn3_1-if-evkvmc7d6b0Qy-HJhV3IRgwaAxhWlk2fKgncoqb7d2Y&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=yKDLMYUTjs3T6I-QV27H_g&_nc_ss=7f389&oh=00_AQayYaGH0FqmGFUZe01QMVyjL8vhtriinSL4TX_2L8Idaw&oe=6B3AEE0B",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -273,7 +285,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwGn-FVl&_nc_oc=AdpiijHCISEMvsuyIdmguI7qiMjU8jwDTiVIgMAEC_nStPRtPwN-no-_Hlzf1oikJ_0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=8UbF-6NY22c0lDkVXIEJdw&_nc_ss=7f389&oh=00_AQa1xBKb7EFzD-2SnfN3AtmdvGel71viqxLQNRFAyJccww&oe=6B3A97C4",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwFD_N_d&_nc_oc=Adr_jW-oV6kpCvbpDd2A9YJqpObAcdFDW28AqTM_YBbIb4BjgQzSnfvcXTahzNgthTM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=8CCkhnfl19LR7RAinrAq-w&_nc_ss=7f389&oh=00_AQay3warYZ3g4M5ud6VHBYIVYbzaNmSCPwESqHc0_xvYSw&oe=6B3B0844",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
