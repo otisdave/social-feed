@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-30T00:43:32.239682+00:00",
+  "generated_at": "2026-12-30T07:57:23.834363+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -10,7 +10,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
       "status": "error",
-      "error": "ValueError: YouTube returned no videos; the existing archive was preserved.",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-29T11:06:58.878064+00:00",
       "item_count": 83
     },
@@ -19,8 +19,8 @@
       "name": "Investi QC",
       "platform": "youtube",
       "url": "https://www.youtube.com/@investi-qc",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 192
     },
@@ -29,8 +29,8 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 44
     },
@@ -39,8 +39,8 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2026-12-30T00:43:32.239682+00:00",
       "item_count": 40
     },
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
+      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
       "item_count": 27
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
+      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
       "item_count": 80
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
+      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
       "item_count": 64
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T00:43:32.239682+00:00",
+      "last_success_at": "2026-12-30T07:57:23.834363+00:00",
       "item_count": 62
     }
   ],
@@ -117,7 +117,7 @@
       "published_at": "2026-12-29T16:00:03+00:00",
       "updated_at": "2026-12-29T16:00:03+00:00",
       "description": "𝗚𝘂𝗶𝗱𝗲 𝗱𝗲𝘀 𝗼𝗿𝗴𝗮𝗻𝗶𝘀𝗺𝗲𝘀 𝟐𝟎𝟐𝟕-𝟐𝟎𝟐𝟖 🧡\n\nPour la nouvelle année, la Ville est fière de dévoiler la version mise à jour de son Guide des organismes 🎉\n\nVous y trouverez, une fois de plus, une foule d’informations sur les services, activités et initi",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981943557_2628307920972136_7924639971731399956_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aGOEjPURHo8Q7kNvwEXL4Da&_nc_oc=AdqDPX6MAFSg7QVQhwvhidmUwtz_zS0dTzx_OiGRCU3A5MtDe5UEG9fHbp2bYPV176k&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=qPLvFuhdvl-kozMuwVet5g&_nc_ss=7f389&oh=00_AQbpbM4lAMs0JsxVRJPx7dYS8DPFDowEMKofLPaoKqICiA&oe=6B3A1473",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981943557_2628307920972136_7924639971731399956_n.png?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aGOEjPURHo8Q7kNvwHncK69&_nc_oc=AdqRXFUtaAkL-4RCuUBve6IlMIjlaV76akOIJoccHK16WXrmnXbjbIB10gi861MV2es&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=ASgmhRgtuqqKtE1UQGNRdA&_nc_ss=7f389&oh=00_AQYx5Jb_ScZheoJzIARDdPT1-6mZp0-rB6x6HL1ZLWXVXg&oe=6B3A84F3",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -165,7 +165,7 @@
       "published_at": "2026-12-28T15:00:32+00:00",
       "updated_at": "2026-12-28T15:00:32+00:00",
       "description": "Quand je repense à mes actions d’Intel qui étaient rendues à 140$ v’là 6 mois.\n \nEt vous, quelle action vous a fait passer de « Je suis un génie » à « De toute façon, j’investis à long terme »?",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwF5urIc&_nc_oc=AdoGIoixSoii15BTPFJ_b68N7RlpXYVc8bQzVeRG5P8jI6nPN_L3bA4oVrste95mAuM&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=OSy3W7i_ZFUMx1r1tuQZVQ&_nc_ss=7f389&oh=00_AQa1F5CGC9Kw4togoi97glZJZ1Fs8yIPsZDYUGlo0nFLvw&oe=6B3A37DE",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwH4oQZM&_nc_oc=Adow9csgfiYzbvdfedSS_k1gWR4ak27Zqf_lMqR7JswD2bXHBjAj3dOxX-jt8NCoTss&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=88ui2XvBzcfkxJU8IwWtzg&_nc_ss=7f389&oh=00_AQbGUruzcYjh2rjFSoTSeXLF1w097HZrz3PJPL9GftQ80A&oe=6B3A701E",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -201,7 +201,7 @@
       "published_at": "2026-12-27T20:55:24+00:00",
       "updated_at": "2026-12-27T20:55:24+00:00",
       "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nWear your holiday finest in not one, but two sets of bold color, available together in a single pack!\nPlus, extend your wardrobe further with",
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IYFMKbSpTj0Q7kNvwGR_tVi&_nc_oc=AdpFvZPRTeDVk0ZyVhdt1t-QvL_uoItKU_Fy1JdrxfOn51ZjIim9eyZK0_AdSSMph4U&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=R63VAW8o1SOaDMSsFRPZJw&_nc_ss=7f389&oh=00_AQZdwYXYD8HiyOW1zu8PyhEy4kG9EptrmYQy7zzxqdVO4g&oe=6B3A0D0B",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/980806741_1081365058308908_8118146281601652078_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IYFMKbSpTj0Q7kNvwHUHdfW&_nc_oc=Adov0BkTA5f6XDpIQdkfJU8_r_rAxjNK2NBHRW-npclO6qpTbvUp2hyRfbvs1C3BkNs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=xFy40P-aIPbfG_L-FCJegg&_nc_ss=7f389&oh=00_AQZ63tv7O3HwqDddgzD6r7ijI69s-SuQCLWD3oykT8pQVA&oe=6B3A7D8B",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -273,7 +273,7 @@
       "published_at": "2026-12-25T19:00:31+00:00",
       "updated_at": "2026-12-25T19:00:31+00:00",
       "description": "Happy holidays, from our guild hall to yours. ❄️\n\nWhether you've been here since pre-Searing or just made your first character, thank you for spending this year in Tyria with us.\n\nWhat's your favorite Wintersday memory?\n#GuildWarsReforged #",
-      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwEO0nXc&_nc_oc=Adq2m_Gnw4Ltr2ii-2msqRE6aLiHM_mG2nS3JNNXM5dGEcEvyiRAGD5hpTFzTsmnoV4&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=HLmsterrSdmLhmKPA6XSzA&_nc_ss=7f389&oh=00_AQZkRfh0luWSzDC6bBvvkAjydqhxp6N0LBgqnA6hXWbNGA&oe=6B3A2744",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981230558_40858166537161011_5108886838629968886_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6oWeKc-advgQ7kNvwGn-FVl&_nc_oc=AdpiijHCISEMvsuyIdmguI7qiMjU8jwDTiVIgMAEC_nStPRtPwN-no-_Hlzf1oikJ_0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=8UbF-6NY22c0lDkVXIEJdw&_nc_ss=7f389&oh=00_AQa1xBKb7EFzD-2SnfN3AtmdvGel71viqxLQNRFAyJccww&oe=6B3A97C4",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
