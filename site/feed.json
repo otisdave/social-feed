@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-31T11:03:41.270847+00:00",
+  "generated_at": "2026-12-31T18:50:03.076603+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-31T11:03:41.270847+00:00",
-      "item_count": 196
+      "last_success_at": "2026-12-31T18:50:03.076603+00:00",
+      "item_count": 197
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-31T11:03:41.270847+00:00",
+      "last_success_at": "2026-12-31T18:50:03.076603+00:00",
       "item_count": 44
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-31T11:03:41.270847+00:00",
+      "last_success_at": "2026-12-31T18:50:03.076603+00:00",
       "item_count": 40
     },
     {
@@ -49,9 +49,9 @@
       "name": "Guild Wars",
       "platform": "facebook",
       "url": "https://www.facebook.com/GuildWars/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-31T18:50:03.076603+00:00",
       "item_count": 28
     },
     {
@@ -59,33 +59,81 @@
       "name": "The Lord of the Rings Online",
       "platform": "facebook",
       "url": "https://www.facebook.com/LOTRO/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
-      "item_count": 81
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-31T18:50:03.076603+00:00",
+      "item_count": 82
     },
     {
       "id": "ville-de-lavaltrie",
       "name": "Ville de Lavaltrie",
       "platform": "facebook",
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
-      "item_count": 65
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-31T18:50:03.076603+00:00",
+      "item_count": 66
     },
     {
       "id": "traders-360",
       "name": "Traders 360",
       "platform": "facebook",
       "url": "https://www.facebook.com/firmetraders360/",
-      "status": "error",
-      "error": "RuntimeError: Facebook requires authentication or a challenge; no bypass attempted.",
-      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
-      "item_count": 62
+      "status": "ok",
+      "error": null,
+      "last_success_at": "2026-12-31T18:50:03.076603+00:00",
+      "item_count": 63
     }
   ],
   "items": [
+    {
+      "id": "facebook:100064792208382:1707008604802197",
+      "title": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02TbceJiWcuyhdykU9vVRSMFow2BJryALHpJn34cd2FeM1PRN9gdzKaRQeBBKJGKKrl",
+      "published_at": "2026-12-31T18:10:24+00:00",
+      "updated_at": "2026-12-31T18:10:24+00:00",
+      "description": "New to the LOTRO Store: Patron's Coffer of Courtly Splendour and additional Shared Wardrobe Space!\nNow through February 24th. Learn more about this coffer on https://ow.ly/jFhR510hiuL: https://ow.ly/tERB510hiuK #LOTRO",
+      "image_url": null,
+      "source_id": "lotro",
+      "source_name": "The Lord of the Rings Online",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100063889127390:1736364781836476",
+      "title": "Dernière séance boursière de 2026: le pétrole remonte et les indices plantent.",
+      "url": "https://www.facebook.com/firmetraders360/posts/pfbid0xbfqjRqb6NkXRuoe7XBfqvZyFk4k9oD3UT7hnXm67jXFqSmsuPoCVZdWdsxGesh5l",
+      "published_at": "2026-12-31T17:57:38+00:00",
+      "updated_at": "2026-12-31T17:57:38+00:00",
+      "description": "Dernière séance boursière de 2026: le pétrole remonte et les indices plantent.\n\nLe marché tient absolument à gâcher nos bilans de fin d’année.",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/984075873_1730755735369636_7633579502383531292_n.png?stp=dst-jpg_tt6&cstp=mx1328x1760&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kVP8p6YYRDoQ7kNvwFx3dH7&_nc_oc=AdpDWj8yU8D7vfZMIPJYT-vkGPJa5ZCX50nCPNj1J4ZAgJ4eRDYioBHY9bEcdCasnGU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=LF8qJqZcYiQRaGTTgmSKUQ&_nc_ss=7f389&oh=00_AQaBU2671_8lullplDwLbDSyeTFUrAdLWGdAuhHbnifhrg&oe=6B3C5CB3",
+      "source_id": "traders-360",
+      "source_name": "Traders 360",
+      "platform": "facebook"
+    },
+    {
+      "id": "facebook:100064655653099:1640296058135567",
+      "title": "Enneigement de l'aire de glisse ❄️",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02es8R1UqzH1Jbep5181yFkbMVRvEc2KApJ3AUs1gUHZfEx1uUH2Ndw5Z7a6sBfWaQl",
+      "published_at": "2026-12-31T16:53:27+00:00",
+      "updated_at": "2026-12-31T16:53:27+00:00",
+      "description": "Enneigement de l'aire de glisse ❄️\n\nLes 𝗰𝗮𝗻𝗼𝗻𝘀 𝗮̀ 𝗻𝗲𝗶𝗴𝗲 𝘀𝗼𝗻𝘁 𝗲𝗻 𝗮𝗰𝘁𝗶𝗼𝗻 pour transformer l’aire de glisse du parc Gérard-Lavallée en une magnifique butte pour s’amuser cet hiver. 🎉❄️\n\n🤩 Les corridors de glisse seront aménagés très bientôt. \n",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/989039076_1912597509934094_3237902200805694821_n.png?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=zGa7THTdBRsQ7kNvwEGVq0D&_nc_oc=AdochMD9Graip4-TYSJDkUSMsKrvYX-OVT3VoVYzK7kx-vAioREN8Tj5qeWSN2IBIIU&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=65peaJFCjvUM3kV7S0h18g&_nc_ss=7f389&oh=00_AQY5wqWNVq2GN2kttUOLYo9lf6_keSYEZNThqOIFVwsAdA&oe=6B3C8886",
+      "source_id": "ville-de-lavaltrie",
+      "source_name": "Ville de Lavaltrie",
+      "platform": "facebook"
+    },
+    {
+      "id": "youtube:pU7URsnyBKM",
+      "title": "Si Blackstone fait 50 % en 2027, je te paye un week-end de couple en Estrie",
+      "url": "https://www.youtube.com/watch?v=pU7URsnyBKM",
+      "published_at": "2026-12-31T16:42:16+00:00",
+      "updated_at": "2026-12-31T17:28:14+00:00",
+      "description": "Si Blackstone fait 50 % en 2027, je te paye un week-end de couple en Estrie",
+      "image_url": "https://i1.ytimg.com/vi/pU7URsnyBKM/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "youtube:AyhVSEewBaI",
       "title": "S'il ne se rend pas à 300 mégawatts d'ici la fin de l'année, c'est mort ma thèse ne tient plus",
@@ -129,7 +177,7 @@
       "published_at": "2026-12-30T19:01:10+00:00",
       "updated_at": "2026-12-30T19:01:10+00:00",
       "description": "The forest has a guardian, and it doesn't take kindly to visitors. 🌲\nThink your build can take down the Warden of Forests? \nTell us what you're bringing. 👇\n\n#GuildWars #GuildWarsReforged",
-      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5TD7HKCKyngQ7kNvwFYuGdf&_nc_oc=Ado_LehEK5M1kOgM0MRcTPD8ZoXdv1GO6jdANDoF2INPjUcwVP_qGJQvuYvAQADCZek&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=PiSOgdXLeEsp6qJJoWUgzw&_nc_ss=7f389&oh=00_AQb8SX-dfuSgxOq44ndz_Zmwb0zNGa1rIfF66tufv37dtw&oe=6B3B7CA2",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5TD7HKCKyngQ7kNvwELWR2s&_nc_oc=AdrHttCpfb94PVL4y6uUmu7u_V77SWFM_J5niZew3Wl0zgMpaByfqELm2Inlt2NpXHM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=tMXOZuKpwDd1noNUbaZQqg&_nc_ss=7f389&oh=00_AQYJ7Kako3ceCKC5OV7HCteLIl97ILXKw6Oi9fJbi7-Spg&oe=6B3C5DA2",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
