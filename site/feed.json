@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2026-12-30T22:09:53.506112+00:00",
+  "generated_at": "2026-12-31T02:46:18.648927+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T22:09:53.506112+00:00",
-      "item_count": 195
+      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
+      "item_count": 196
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T22:09:53.506112+00:00",
+      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
       "item_count": 44
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T22:09:53.506112+00:00",
+      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T22:09:53.506112+00:00",
+      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
       "item_count": 28
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T22:09:53.506112+00:00",
+      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
       "item_count": 81
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T22:09:53.506112+00:00",
+      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
       "item_count": 65
     },
     {
@@ -81,11 +81,23 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2026-12-30T22:09:53.506112+00:00",
+      "last_success_at": "2026-12-31T02:46:18.648927+00:00",
       "item_count": 62
     }
   ],
   "items": [
+    {
+      "id": "youtube:AyhVSEewBaI",
+      "title": "S'il ne se rend pas à 300 mégawatts d'ici la fin de l'année, c'est mort ma thèse ne tient plus",
+      "url": "https://www.youtube.com/watch?v=AyhVSEewBaI",
+      "published_at": "2026-12-31T00:40:10+00:00",
+      "updated_at": "2026-12-31T00:59:33+00:00",
+      "description": "S'il ne se rend pas à 300 mégawatts d'ici la fin de l'année, c'est mort ma thèse ne tient plus",
+      "image_url": "https://i2.ytimg.com/vi/AyhVSEewBaI/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
     {
       "id": "facebook:100064655653099:1639357841562722",
       "title": "Avis de décès 🕊️",
@@ -93,7 +105,7 @@
       "published_at": "2026-12-30T21:07:49+00:00",
       "updated_at": "2026-12-30T21:07:49+00:00",
       "description": "Avis de décès 🕊️\n\nC’est avec une profonde tristesse que nous avons appris le décès de Mme Danielle Perreault, ancienne conseillère municipale de la Ville de Lavaltrie, survenu le 28 décembre 2026, à l’âge de 74 ans.\n\nFemme de tête, de convi",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/981975843_1676753117248624_7740530970061472337_n.png?stp=dst-jpg_tt6&cstp=mx1600x2000&ctp=s640x640&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=rdRz2-cj4dcQ7kNvwFNrYkC&_nc_oc=AdrceDybRLn8AGZQ5-RssvJDKxv0BOgOQiZerlY4eEa6qyK13va5OAJKgJZuoaluBi4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=ub7_oLuSu-i8rzcCUIY77A&_nc_ss=7f389&oh=00_AQYCmdwzO0mTQo6xid5HL7vi-fi-Mw680BUVoZlj95fTow&oe=6B3B6A51",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/981975843_1676753117248624_7740530970061472337_n.png?stp=dst-jpg_tt6&cstp=mx1600x2000&ctp=s640x640&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=rdRz2-cj4dcQ7kNvwGWFI4v&_nc_oc=AdoloidC0BOLomrKHerT_GhEm0As-_tzmAaVDwQss7kRx3ou1HGJI0lYwmJW0fYq4vc&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=xOSi1g1rVqmQ2FRD5MrwXQ&_nc_ss=7f389&oh=00_AQY8EcV9SKyZ6fWJ6rW7P2G0zzLnETLgNVQfWbq_wXLxwg&oe=6B3BA291",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -117,7 +129,7 @@
       "published_at": "2026-12-30T19:01:10+00:00",
       "updated_at": "2026-12-30T19:01:10+00:00",
       "description": "The forest has a guardian, and it doesn't take kindly to visitors. 🌲\nThink your build can take down the Warden of Forests? \nTell us what you're bringing. 👇\n\n#GuildWars #GuildWarsReforged",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5TD7HKCKyngQ7kNvwH8sVjT&_nc_oc=AdpSN6DeS3-VoGXL234Yo2a2x2i9Tv3g2ZH0WXZXjf9AvlOH94owDcddtuE6jtcVmMI&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=-QvQPV6Z0xrChNv0iLSang&_nc_ss=7f389&oh=00_AQagHQoPQ2iH7tdlT8BSkhtqcdnm55DF2wsnbq-7gLXN7g&oe=6B3B4462",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5TD7HKCKyngQ7kNvwFYuGdf&_nc_oc=Ado_LehEK5M1kOgM0MRcTPD8ZoXdv1GO6jdANDoF2INPjUcwVP_qGJQvuYvAQADCZek&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=PiSOgdXLeEsp6qJJoWUgzw&_nc_ss=7f389&oh=00_AQb8SX-dfuSgxOq44ndz_Zmwb0zNGa1rIfF66tufv37dtw&oe=6B3B7CA2",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
@@ -237,7 +249,7 @@
       "published_at": "2026-12-28T15:00:32+00:00",
       "updated_at": "2026-12-28T15:00:32+00:00",
       "description": "Quand je repense à mes actions d’Intel qui étaient rendues à 140$ v’là 6 mois.\n \nEt vous, quelle action vous a fait passer de « Je suis un génie » à « De toute façon, j’investis à long terme »?",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwF__WFD&_nc_oc=AdphYHHMmg02GEtyoN4zAYYrqoisL_4PiTi6eXK6joWSrd-2JwEFLfRTGsmZBcODIPE&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=DzUrnBWwI81GIOuUogStLw&_nc_ss=7f389&oh=00_AQa9JKS1766XgbCpX7U29cPvfIGRV6ISQp-1Mb82Lzl47Q&oe=6B3B511E",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/981466432_1506989054733090_2642335601178908392_n.png?stp=dst-jpg_tt6&cstp=mx1248x1248&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=F0amYb2S_xkQ7kNvwHiPLHK&_nc_oc=Adp0h1WE3ol7UfI-CfqKtcMAjPShAaYSpCV6Xz_ZHtAdXEOlb_Nhu8gczeJYN5GJTvs&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=CoaSi1ENlFt7h8-hkCso1w&_nc_ss=7f389&oh=00_AQbU9DzEwXLs3g2Ml2e3K7J_z5JFg222Np31ye7RQtrzkw&oe=6B3B895E",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
