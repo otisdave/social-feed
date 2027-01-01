@@ -2,7 +2,7 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2027-01-01T08:26:49.745315+00:00",
+  "generated_at": "2027-01-01T17:29:23.187236+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
@@ -21,8 +21,8 @@
       "url": "https://www.youtube.com/@investi-qc",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T08:26:49.745315+00:00",
-      "item_count": 199
+      "last_success_at": "2027-01-01T17:29:23.187236+00:00",
+      "item_count": 200
     },
     {
       "id": "hugo-lisoir",
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/@hugolisoiryoutube",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T08:26:49.745315+00:00",
+      "last_success_at": "2027-01-01T17:29:23.187236+00:00",
       "item_count": 44
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.youtube.com/@alexdemers-finance360",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T08:26:49.745315+00:00",
+      "last_success_at": "2027-01-01T17:29:23.187236+00:00",
       "item_count": 40
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T08:26:49.745315+00:00",
+      "last_success_at": "2027-01-01T17:29:23.187236+00:00",
       "item_count": 28
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T08:26:49.745315+00:00",
+      "last_success_at": "2027-01-01T17:29:23.187236+00:00",
       "item_count": 83
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T08:26:49.745315+00:00",
+      "last_success_at": "2027-01-01T17:29:23.187236+00:00",
       "item_count": 66
     },
     {
@@ -81,17 +81,29 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T08:26:49.745315+00:00",
+      "last_success_at": "2027-01-01T17:29:23.187236+00:00",
       "item_count": 63
     }
   ],
   "items": [
     {
+      "id": "youtube:Th6YfodAWzM",
+      "title": "Les magasins Dutch Bros franchisés dégagent 31 % de contribution, à des années-lumière de Starbucks",
+      "url": "https://www.youtube.com/watch?v=Th6YfodAWzM",
+      "published_at": "2027-01-01T15:38:54+00:00",
+      "updated_at": "2027-01-01T16:11:53+00:00",
+      "description": "Les magasins Dutch Bros franchisés dégagent 31 % de contribution, à des années-lumière de Starbucks",
+      "image_url": "https://i1.ytimg.com/vi/Th6YfodAWzM/hqdefault.jpg",
+      "source_id": "investi-qc",
+      "source_name": "Investi QC",
+      "platform": "youtube"
+    },
+    {
       "id": "youtube:vy5btC6CvCw",
       "title": "Pourquoi un client choisirait Powerfleet plutôt que Samsara Je pense que Samsara était un meilleur",
       "url": "https://www.youtube.com/watch?v=vy5btC6CvCw",
       "published_at": "2026-12-31T23:41:30+00:00",
-      "updated_at": "2027-01-01T00:00:55+00:00",
+      "updated_at": "2027-01-01T08:56:23+00:00",
       "description": "Pourquoi un client choisirait Powerfleet plutôt que Samsara Je pense que Samsara était un meilleur choix",
       "image_url": "https://i3.ytimg.com/vi/vy5btC6CvCw/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -103,8 +115,8 @@
       "title": "Que prédisent nos auditeurs pour 2027? | Investi (Ép. 80)",
       "url": "https://www.youtube.com/watch?v=-QgHQiqkeUo",
       "published_at": "2026-12-31T20:00:30+00:00",
-      "updated_at": "2026-12-31T23:25:36+00:00",
-      "description": "Pour le dernier épisode de 2026, on a invité des auditeurs en studio et on leur a passé le micro!\n\nOn revient sur leurs meilleures décisions d'investissement, leurs erreurs, leurs regrets et ce qu'ils souhaitent faire différemment en 2027.\n\nAu menu :\n\n- Faire 200 % sur une option Microsoft : une bonne décision ou de la chance?\n- Vendre un titre à perte peut-il être notre meilleur move de l'année?\n- La patience, le FOMO et la discipline en Bourse\n- La concentration versus la diversification\n- Les options et les nouvelles stratégies d'investissement\n- Les grands gagnants potentiels de l'intelligence artificielle en 2027\n- La revanche des stock pickers en 2027?\n- Les prédictions boursières les plus audacieuses de nos auditeurs\n\nEt toi, si 2026 était à refaire, que ferais-tu différemment? Quelle est ta prédiction boursière la plus audacieuse pour 2027? Laisse-nous ta réponse en commentaire.\n\nBonne année à tous les Investis!\n\nMerci à nos commanditaires : \n\nVous pourriez recevoir jusqu’à 1 047 $ en avantages et récompenses la 1re année et courir la chance de gagner un chèque-cadeau voyage de 10 000 $. Tous les détails : https://www.bnc.ca/particuliers/cartes-credit-mastercard/world-elite.html\n\nPour se protéger d'un comportement trop dépensier et profiter d'une protection du capital à l'échéance et d’un rendement lié au rendement des marchés : https://www.bnc.ca/particuliers/epargne-placements/cpg/lies-marche.html\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nLes informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.",
+      "updated_at": "2027-01-01T13:43:35+00:00",
+      "description": "Pour le dernier épisode de 2026, on a invité des auditeurs en studio et on leur a passé le micro!\n\nOn revient sur leurs meilleures décisions d'investissement, leurs erreurs, leurs regrets et ce qu'ils souhaitent faire différemment en 2027.\n\nAu menu :\n\n- Faire 200 % sur une option Microsoft : une bonne décision ou de la chance?\n- Vendre un titre à perte peut-il être notre meilleur move de l'année?\n- La patience, le FOMO et la discipline en Bourse\n- La concentration versus la diversification\n- Les options et les nouvelles stratégies d'investissement\n- Les grands gagnants potentiels de l'intelligence artificielle en 2027\n- La revanche des stock pickers en 2027?\n- Les prédictions boursières les plus audacieuses de nos auditeurs\n\nEt toi, si 2026 était à refaire, que ferais-tu différemment? Quelle est ta prédiction boursière la plus audacieuse pour 2027? Laisse-nous ta réponse en commentaire.\n\nBonne année à tous les Investis!\n\nMerci à nos commanditaires : \n\nVous pourriez recevoir jusqu’à 1 047 $ en avantages et récompenses la 1re année et courir la chance de gagner un chèque-cadeau voyage de 10 000 $. Tous les détails : https://www.bnc.ca/particuliers/cartes-credit-mastercard/world-elite.html\n\nPour se protéger d'un comportement trop dépensier et profiter d'une protection du capital à l'échéance et d’un rendement lié au rendement des marchés : https://www.bnc.ca/particuliers/epargne-placements/cpg/lies-marche.html\n\nProfite de 0$ de commission sur actions et FNB au https://www.nbc.ca/fr/courtage-direct/podcast-investi\n\nLes informations partagées dans cette vidéo sont fournies à des fins éducatives et de divertissement seulement. Elles ne constituent pas des conseils financiers ni des recommandations d’achat ou de vente.\n\nCHAPITRES : \n00:00 Décisions d'investissement de 2026\n11:57 Vendre à perte : une bonne décision?\n14:49 REEE et investissement entrepreneurial\n19:21 Concentration et irrationalité\n22:59 Respecter sa stratégie d'investissement\n33:45 Options boursières : accès et risques\n37:43 IA et nouvelles habitudes d'investissement\n49:23 IA, cybersécurité et surprises boursières\n1:04:47 Prédictions audacieuses pour 2027\n1:22:58 Une prédiction optimiste pour le S&P 500",
       "image_url": "https://i2.ytimg.com/vi/-QgHQiqkeUo/hqdefault.jpg",
       "source_id": "investi-qc",
       "source_name": "Investi QC",
@@ -117,7 +129,7 @@
       "published_at": "2026-12-31T19:10:19+00:00",
       "updated_at": "2026-12-31T19:10:19+00:00",
       "description": "Prepare for Battle! Get 20% off:\nStat Tomes and Bundles\nFood and Drink\nCombat Buffs\nMovement Buffs\nNow through January 7th! #LOTRO",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/977691588_1177871764865688_4846128256492899251_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a9ihSDygEOoQ7kNvwHwZij7&_nc_oc=Adrsinb29eGDLDK9cFjx7h0L2sH_R_uoOuPUlz80EGTZ8jVXEBvppHbjAnx9-3NCNeE&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=5kox3hrSlSVJA-WZvmbRlg&_nc_ss=7f389&oh=00_AQaATeNnTSIZflS7vN_LyLFyVFEJKhPXH-gYhoKfVcxEug&oe=6B3D44C8",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/977691588_1177871764865688_4846128256492899251_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a9ihSDygEOoQ7kNvwEEOAzy&_nc_oc=AdrpctpoQDFmzYqDRCKeZrMnUnmyD8n07-ZB2ZSTpdAWRTbZMKkm_LAW7mVSrDMbFQk&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=EA7STxUzBbdoO_wLbXFCLQ&_nc_ss=7f389&oh=00_AQYmKoHWRu3wx42jAnVCQR00mOk7UnpmloOBUJUEY8_WWA&oe=6B3DB548",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -141,7 +153,7 @@
       "published_at": "2026-12-31T17:57:38+00:00",
       "updated_at": "2026-12-31T17:57:38+00:00",
       "description": "Dernière séance boursière de 2026: le pétrole remonte et les indices plantent.\n\nLe marché tient absolument à gâcher nos bilans de fin d’année.",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/984075873_1730755735369636_7633579502383531292_n.png?stp=dst-jpg_tt6&cstp=mx1328x1760&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kVP8p6YYRDoQ7kNvwHYyK86&_nc_oc=Adp1P48sOMxVihou_3TyloN-gtAmHK7sy79UEapTb_y_h7N6ar5md_IzdRvJXwNHBPQ&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=gEIE4aJAaQ0OUkxTt0X3cw&_nc_ss=7f389&oh=00_AQZpEekZsYE92X68w1IwTAnRIKnI19sMPqJn7qsIn6okTQ&oe=6B3D3DB3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/984075873_1730755735369636_7633579502383531292_n.png?stp=dst-jpg_tt6&cstp=mx1328x1760&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kVP8p6YYRDoQ7kNvwEyP-Oe&_nc_oc=AdrpwwmLYuoqIdR-DDPuzbkz0hjc2dbY7Vz6kZEgTDSHt1nQVvjkp4C60dURYWo_5Mg&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=cRqvWeoWpiPFuWBAS0ZbSg&_nc_ss=7f389&oh=00_AQZohvLYqqppZdoNcObUa5TBG5U69gsiaKsWIXq7OEr8gQ&oe=6B3DAE33",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -153,7 +165,7 @@
       "published_at": "2026-12-31T16:53:27+00:00",
       "updated_at": "2026-12-31T16:53:27+00:00",
       "description": "Enneigement de l'aire de glisse ❄️\n\nLes 𝗰𝗮𝗻𝗼𝗻𝘀 𝗮̀ 𝗻𝗲𝗶𝗴𝗲 𝘀𝗼𝗻𝘁 𝗲𝗻 𝗮𝗰𝘁𝗶𝗼𝗻 pour transformer l’aire de glisse du parc Gérard-Lavallée en une magnifique butte pour s’amuser cet hiver. 🎉❄️\n\n🤩 Les corridors de glisse seront aménagés très bientôt. \n",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/989039076_1912597509934094_3237902200805694821_n.png?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=zGa7THTdBRsQ7kNvwGh758V&_nc_oc=AdosvsOa7QLgBGvtCLErw4w05g8XhGNcwlutYh7_Sjn6R8Gbwy8gCj_nsh22daV2HwI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=YGrpLyCM9gePysb9OQO7uQ&_nc_ss=7f389&oh=00_AQbovz5l_j79DyeUwLSCLPdyXXf4e6Lu4RRbuoxpesaplA&oe=6B3D3146",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/989039076_1912597509934094_3237902200805694821_n.png?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=zGa7THTdBRsQ7kNvwEyjjC2&_nc_oc=Adpgt9mSonGPX8lQGfhiidr1-t0GNxWtioNYMgoa2DNeMaV7o81rXjUc3N4If114jlk&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=z6i4RlGB-g-uiEjjES-Ebg&_nc_ss=7f389&oh=00_AQau67co_rKITJaKfpi7hOAMfFNl0H93AECBfBqGPfphnQ&oe=6B3DA1C6",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -163,7 +175,7 @@
       "title": "Si Blackstone fait 50 % en 2027, je te paye un week-end de couple en Estrie",
       "url": "https://www.youtube.com/watch?v=pU7URsnyBKM",
       "published_at": "2026-12-31T16:42:16+00:00",
-      "updated_at": "2026-12-31T17:28:14+00:00",
+      "updated_at": "2027-01-01T09:19:22+00:00",
       "description": "Si Blackstone fait 50 % en 2027, je te paye un week-end de couple en Estrie",
       "image_url": "https://i1.ytimg.com/vi/pU7URsnyBKM/hqdefault.jpg",
       "source_id": "investi-qc",
@@ -213,7 +225,7 @@
       "published_at": "2026-12-30T19:01:10+00:00",
       "updated_at": "2026-12-30T19:01:10+00:00",
       "description": "The forest has a guardian, and it doesn't take kindly to visitors. 🌲\nThink your build can take down the Warden of Forests? \nTell us what you're bringing. 👇\n\n#GuildWars #GuildWarsReforged",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5TD7HKCKyngQ7kNvwGw4WLx&_nc_oc=AdqltPQYmuRVhGEnFNYPtLCtiXNDn9C1kjGeyh7Zf-5fcPMxjPYm02W3VXpivNfnpbA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=O5kWXuZOmaVBoNJpJQz8Gw&_nc_ss=7f389&oh=00_AQZWt3gtPGogroU20AhPt78gsf6YLr8qaMUDr5lbb3o8-Q&oe=6B3D3EA2",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5TD7HKCKyngQ7kNvwGd3ScD&_nc_oc=Adr2yy3ayEOKtH-RRypRVmbSxidzWZqyzueLnC2YGBJ74sQB8uUbI5vvX_5dxpoyZrc&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=Umd6xMcCfopqmTNaaIiQOQ&_nc_ss=7f389&oh=00_AQbw6PcSSW4k9jkfGiXv17CAW9uEnp5VQ5yaPv2B0p5H-g&oe=6B3DAF22",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
