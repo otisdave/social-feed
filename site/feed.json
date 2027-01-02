@@ -2,15 +2,15 @@
   "version": 1,
   "title": "Social Feed",
   "description": "Un seul fil pour suivre les sources qui comptent.",
-  "generated_at": "2027-01-01T23:44:26.981861+00:00",
+  "generated_at": "2027-01-02T06:29:50.280123+00:00",
   "sources": [
     {
       "id": "eco-en-batons",
       "name": "Éco en bâtons",
       "platform": "youtube",
       "url": "https://www.youtube.com/@Eco_en_batons",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2027-01-01T23:44:26.981861+00:00",
       "item_count": 85
     },
@@ -19,8 +19,8 @@
       "name": "Investi QC",
       "platform": "youtube",
       "url": "https://www.youtube.com/@investi-qc",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2027-01-01T23:44:26.981861+00:00",
       "item_count": 201
     },
@@ -29,8 +29,8 @@
       "name": "Hugo Lisoir",
       "platform": "youtube",
       "url": "https://www.youtube.com/@hugolisoiryoutube",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2027-01-01T23:44:26.981861+00:00",
       "item_count": 44
     },
@@ -39,8 +39,8 @@
       "name": "Alex Demers — Finance 360",
       "platform": "youtube",
       "url": "https://www.youtube.com/@alexdemers-finance360",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_success_at": "2027-01-01T23:44:26.981861+00:00",
       "item_count": 40
     },
@@ -51,7 +51,7 @@
       "url": "https://www.facebook.com/GuildWars/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T23:44:26.981861+00:00",
+      "last_success_at": "2027-01-02T06:29:50.280123+00:00",
       "item_count": 28
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.facebook.com/LOTRO/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T23:44:26.981861+00:00",
+      "last_success_at": "2027-01-02T06:29:50.280123+00:00",
       "item_count": 83
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://www.facebook.com/VilleDeLavaltrie/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T23:44:26.981861+00:00",
+      "last_success_at": "2027-01-02T06:29:50.280123+00:00",
       "item_count": 66
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.facebook.com/firmetraders360/",
       "status": "ok",
       "error": null,
-      "last_success_at": "2027-01-01T23:44:26.981861+00:00",
+      "last_success_at": "2027-01-02T06:29:50.280123+00:00",
       "item_count": 63
     }
   ],
@@ -161,11 +161,11 @@
     {
       "id": "facebook:100064792208382:1707092554793802",
       "title": "Prepare for Battle! Get 20% off:",
-      "url": "https://www.facebook.com/LOTRO/posts/pfbid0dDa7PqdZ4mTfXeJ2mUgC2T46zMDuoRuvg3TLHzzTv3R3YJAqF7tKbJQqXjJiMcsal",
+      "url": "https://www.facebook.com/LOTRO/posts/pfbid02h51paWZNv5Ds1G4Ksq6oaLAx6tLwX1NEs3iVh4DSFt8P2J1yHo1NYQHC95QKwLW2l",
       "published_at": "2026-12-31T19:10:19+00:00",
       "updated_at": "2026-12-31T19:10:19+00:00",
       "description": "Prepare for Battle! Get 20% off:\nStat Tomes and Bundles\nFood and Drink\nCombat Buffs\nMovement Buffs\nNow through January 7th! #LOTRO",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/977691588_1177871764865688_4846128256492899251_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a9ihSDygEOoQ7kNvwFeU4v8&_nc_oc=AdqdtiqnBw1LoKjURFZhdAM4hI9K3IqTMGZFXHienBLRi6Jo3tOE1VkOsLgQCKAMRAA&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=BLcfmiDzh62ptjBAJL8hJg&_nc_ss=7f389&oh=00_AQaC7INMQ34wYB9Eyrs_lJJaZ1rThkJ1tOGQqk5JFFZa5g&oe=6B3E25C8",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.99422-6/977691588_1177871764865688_4846128256492899251_n.png?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a9ihSDygEOoQ7kNvwGfPDC-&_nc_oc=AdrpA98dJhYJX4yJnPILAMXv6Cc4Z8Vx_XyTPdWndSl26jRv5TiGkSAuXeTE-kMrXes&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=SLmX02X66gP-yacM_FO5AA&_nc_ss=7f389&oh=00_AQZ2Mgnw9Tgf58BOhbDW39bP2o-GytUn4F7jkZHUTBdX7Q&oe=6B3E5E08",
       "source_id": "lotro",
       "source_name": "The Lord of the Rings Online",
       "platform": "facebook"
@@ -189,7 +189,7 @@
       "published_at": "2026-12-31T17:57:38+00:00",
       "updated_at": "2026-12-31T17:57:38+00:00",
       "description": "Dernière séance boursière de 2026: le pétrole remonte et les indices plantent.\n\nLe marché tient absolument à gâcher nos bilans de fin d’année.",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/984075873_1730755735369636_7633579502383531292_n.png?stp=dst-jpg_tt6&cstp=mx1328x1760&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kVP8p6YYRDoQ7kNvwFQmI5E&_nc_oc=AdqM7vOq2iQxfQGYRPMRI677BTPy0nFT3DAFhRpIOOTk_0i2or07kv7mQz1tnyQ52sM&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=iSbtfptPiCQzp2kfCBC2cw&_nc_ss=7f389&oh=00_AQZbbgsW9wnOHEbjSEZuYjjifHmluj2KyyglkIXIczEyNQ&oe=6B3E1EB3",
+      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.99422-6/984075873_1730755735369636_7633579502383531292_n.png?stp=dst-jpg_tt6&cstp=mx1328x1760&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kVP8p6YYRDoQ7kNvwHWA6Ul&_nc_oc=AdrhMkmgq_4NTyERm9k_ZgJxYF5wiqeJt2OmiV_u7xTOpi4OwqsArVVT8Y4qxUJYO0A&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=brwNJS3ujAntMgJD2o3spw&_nc_ss=7f389&oh=00_AQaulqYIMYPO9XEHvUnRAxoIxVX_7aTBmrIkHTILT7nRQQ&oe=6B3E56F3",
       "source_id": "traders-360",
       "source_name": "Traders 360",
       "platform": "facebook"
@@ -197,11 +197,11 @@
     {
       "id": "facebook:100064655653099:1640296058135567",
       "title": "Enneigement de l'aire de glisse ❄️",
-      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid0aqXhXfeRc9195K6CcwpdtkqdVmKzuEZ8oYejoQoCkrAVUQphFtoAHSRbJpax93Qwl",
+      "url": "https://www.facebook.com/VilleDeLavaltrie/posts/pfbid02egyQiLaFTVfYUXPVFhv3puR1WrBPKduHdhLt59b275en76yUV3jTLqaMeorKZkbTl",
       "published_at": "2026-12-31T16:53:27+00:00",
       "updated_at": "2026-12-31T16:53:27+00:00",
       "description": "Enneigement de l'aire de glisse ❄️\n\nLes 𝗰𝗮𝗻𝗼𝗻𝘀 𝗮̀ 𝗻𝗲𝗶𝗴𝗲 𝘀𝗼𝗻𝘁 𝗲𝗻 𝗮𝗰𝘁𝗶𝗼𝗻 pour transformer l’aire de glisse du parc Gérard-Lavallée en une magnifique butte pour s’amuser cet hiver. 🎉❄️\n\n🤩 Les corridors de glisse seront aménagés très bientôt. \n",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/989039076_1912597509934094_3237902200805694821_n.png?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=zGa7THTdBRsQ7kNvwEkRCoU&_nc_oc=AdokpzhOhC01mJBwMGkrDmvyOK95o2k4B4zXm7sj0umFxjTJfMDflJlBIvERQnJNgmM&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=bGm63WvsoLvPoXL6FkpJIQ&_nc_ss=7f389&oh=00_AQYUx72MPhGvZU7TTGXGJIogeu7J5_XAyLetJI-4N0GA7w&oe=6B3E1246",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/989039076_1912597509934094_3237902200805694821_n.png?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=zGa7THTdBRsQ7kNvwEs7KE1&_nc_oc=AdpyrVcPzBRLC3YFhJawolGK_VuNMbhSCLNDAaXhABOH9-UZE16RXdy0lTOTU91U3CI&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=QtagiX8RqeN7bhsYrF24Ew&_nc_ss=7f389&oh=00_AQaSYxwXTdFxRhcImrbDYF9VqHNISFSEFFbgOtsIjEyNzQ&oe=6B3E82C6",
       "source_id": "ville-de-lavaltrie",
       "source_name": "Ville de Lavaltrie",
       "platform": "facebook"
@@ -261,7 +261,7 @@
       "published_at": "2026-12-30T19:01:10+00:00",
       "updated_at": "2026-12-30T19:01:10+00:00",
       "description": "The forest has a guardian, and it doesn't take kindly to visitors. 🌲\nThink your build can take down the Warden of Forests? \nTell us what you're bringing. 👇\n\n#GuildWars #GuildWarsReforged",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=bjdVG6zRJPoQ7kNvwGEXjey&_nc_oc=AdrjpTtz1DQSVCzbsIo3rDytWS_j0q83YYDEgiR10mvyC1m_OJSkRLs9mZzmV9bwAJs&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=B4YXDEjnseHpNGurE7_TWg&_nc_ss=7f389&oh=00_AQbpxyQNBc2-3zDit_slUr-PKvunqEucAMibm_nob02HSg&oe=6B3E1FA2",
+      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t15.5256-10/983029513_3360440560822544_8743181927909800638_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=bjdVG6zRJPoQ7kNvwG79b7O&_nc_oc=Ado8NZMj8osMien3iaRV4bk-oGtiNQ7fRY_hqYr9ZEZKL8FYApOW5nBr4L5RVQBAWZs&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=H4UqdNVTf9ZaZaF5zo7xFA&_nc_ss=7f389&oh=00_AQbN7UjOhjdoTkrXqE61DAxJbq6bjVqCY0br_4yWdk5Uwg&oe=6B3E57E2",
       "source_id": "guild-wars",
       "source_name": "Guild Wars",
       "platform": "facebook"
